@@ -20,11 +20,7 @@ tags: [ongoing, series, litrpg, male-lead]
 sentence: "A sports progression story about a smart ass guy on this side of poor that gains the power of seeting a football based system. Very grounded and real life. Best part are how he learns to form deeper and meaningful relationships with friends, teammates and family."
 search_terms: "Soccer Supremo Max Best Football Manager Championship Manager Dictator of Football"
 read_through: Player Manager and Soccer Supremo Completed, DoF Book 1
-recommended_books:
-  - slug: 
-    comment: 
-  - slug: 
-    comment: 
+
 ---
 
 ## Blurb
