@@ -16,9 +16,8 @@ links:
     audible: https://www.audible.com/pd/Player-Manager-A-Sports-Progression-Fantasy-Audiobook/B0CC33WJ5F
     others: https://soccersupremo.com/
 aliases: [/book-reviews/player_manager]
-tags: [ongoing, series, litrpg, male-lead]
-sentence: "A sports progression story about a smart ass guy on this side of poor that gains the power of seeting a football based system. Very grounded and real life. Best part is how he learns to form deeper and meaningful relationships with friends, teammates and family."
-search_terms: "Soccer Supremo Max Best Football Manager Championship Manager Dictator of Football"
+tags: [ongoing, series, litrpg, male-lead, community-building, relationship-building, weak-to-strong]
+sentence: "A sports progression story about a smart ass guy on this side of poor that gains the power of seeting a football based system. Very grounded and real life. Best part, the relationship building."
 read_through: Player Manager and Soccer Supremo Completed, DoF Book 1
 
 ---
