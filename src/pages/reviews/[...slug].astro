@@ -326,13 +326,13 @@ const reviewMarkdown =
 
           const list = document.createElement('ul');
           list.className =
-            'mx-auto mt-4 mb-4 flex w-full max-w-[42rem] flex-wrap list-inside list-disc gap-x-8 gap-y-1 p-0';
-
+            'mx-auto mt-4 mb-4 flex w-full max-w-[42rem] flex-wrap list-outside list-disc gap-x-8 gap-y-1 pl-0 p-0';
+ 
           headings.forEach((heading, index) => {
             if (!heading.id) heading.id = `review-section-${index + 1}`;
 
             const item = document.createElement('li');
-            item.className = 'm-0 ml-2 pl-0 text-green-300';
+            item.className = 'm-0 pl-0 text-green-300';
 
             const link = document.createElement('a');
             link.href = `#${heading.id}`;
