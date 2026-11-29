@@ -62,6 +62,9 @@
     : '(min-width: 640px) 150px, calc((100vw - 112px) / 3)');
   let imgEl: HTMLImageElement | undefined = $state();
   let coverReady = $state(true);
+  let figureEl: HTMLElement | undefined = $state();
+  let textPanelEl: HTMLDivElement | undefined = $state();
+  let textPanelTooTall = $state(false);
 
   function selectedCoverMatches(img: HTMLImageElement): boolean {
     return [post.img, ...(post.cover?.srcset ?? '').split(',').map(s => s.trim().split(' ')[0])]
@@ -79,6 +82,30 @@
     else if (!post.cover) imgEl.removeAttribute('srcset');
     if (imgEl.getAttribute('src') !== post.img) imgEl.setAttribute('src', post.img);
     if (imgEl.complete && imgEl.naturalWidth && selectedCoverMatches(imgEl)) coverReady = true;
+  });
+
+  $effect(() => {
+    if (layout !== 'wide' || !figureEl || !textPanelEl) {
+      textPanelTooTall = false;
+      return;
+    }
+
+    void post.name;
+    void post.sentence;
+
+    const measure = () => {
+      if (!figureEl || !textPanelEl) return;
+      textPanelTooTall =
+        textPanelEl.scrollHeight > figureEl.getBoundingClientRect().height + 1;
+    };
+
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(figureEl);
+    observer.observe(textPanelEl);
+    void document.fonts.ready.then(measure);
+
+    return () => observer.disconnect();
   });
 
   const wideRoundedClass = $derived(layout === 'wide' ? 'md:rounded-l-xl' : '');
@@ -217,6 +244,7 @@
                 </button>
                 {/if}
               <figure
+                bind:this={figureEl}
                 class="block flex-none bg-cover {layout === 'wide' ? '' : 'w-full'} {layout === 'all-posts' ? 'mb-4' : ''}"
                 style={layout === 'all-posts'
                   ? 'width:100%;max-width:none;aspect-ratio:16/9;overflow:hidden;margin:0 0 1rem'
@@ -268,8 +296,22 @@
                    previously hid it with CSS but rendered it for every card,
                    which is real HTML weight across ~160 reviews. -->
               {#if layout === 'wide' || layout === 'all-posts'}
-                <div class="flex flex-col {layout === 'all-posts' ? 'all-posts-review-content text-left min-h-[13.25rem] px-4 pt-0 pb-4' : 'justify-between p-4 text-center'} side-card-content">
-                  {#if layout === 'all-posts'}
+                <div
+                  bind:this={textPanelEl}
+                  class="flex flex-col {layout === 'all-posts' ? 'all-posts-review-content text-left min-h-[13.25rem] px-4 pt-0 pb-4' : 'justify-between p-4 text-center'} side-card-content"
+                >
+                  {#if layout === 'wide'}
+                    <div class="flex flex-col gap-2">
+                      <div class="rating">
+                        <p class="small rating-{post.review}">
+                          <span class="leader">{post.name}</span>
+                        </p>
+                      </div>
+                      <p class="text-green-300 px-3 {textPanelTooTall ? 'text-lg sm:text-base' : 'text-xl sm:text-lg'}">
+                        {post.sentence}
+                      </p>
+                    </div>
+                  {:else}
                     {#if post.readOn}
                       <p class="text-sm text-green-300">
                         Read on {formatDate(post.readOn)}
@@ -285,16 +327,7 @@
                       </ul>
                     </div>
                   {/if}
-                  {#if layout === 'wide'}
-                    <div class="flex flex-col gap-2">
-                      <div class="rating">
-                        <p class="small rating-{post.review}">
-                          <span class="leader">{post.name}</span>
-                        </p>
-                      </div>
-                      <p class="text-green-300 px-3 text-xl sm:text-lg">{post.sentence}</p>
-                    </div>
-                  {:else}
+                  {#if layout === 'all-posts'}
                     <div class="rating mb-2">
                       <p class="small rating-{post.review}">
                         <span class="leader">{post.name}</span>
@@ -303,7 +336,9 @@
                     <p class="all-posts-dates text-sm text-green-300">
                       {formatDate(post.date)}
                     </p>
-                    <p class="text-green-300 text-lg all-posts-description">{post.sentence}</p>
+                    <p class="text-green-300 text-lg all-posts-description">
+                      {post.sentence}
+                    </p>
                   {/if}
                   <div>
                     {#if layout === 'wide'}
