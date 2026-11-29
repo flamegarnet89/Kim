@@ -285,19 +285,26 @@
                       </ul>
                     </div>
                   {/if}
-                  <div class="rating mb-2">
-                    <p class="small rating-{post.review}">
-                      <span class="leader">
-                        {layout === 'all-posts' ? post.name : post.name}
-                      </span>
-                    </p>
-                  </div>
-                  {#if layout === 'all-posts'}
+                  {#if layout === 'wide'}
+                    <div class="flex flex-col gap-2">
+                      <div class="rating">
+                        <p class="small rating-{post.review}">
+                          <span class="leader">{post.name}</span>
+                        </p>
+                      </div>
+                      <p class="text-green-300 px-3 text-xl sm:text-lg">{post.sentence}</p>
+                    </div>
+                  {:else}
+                    <div class="rating mb-2">
+                      <p class="small rating-{post.review}">
+                        <span class="leader">{post.name}</span>
+                      </p>
+                    </div>
                     <p class="all-posts-dates text-sm text-green-300">
                       {formatDate(post.date)}
                     </p>
+                    <p class="text-green-300 text-lg all-posts-description">{post.sentence}</p>
                   {/if}
-                  <p class="text-green-300 {layout === 'wide' ? 'px-3 text-xl sm:text-lg' : 'text-lg'} {layout === 'all-posts' ? 'all-posts-description' : ''}">{post.sentence}</p>
                   <div>
                     {#if layout === 'wide'}
                     <div class="mb-3">
