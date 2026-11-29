@@ -27,8 +27,6 @@ recommended_books:
     comment: "The protagonist's gradual progression has a similar feel."
 ---
 
-*As of writing this, I've read the first two books.*
-
 ## Blurb
 
 but I want each of the headers to have decreasing sizes from each othre like in markdown
