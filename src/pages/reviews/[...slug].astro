@@ -304,7 +304,50 @@ const reviewMarkdown =
             </div>
           </div>
         </div>
-      </article>      
+      </article> 
+      <script is:inline>
+        const article = document.querySelector('.review-article');
+        if (article) {
+          const headings = [...article.querySelectorAll('h2, h3, h4, h5, h6')];
+  
+          if (headings.length > 0) {
+            const nav = document.createElement('nav');
+            nav.className =
+              'mx-auto mt-4 w-full max-w-[42rem]';
+            nav.setAttribute('aria-label', 'Review sections');
+  
+            const list = document.createElement('ul');
+            list.className =
+              'mx-auto mt-4 mb-4 flex w-full max-w-[42rem] flex-wrap list-none gap-x-4 gap-y-1 p-0';
+            list.style.listStyle = 'none';
+            list.style.padding = '0';
+            list.style.margin = '1.5rem auto';
+   
+            headings.forEach((heading, index) => {
+              if (!heading.id) heading.id = `review-section-${index + 1}`;
+  
+              const item = document.createElement('li');
+              item.className = 'm-0 inline-flex items-baseline gap-2 text-green-300';
+  
+              const bullet = document.createElement('span');
+              bullet.textContent = '•';
+              bullet.setAttribute('aria-hidden', 'true');
+  
+              const link = document.createElement('a');
+              link.href = `#${heading.id}`;
+              link.textContent = heading.textContent.trim();            
+              link.className =
+                'no-under text-xl! sm:text-lg! text-green-300! underline hover:text-green-400!';
+              item.append(bullet);
+              item.append(link);
+              list.append(item);
+            });
+  
+            nav.append(list);
+            headings[0].before(nav);
+          }
+        }
+      </script>  
       <div class="mt-8 text-left">
         <p class = "text-green-200!" >Read On:    {dateString}</p>
         {entry.data.read_through && (
@@ -312,50 +355,7 @@ const reviewMarkdown =
         )}
       </div>
     </div>
-    <div class="max-w-xl2 mx-auto review-article"><Content /></div>
-    <script is:inline>
-      const article = document.querySelector('.review-article');
-      if (article) {
-        const headings = [...article.querySelectorAll('h2, h3, h4, h5, h6')];
-
-        if (headings.length > 0) {
-          const nav = document.createElement('nav');
-          nav.className =
-            'mx-auto mt-4 w-full max-w-[42rem]';
-          nav.setAttribute('aria-label', 'Review sections');
-
-          const list = document.createElement('ul');
-          list.className =
-            'mx-auto mt-4 mb-4 flex w-full max-w-[42rem] flex-wrap list-none gap-x-4 gap-y-1 p-0';
-          list.style.listStyle = 'none';
-          list.style.padding = '0';
-          list.style.margin = '1.5rem auto';
- 
-          headings.forEach((heading, index) => {
-            if (!heading.id) heading.id = `review-section-${index + 1}`;
-
-            const item = document.createElement('li');
-            item.className = 'm-0 inline-flex items-baseline gap-2 text-green-300';
-
-            const bullet = document.createElement('span');
-            bullet.textContent = '•';
-            bullet.setAttribute('aria-hidden', 'true');
-
-            const link = document.createElement('a');
-            link.href = `#${heading.id}`;
-            link.textContent = heading.textContent.trim();            
-            link.className =
-              'no-under text-xl! sm:text-lg! text-green-300! underline hover:text-green-400!';
-            item.append(bullet);
-            item.append(link);
-            list.append(item);
-          });
-
-          nav.append(list);
-          headings[0].before(nav);
-        }
-      }
-    </script>    
+    <div class="max-w-xl2 mx-auto review-article"><Content /></div>      
     <div class="mt-20">
       <p class="text-center"><a href={withBase('/reviews/')}>Return to review index.</a></p>
     </div>
