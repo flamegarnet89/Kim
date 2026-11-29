@@ -327,6 +327,9 @@ const reviewMarkdown =
           const list = document.createElement('ul');
           list.className =
             'mx-auto mt-4 mb-4 flex w-full max-w-[42rem] flex-wrap list-none gap-x-8 gap-y-1 p-0';
+          list.style.listStyle = 'none';
+          list.style.padding = '0';
+          list.style.margin = '1.5rem auto';
  
           headings.forEach((heading, index) => {
             if (!heading.id) heading.id = `review-section-${index + 1}`;
