@@ -361,9 +361,11 @@ const reviewMarkdown =
           heading.style.paddingTop = '0';
           list.style.margin = '0.5rem auto 0';
 
-          const textAbove = nav.previousElementSibling;
-          if (textAbove instanceof HTMLElement && textAbove.matches('p')) {
-            textAbove.style.marginBottom = '0.5rem';
+          const previousParagraph =
+            headings[0].previousElementSibling?.previousElementSibling;
+          if (previousParagraph instanceof HTMLElement &&
+              previousParagraph.tagName === 'P') {
+            previousParagraph.style.marginBottom = '0.75rem';
           }
         }
       }
