@@ -14,9 +14,9 @@ name: "Player Manager"
 links:
     amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0CCJYPD2Z
     audible: https://www.audible.com/pd/Player-Manager-A-Sports-Progression-Fantasy-Audiobook/B0CC33WJ5F
-    ted steel: https://soccersupremo.com/
+    others: https://soccersupremo.com/
 aliases: [/book-reviews/player_manager]
-tags: [completed, series, litrpg, male-lead]
+tags: [ongoing, series, litrpg, male-lead]
 sentence: "A sports progression story about a smart ass guy on this side of poor that gains the power of seeting a football based system. Very grounded and real life. Best part are how he learns to form deeper and meaningful relationships with friends, teammates and family."
 search_terms: "Soccer Supremo Max Best Football Manager Championship Manager Dictator of Football"
 read_through: Player Manager and Soccer Supremo Completed, DoF Book 1
