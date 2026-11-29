@@ -3,41 +3,41 @@ series_name: "Player Manager"
 series_order: 1
 title: "A Review of Ted Steel's 'Player Manager'"
 short_title: "PM Book 1"
-description: "A Football Manager obsessive gets the game's scouting interface for real — a grounded, low-fantasy litrpg where the powers are easy and the respect is not."
-date: 2026-07-13
+description: "A sports progression story about a smart ass guy on this side of poor that gains the power of seeting a football based system. Very grounded and real life. Best part are how he learns to form deeper and meaningful relationships with friends, teammates and family."
+date: 2026-09-01
 auth: Ted Steel
 categories: [book-reviews]
 review: A
-weight: 100001
-serieswordcount: 4000000
+weight: 100030
+serieswordcount: 4300000
 name: "Player Manager"
 links:
     amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0CCJYPD2Z
     audible: https://www.audible.com/pd/Player-Manager-A-Sports-Progression-Fantasy-Audiobook/B0CC33WJ5F
-    royal_road: https://www.royalroad.com/fiction/58187/player-manager-a-sports-progression-fantasy
+    ted steel: https://soccersupremo.com/
 aliases: [/book-reviews/player_manager]
-tags: [completed, series, litrpg, male-lead, female-lead]
-sentence: "A progression fantasy set in the modern world, perfect for fans of Football Manager, the FIFA games, and last-minute disallowed goals."
-search_terms: "Soccer Supremo Max Best Football Manager Championship Manager"
+tags: [completed, series, litrpg, male-lead]
+sentence: "A sports progression story about a smart ass guy on this side of poor that gains the power of seeting a football based system. Very grounded and real life. Best part are how he learns to form deeper and meaningful relationships with friends, teammates and family."
+search_terms: "Soccer Supremo Max Best Football Manager Championship Manager Dictator of Football"
 read_through: Player Manager and Soccer Supremo Completed, DoF Book 1
 recommended_books:
-  - slug: player_manager_2
-    comment: "I like how both books build their worlds around a close-knit community."
-  - slug: mother_of_learning
-    comment: "The protagonist's gradual progression has a similar feel."
+  - slug: 
+    comment: 
+  - slug: 
+    comment: 
 ---
 
 ## Blurb
 
-but I want each of the headers to have decreasing sizes from each othre like in markdown
+Could a seemingly average Premier League fan oversee a football club better than a top manager? Max is starting to think so . . .
 
-Could a seemingly average Premier League fan oversee a football club better than a top manager? Max is starting to think so.
+Max Best is not living his—ahem—best life. His job’s a drag, his home’s a shooting gallery, his hopes are nil, and lately, even his beloved game of football has devolved from a chaotic, ecstatic delight into a cold, calculating equation complete with stats, tech terms, and mindless lingo. But then Max rescues a mysterious old man from a mugging. “Nick” seems friendly enough . . . until he innocently asks his saviour, “Would you sell your soul to be a top football manager?"
 
-Max Best is not living his — ahem — best life. His job's a drag, his home's a shooting gallery, his hopes are nil, and lately, even his beloved game of football has devolved from a chaotic, ecstatic delight into a cold, calculating equation of stats, tech terms, and mindless lingo.
+Naturally, Max says yes, and in that instant, everything changes. Suddenly, whenever he watches a footie match, the skills and attributes of every player are visible to him within an eyes-only display. While he’s terrified at first, he quickly learns to appreciate his abilities—even embracing them to gain his own level-ups and experience. And he’s going to need them.
 
-Then Max rescues a mysterious old man from a mugging. "Nick" seems friendly enough until he innocently asks his savior, "Would you sell your soul to be a top football manager?" Naturally, Max says yes, and in that instant, everything changes. Suddenly, whenever he watches a match, the skills and attributes of every player are laid out in front of him in an eyes-only display.
+Because his otherworldly talent is about to have a massive effect on his real-world existence, catapulting him from small local matches to the insanity of top-tier football. But the more he succeeds, the more he’s torn between the simple, happy fanatic he once was and the master of the pitch he’s becoming. Soon Max will have to ask himself: Is football really a matter of life or death? Or is there something more important worth fighting for?
 
-Big deal. But will Max ever realise he's holding a winning lottery ticket? And is this ability a super power... or a curse?
+Ted Lasso meets Moneyball in the first volume of this hilarious and addictive football fantasy.
 
 Player Manager is a progression fantasy set in the modern world. It's perfect for fans of Football Manager, the FIFA games, and last-minute disallowed goals.
 
