@@ -305,7 +305,7 @@ const reviewMarkdown =
           </div>
         </div>
       </article>       
-      <div class="mt-8 text-left">
+      <div id="review-read-date" class="mt-8 text-left">
         <p class = "text-green-200!" >Read On:    {dateString}</p>
         {entry.data.read_through && (
           <p class = "text-green-200!">Read To:    {entry.data.read_through}</p>
@@ -345,8 +345,10 @@ const reviewMarkdown =
             item.append(link);
             list.append(item);
           });
-             nav.append(list);
-          headings[0].before(nav);
+
+          nav.append(list);
+          const readDate = document.querySelector('#review-read-date');
+          if (readDate) readDate.before(nav);
         }
       }
     </script>  
