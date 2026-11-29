@@ -161,8 +161,8 @@ aliases: [/reviews/<slug>]
 tags: [in-progress, litrpg]
 sentence: "Official tagline or first hook sentence."
 series_name: "Series Name"
-+series_order: 1
-+recommended_books:
+series_order: 1
+recommended_books:
   - slug: another_book
     comment: "Why this book is similar."
   - slug: another_book 2
