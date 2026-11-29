@@ -5,7 +5,7 @@ description: >-
   Use when the user is requesting a new review or a review scaffold or template.
 ---
 
-# Book review template (Samreay)
+# Book review template 
 
 ## When this applies
 
