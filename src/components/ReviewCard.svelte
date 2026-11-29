@@ -64,6 +64,7 @@
   let coverReady = $state(true);
   let figureEl: HTMLElement | undefined = $state();
   let textPanelEl: HTMLDivElement | undefined = $state();
+  let descriptionEl: HTMLParagraphElement | undefined = $state();
   let textPanelTooTall = $state(false);
 
   function selectedCoverMatches(img: HTMLImageElement): boolean {
@@ -94,9 +95,32 @@
     void post.sentence;
 
     const measure = () => {
-      if (!figureEl || !textPanelEl) return;
+      if (!figureEl || !textPanelEl || !descriptionEl) return;
+
+      // Measure at the normal font size even if this card was previously
+      // switched to the smaller size.
+      descriptionEl.classList.remove('text-lg', 'sm:text-base');
+      descriptionEl.classList.add('text-xl', 'sm:text-lg');
+
+      const style = getComputedStyle(textPanelEl);
+      const padding =
+        parseFloat(style.paddingTop) + parseFloat(style.paddingBottom);
+      const contentHeight = Array.from(textPanelEl.children).reduce((sum, child) => {
+        const childStyle = getComputedStyle(child);
+        return sum
+          + child.getBoundingClientRect().height
+          + parseFloat(childStyle.marginTop)
+          + parseFloat(childStyle.marginBottom);
+      }, padding);
+
       textPanelTooTall =
-        textPanelEl.scrollHeight > textPanelEl.clientHeight + 1;
+        contentHeight > figureEl.getBoundingClientRect().height + 1;
+
+      // Restore the class list to match the reactive state.
+      descriptionEl.classList.toggle('text-xl', !textPanelTooTall);
+      descriptionEl.classList.toggle('sm:text-lg', !textPanelTooTall);
+      descriptionEl.classList.toggle('text-lg', textPanelTooTall);
+      descriptionEl.classList.toggle('sm:text-base', textPanelTooTall);
     };
 
     measure();
@@ -306,7 +330,10 @@
                         <span class="leader">{post.name}</span>
                       </p>
                     </div>
-                    <p class="text-green-300 px-3 {textPanelTooTall ? 'text-lg sm:text-base' : 'text-xl sm:text-lg'}">
+                    <p
+                        bind:this={descriptionEl}
+                        class="text-green-300 px-3 {textPanelTooTall ? 'text-lg sm:text-base' : 'text-xl sm:text-lg'}"
+                      >
                       {post.sentence}
                     </p>
                   {:else}
