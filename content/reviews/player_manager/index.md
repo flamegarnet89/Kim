@@ -3,7 +3,7 @@ series_name: "Player Manager"
 series_order: 1
 title: "A Review of Ted Steel's 'Player Manager'"
 short_title: "PM Book 1"
-description: "A sports progression story about a smart ass guy on this side of poor that gains the power of seeting a football based system. Very grounded and real life. Best part are how he learns to form deeper and meaningful relationships with friends, teammates and family."
+description: "A sports progression story about a smart ass guy on this side of poor that gains the power of seeting a football based system. Very grounded and real life. Best part is how he learns to form deeper and meaningful relationships with friends, teammates and family."
 date: 2026-09-01
 auth: Ted Steel
 categories: [book-reviews]
@@ -17,7 +17,7 @@ links:
     others: https://soccersupremo.com/
 aliases: [/book-reviews/player_manager]
 tags: [ongoing, series, litrpg, male-lead]
-sentence: "A sports progression story about a smart ass guy on this side of poor that gains the power of seeting a football based system. Very grounded and real life. Best part are how he learns to form deeper and meaningful relationships with friends, teammates and family."
+sentence: "A sports progression story about a smart ass guy on this side of poor that gains the power of seeting a football based system. Very grounded and real life. Best part is how he learns to form deeper and meaningful relationships with friends, teammates and family."
 search_terms: "Soccer Supremo Max Best Football Manager Championship Manager Dictator of Football"
 read_through: Player Manager and Soccer Supremo Completed, DoF Book 1
 
