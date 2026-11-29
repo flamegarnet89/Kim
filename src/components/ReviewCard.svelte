@@ -96,7 +96,7 @@
     const measure = () => {
       if (!figureEl || !textPanelEl) return;
       textPanelTooTall =
-        textPanelEl.scrollHeight > figureEl.getBoundingClientRect().height + 1;
+        textPanelEl.scrollHeight > textPanelEl.clientHeight + 1;
     };
 
     measure();
@@ -301,16 +301,14 @@
                   class="flex flex-col {layout === 'all-posts' ? 'all-posts-review-content text-left min-h-[13.25rem] px-4 pt-0 pb-4' : 'justify-between p-4 text-center'} side-card-content"
                 >
                   {#if layout === 'wide'}
-                    <div class="flex flex-col gap-2">
-                      <div class="rating">
-                        <p class="small rating-{post.review}">
-                          <span class="leader">{post.name}</span>
-                        </p>
-                      </div>
-                      <p class="text-green-300 px-3 {textPanelTooTall ? 'text-lg sm:text-base' : 'text-xl sm:text-lg'}">
-                        {post.sentence}
+                    <div class="rating mb-2">
+                      <p class="small rating-{post.review}">
+                        <span class="leader">{post.name}</span>
                       </p>
                     </div>
+                    <p class="text-green-300 px-3 {textPanelTooTall ? 'text-lg sm:text-base' : 'text-xl sm:text-lg'}">
+                      {post.sentence}
+                    </p>
                   {:else}
                     {#if post.readOn}
                       <p class="text-sm text-green-300">
