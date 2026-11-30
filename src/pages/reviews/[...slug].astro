@@ -222,7 +222,7 @@ const reviewMarkdown =
   `**Author:** ${entry.data.auth}\n\n` +
   `**Links:** ${linkList}\n\n` +
   `**Summary:** ${entry.data.description}\n\n` +
-  `**Hook:** ${entry.data.sentence}\n\n*********\n` +
+  `**Hook:** ${entry.data.description}\n\n*********\n` +
   (entry.body ?? '');
 ---
 <BaseLayout title={entry.data.name} description={ogDescription} image={ogImage} type="article">
