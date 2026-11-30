@@ -41,11 +41,20 @@ I'm a longtime sports anime/manga enthusiast so all my football/soccer knowledge
 And well, those anime/manga were all years ago for me, except of Ao Ashi. I know absolutely nothing about British pro football. But it was simple to follow with some of googling. I think if you don't understand something, it's worth it to take a pause and watching some how to video explanation, then, come back.
 
 ## Pros
-I love how grounded it feels, other than the nature of the “curse” and Nik. Nik is hella annoying and kinda infuriating, butting into this cool story but yeah, the author works it out to make them both be on the same-ish side. And to fit them into the grounded setting of the story. 
 
-The British culture + football league + football culture were a wonderful new world to get lost into for like 4 mil words. All the new things I learned throughout this series were very fulfilling. Worldbuilding at its finest because it isn’t really 😂 I’m just not from Britain or follow football so no need to read about some fantasy worldwhen you can just focus on the other side of the globe.
+I love how grounded it feels. Though it is not explicitly written as slice-of-life, it has very strong elements of it. Especially in the first half of Player Manager. I adore slice-of-life. It's my favourite genre, my bread and butter. We follow Max around as he figures out the curse and how it works. Then, how he can use it to make make life worth living. We follow him around basically every single day and there is progress each time which feel satisfying. 
+
+My favourite part of the story is the human connection and how it affects the emotional core of the story. I adore how it is done here. Max is a difficult person to be around because he has such a chip on his shoulder and a difficult-ish background. So throughout the series, you see hints and bits of his good sides peak through his prickly shell and it is so. Dang. Catharthic😖! The other characters represent the reader a lot of times and we sometimes want to dig under this stubborn shell to what makes him tick. And then, when we get that, well. It is so much easier to feel the emotional weight of regular life mixed with a competitive sport. So well done.
+
+The best side of Max is when he is with those younger than him. He lets down his guard completely(so he's not being infuriating) and it's a joy to read how charismatic and magnetic he becomes. He shines best when these kids/teens and football are present and combined. Then, he's just all cool and admirable. I don't see these type of relationships all that much in any progression type stories I read. So, just for this aspect, I rate the series highly. 
+
+The British culture + football league + fooWhile the football tactics and matches are of secondary importance to me, it is the medium that allows the parts I like to exist. All the new things I learned throughout this series were very fulfilling. Worldbuilding at its finest because it isn’t really, its based on the real world 😂 I’m just not from Britain or follow IRL football. So, no need to read about some fantasy world when you can just focus on the other side of the globe and get the worldbuilding you need 😁 
 
 ## Cons
+
+The nature of the “curse” and Nik at the first half of the series at least, does soetimes make the this realistic sports progression story feel too fantastical to it's detriment. Nik is hella annoying, jarring and kinda infuriating, butting into this cool realistic story but the author works it out to make them both be on the same-ish side. And to fit them into the grounded setting of the story. Eventually. He kinda disappears for good chunks of the story later on so just push through!
+
+Yeah, in general, the first 3-4 books ha
 
 #### Chapter 8
 
