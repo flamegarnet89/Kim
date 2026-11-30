@@ -24,13 +24,7 @@ read_through: Player Manager and Soccer Supremo Completed, DoF Book 1
 
 ## Blurb
 
-Could a seemingly average Premier League fan oversee a football club better than a top manager? Max is starting to think so . . .
-
-Max Best is not living his—ahem—best life. His job’s a drag, his home’s a shooting gallery, his hopes are nil, and lately, even his beloved game of football has devolved from a chaotic, ecstatic delight into a cold, calculating equation complete with stats, tech terms, and mindless lingo. But then Max rescues a mysterious old man from a mugging. “Nick” seems friendly enough . . . until he innocently asks his saviour, “Would you sell your soul to be a top football manager?"
-
-Naturally, Max says yes, and in that instant, everything changes. Suddenly, whenever he watches a footie match, the skills and attributes of every player are visible to him within an eyes-only display. While he’s terrified at first, he quickly learns to appreciate his abilities—even embracing them to gain his own level-ups and experience. And he’s going to need them.
-
-Because his otherworldly talent is about to have a massive effect on his real-world existence, catapulting him from small local matches to the insanity of top-tier football. But the more he succeeds, the more he’s torn between the simple, happy fanatic he once was and the master of the pitch he’s becoming. Soon Max will have to ask himself: Is football really a matter of life or death? Or is there something more important worth fighting for?
+Max Best is too smart for a normal career, but too poor to further his education. He has a dead-end job, and he's stuck there. That's until a chance encounter gives him new abilities - he can see the attributes of soccer players. Big deal. But will Max ever realise he's holding a winning lottery ticket?
 
 Ted Lasso meets Moneyball in the first volume of this hilarious and addictive football fantasy.
 
