@@ -93,6 +93,7 @@
 
     void post.name;
     void post.sentence;
+    void post.tags;
 
     const measure = () => {
       if (!figureEl || !textPanelEl || !descriptionEl) return;
@@ -112,9 +113,33 @@
           + parseFloat(childStyle.marginTop)
           + parseFloat(childStyle.marginBottom);
       }, padding);
+      
+      // Measure a copy at the normal description size, without the
+      // justify-between spacing that only applies when the panel has room.
+      const clone = textPanelEl.cloneNode(true) as HTMLDivElement;
+      const description = clone.querySelector('.wide-card-description');
+      if (!description) return;
+
+      description.classList.remove('text-lg', 'sm:text-base');
+      description.classList.add('text-xl', 'sm:text-lg');
+      Object.assign(clone.style, {
+        position: 'absolute',
+        left: '-100000px',
+        top: '0',
+        width: `${textPanelEl.getBoundingClientRect().width}px`,
+        height: 'auto',
+        minHeight: '0',
+        maxHeight: 'none',
+        justifyContent: 'flex-start',
+        visibility: 'hidden',
+      });
+
+      textPanelEl.parentElement?.append(clone);
+      const naturalHeight = clone.scrollHeight;
+      clone.remove();
 
       textPanelTooTall =
-        contentHeight > figureEl.getBoundingClientRect().height + 1;
+        naturalHeight > figureEl.getBoundingClientRect().height + 1;
 
       // Restore the class list to match the reactive state.
       descriptionEl.classList.toggle('text-xl', !textPanelTooTall);
@@ -330,10 +355,7 @@
                         <span class="leader">{post.name}</span>
                       </p>
                     </div>
-                    <p
-                        bind:this={descriptionEl}
-                        class="text-green-300 px-3 {textPanelTooTall ? 'text-lg sm:text-base' : 'text-xl sm:text-lg'}"
-                      >
+                    <p class="wide-card-description text-green-300 px-3 {textPanelTooTall ? 'text-lg sm:text-base' : 'text-xl sm:text-lg'}">
                       {post.sentence}
                     </p>
                   {:else}
