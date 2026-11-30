@@ -62,6 +62,7 @@
     : '(min-width: 640px) 150px, calc((100vw - 112px) / 3)');
   let imgEl: HTMLImageElement | undefined = $state();
   let coverReady = $state(true);
+  let cardEl: HTMLElement | undefined = $state();
   let figureEl: HTMLElement | undefined = $state();
   let textPanelEl: HTMLDivElement | undefined = $state();
   let descriptionEl: HTMLParagraphElement | undefined = $state();
@@ -86,7 +87,7 @@
   });
 
   $effect(() => {
-    if (layout !== 'wide' || !figureEl || !textPanelEl) {
+    if (layout !== 'wide' || !cardEl || !figureEl || !textPanelEl) {
       textPanelTooTall = false;
       return;
     }
@@ -96,36 +97,25 @@
     void post.tags;
 
     const measure = () => {
-      if (!figureEl || !textPanelEl || !descriptionEl) return;
+     if (!cardEl || !figureEl || !descriptionEl) return;
 
-      // Measure at the normal font size even if this card was previously
-      // switched to the smaller size.
+      // Check the card's natural height with the normal description size.
       descriptionEl.classList.remove('text-lg', 'sm:text-base');
       descriptionEl.classList.add('text-xl', 'sm:text-lg');
+      const tooTall =
+        cardEl.getBoundingClientRect().height >
+        figureEl.getBoundingClientRect().height + 1;
 
-      const style = getComputedStyle(textPanelEl);
-      const padding =
-        parseFloat(style.paddingTop) + parseFloat(style.paddingBottom);
-      const contentHeight = Array.from(textPanelEl.children).reduce((sum, child) => {
-        const childStyle = getComputedStyle(child);
-        return sum
-          + child.getBoundingClientRect().height
-          + parseFloat(childStyle.marginTop)
-          + parseFloat(childStyle.marginBottom);
-      }, padding);
-      
-      textPanelTooTall =
-        contentHeight > figureEl.getBoundingClientRect().height + 1;
-
-      // Restore the class list to match the reactive state.
-      descriptionEl.classList.toggle('text-xl', !textPanelTooTall);
-      descriptionEl.classList.toggle('sm:text-lg', !textPanelTooTall);
-      descriptionEl.classList.toggle('text-lg', textPanelTooTall);
-      descriptionEl.classList.toggle('sm:text-base', textPanelTooTall);
+      textPanelTooTall = tooTall;
+      descriptionEl.classList.toggle('text-xl', !tooTall);
+      descriptionEl.classList.toggle('sm:text-lg', !tooTall);
+      descriptionEl.classList.toggle('text-lg', tooTall);
+      descriptionEl.classList.toggle('sm:text-base', tooTall);
     };
 
     measure();
     const observer = new ResizeObserver(measure);
+    observer.observe(cardEl);
     observer.observe(figureEl);
     observer.observe(textPanelEl);
     void document.fonts.ready.then(measure);
@@ -238,7 +228,10 @@
       href={post.link}
     >
       <div class="card_layer">
-        <article class={`review-summary ${layout === 'all-posts' ? '' : `review-${post.review}`}`}>
+        <article
+          bind:this={cardEl}
+          class={`review-summary ${layout === 'all-posts' ? '' : `review-${post.review}`}`}
+        >
           <div class="bg2">
             <div class="bg-inner flex flex-col {layout === 'wide' ? 'md:flex-row' : ''} w-full bg-green-700">
             {#if onToggleBookmark}
