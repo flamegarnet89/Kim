@@ -42,7 +42,7 @@ const allTags = [...entry.data.tags, ...linkTags];
               <div class="rating">
                 <p class={`rating-${r} mt-0 mb-4 og-title`}>{entry.data.name}</p>
               </div>
-              <p class="og-sentence text-green-400">{entry.data.sentence}</p>
+              <p class="og-sentence text-green-400">{entry.data.description}</p>
               <div>
                 <ul class="flex flex-wrap font-medium -m-1 justify-center og-tags">
                   {allTags.map((tag) => (
