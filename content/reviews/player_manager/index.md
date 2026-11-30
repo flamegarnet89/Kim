@@ -38,11 +38,18 @@ Player Manager is a progression fantasy set in the modern world. It's perfect fo
 
 ## Thoughts
 
-Love this. The first like 3-4 books has some highs, lots of lows and some growing pains. But from then on, it has a gradual but upwards trajectory of enjoyment. The lows slowly reduce in frequency and the highs stay. Just an FYI that "Player Manager" in the title here means Player AND Manager, not being a Manager of Players. So the story progression involves both as a player and a manager. Just FYI, so you don’t fight against the story when he also participate as a player later on haha.
+Love this. This had been with me through some health issues in my family near the lsst third so Max's situation got relatable to me in not desired way. But it did feel like a friend. I read this in a period of 
 
-Now, for the whole series. I'm a longtime sports anime/manga enthusiast so all my football/soccer knowledge came from my experience in Captain Tsubasa(Watched on TV when young. Man, was this really old and reflected that time period. 6-7/10), Giant Killing(Think  liked it, 8/10, but I remember nothing lol), Hungry Heart: Wild Striker, Inazuma Eleven(Actually, good? 9/10), Whistle!(Good, 9/10!) and Ao Ashi(Favourite!). I know absolutely nothing about British pro football. But it was simple to follow with a bit of googling.
+The first like 3-4 books has some highs, lots of lows and some growing pains. But from then on, it has a gradual but upwards trajectory of enjoyment. The lows slowly reduce in frequency and the highs stay. Just an FYI that "Player Manager" in the title here means Player AND Manager, not being a Manager of Players. So the story progression involves both as a player and a manager. Just FYI, so you don’t fight against the story when he also participate as a player later on haha.
 
-I love how grounded it feels disregarding the nature of the “curse” and Nik. But after awhile, the author figures out how he wants Nik to fit into the grounded setting of the story. The British culture + football league + football culture were a wonderful new world to get lost into for like 4 mil words. All the new things I learned throughout this series were very fulfilling. Worldbuilding at its finest because it isn’t really 😂 I’m just not from Britain or follow football so no need to read about some fantasy worldwhen you can just focus on the other side of the globe.
+I'm a longtime sports anime/manga enthusiast so all my football/soccer knowledge came from my experience in Captain Tsubasa(Watched on TV when young. Man, was this really old and reflected that time period. 6-7/10), Giant Killing(Think  liked it, 8/10, but I remember nothing lol), Hungry Heart: Wild Striker(7/10. Not a fan of the design), Inazuma Eleven(Actually, good? Fantastical. I really liked it. 9/10), Whistle!(Good, more grounded and technical. 9/10!) and Ao Ashi(Favourite! Lots of groundedness and easy to understand tactics). 
+
+And well, those anime/manga were all years ago for me, except of Ao Ashi. I know absolutely nothing about British pro football. But it was simple to follow with some of googling. I think if you don't understand something, it's worth it to take a pause and watching some how to video explanation, then, come back.
+
+## Pros
+I love how grounded it feels, other than the nature of the “curse” and Nik. Nik is hella annoying and kinda infuriating, butting into this cool story but yeah, the author works it out to make them both be on the same-ish side. And to fit them into the grounded setting of the story. 
+
+The British culture + football league + football culture were a wonderful new world to get lost into for like 4 mil words. All the new things I learned throughout this series were very fulfilling. Worldbuilding at its finest because it isn’t really 😂 I’m just not from Britain or follow football so no need to read about some fantasy worldwhen you can just focus on the other side of the globe.
 
 ### Chapter 1
 
