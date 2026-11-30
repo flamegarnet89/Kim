@@ -330,7 +330,10 @@
                         <span class="leader">{post.name}</span>
                       </p>
                     </div>
-                    <p class="wide-card-description text-green-300 px-3 {textPanelTooTall ? 'text-lg sm:text-base' : 'text-xl sm:text-lg'}">
+                    <p
+                      bind:this={descriptionEl}
+                      class="wide-card-description text-green-300 px-3 {textPanelTooTall ? 'text-lg sm:text-base' : 'text-xl sm:text-lg'}"
+                    >
                       {post.sentence}
                     </p>
                   {:else}
