@@ -38,7 +38,11 @@ Player Manager is a progression fantasy set in the modern world. It's perfect fo
 
 ## Thoughts
 
-*Book 8 spoilers ahead! Decided to keep a record off Royal Road because once a book is stubbed, Idk what happens to the comments of those chapters 😅
+Love this. The first like 3-4 books has some highs, lots of lows and some growing pains. But from then on, it has a gradual but upwards trajectory of enjoyment. The lows slowly reduce in frequency and the highs stay. Just an FYI that "Player Manager" in the title here means Player AND Manager, not being a Manager of Players. So the story progression involves both as a player and a manager. Just FYI, so you don’t fight against the story when he also participate as a player later on haha.
+
+Now, for the whole series. I'm a longtime sports anime/manga enthusiast so all my football/soccer knowledge came from my experience in Captain Tsubasa(Watched on TV when young. Man, was this really old and reflected that time period. 6-7/10), Giant Killing(Think  liked it, 8/10, but I remember nothing lol), Hungry Heart: Wild Striker, Inazuma Eleven(Actually, good? 9/10), Whistle!(Good, 9/10!) and Ao Ashi(Favourite!). I know absolutely nothing about British pro football. But it was simple to follow with a bit of googling.
+
+I love how grounded it feels disregarding the nature of the “curse” and Nik. But after awhile, the author figures out how he wants Nik to fit into the grounded setting of the story. The British culture + football league + football culture were a wonderful new world to get lost into for like 4 mil words. All the new things I learned throughout this series were very fulfilling. Worldbuilding at its finest because it isn’t really 😂 I’m just not from Britain or follow football so no need to read about some fantasy worldwhen you can just focus on the other side of the globe.
 
 ### Chapter 1
 
