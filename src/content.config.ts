@@ -12,7 +12,6 @@ const reviews = defineCollection({
       title: z.string(),
       name: z.string(),
       description: z.string(),
-      sentence: z.string(),
       date: z.coerce.date(),
       read_on: z.coerce.date().optional(),
       auth: z.string(),
