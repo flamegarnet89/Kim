@@ -64,7 +64,6 @@
   let coverReady = $state(true);
   let cardEl: HTMLElement | undefined = $state();
   let figureEl: HTMLElement | undefined = $state();
-  let textPanelEl: HTMLDivElement | undefined = $state();
   let descriptionEl: HTMLParagraphElement | undefined = $state();
   let textPanelTooTall = $state(false);
 
@@ -87,7 +86,7 @@
   });
 
   $effect(() => {
-    if (layout !== 'wide' || !cardEl || !figureEl || !textPanelEl) {
+    if (layout !== 'wide' || !cardEl || !imgEl) {
       textPanelTooTall = false;
       return;
     }
@@ -97,13 +96,13 @@
     void post.tags;
 
     const measure = () => {
-     if (!cardEl || !figureEl || !descriptionEl) return;
+     if (!cardEl || !imgEl || !descriptionEl) return;
 
       // Check the card's natural height with the normal description size.
       descriptionEl.classList.remove('text-lg', 'sm:text-base');
       descriptionEl.classList.add('text-xl', 'sm:text-lg');
       const cardContentEl = cardEl.querySelector<HTMLElement>('.bg-inner');
-      if (!cardContentEl || !imgEl) return;
+      if (!cardContentEl) return;
 
       const tooTall =
         cardContentEl.getBoundingClientRect().height >
@@ -119,8 +118,7 @@
     measure();
     const observer = new ResizeObserver(measure);
     observer.observe(cardEl);
-    observer.observe(figureEl);
-    observer.observe(textPanelEl);
+    observer.observe(imgEl);
     void document.fonts.ready.then(measure);
 
     return () => observer.disconnect();
@@ -318,7 +316,6 @@
                    which is real HTML weight across ~160 reviews. -->
               {#if layout === 'wide' || layout === 'all-posts'}
                 <div
-                  bind:this={textPanelEl}
                   class="flex flex-col {layout === 'all-posts' ? 'all-posts-review-content text-left min-h-[13.25rem] px-4 pt-0 pb-4' : 'justify-between p-4 text-center'} side-card-content"
                 >
                   {#if layout === 'wide'}
