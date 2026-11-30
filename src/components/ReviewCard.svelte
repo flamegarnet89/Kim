@@ -102,9 +102,12 @@
       // Check the card's natural height with the normal description size.
       descriptionEl.classList.remove('text-lg', 'sm:text-base');
       descriptionEl.classList.add('text-xl', 'sm:text-lg');
+      const cardContentEl = cardEl.querySelector<HTMLElement>('.bg-inner');
+      if (!cardContentEl || !imgEl) return;
+
       const tooTall =
-        cardEl.getBoundingClientRect().height >
-        figureEl.getBoundingClientRect().height + 1;
+        cardContentEl.getBoundingClientRect().height >
+        imgEl.getBoundingClientRect().height + 1;
 
       textPanelTooTall = tooTall;
       descriptionEl.classList.toggle('text-xl', !tooTall);
