@@ -58,20 +58,14 @@ Yeah, in general, the first 3-4 books are when the more irritating part of Max's
 
 The other part that bothered me immensely was how the author portrayed Max and his male gaze. Every good looking woman he meets at random, he flirts with kinda sleazily. He's just annoyingly horny, the big dog, always having one-night stands with random joggers. Btw, I am female 🙂 So this annoyed me the shit out of me. This lessened in frequency once he gets with his future wife. But there's still this male gaze-y aspect to their relationship where Max feels free to look, admire and flirt with other women as long as nothing comes of it. Fair to the wife, she knows and is the playful type so presumeably, she has the same thing. I absolutely, 200% can' relate so I just ignored it all. Luckily, in the later parts of the series, like the very end of Player Manager and it's sequel, this whole part just forgotten.
 
-#### Chapter 8
+## Book 1 Real Time Reactions
 
-I feel like the author is a great predictor? High level planner/outliner? Cause right after I complained about not having some genuine heart to hearts/real talk, we get one with Zach 😂 And find out why he became hot from cold at July 1 😂
+I am a quarter into Book 1 and I am getting really invested haha. When I started, it was a bit alien because a lot of the culture bits of England like the slang, the places and then you add in all the football jargon as well as all the divisions and athletes. Still finding the very casual sex flings and stuff off putting but he doesn’t linger so ah well. But once Max got to Ziggy and did his trial, I am starting to lock in. And then I got this bit of surprising piece of writing:
 
-——
+#### Chapter 26
 
-Lol, so he is just an energetic puppy 😂
-
-And hmmm, what if Sam doesn’t to leave?
-
-——-
-
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">When it came to quality, I was on a desert island. Pascal and Youngster were swimming towards me as fast as they could. Henri was on an air mattress holding a shiny metal sheet under his face. Sharknado was going super fast in a huge zigzag that brought him little closer. Zach was on a fast dinghy but had decided to replace the engine with sticks of dynamite that he was tossing into the water behind him to make himself go 'real fast'. Then loads of Exit Trials kids were in water wings splashing around having a lovely old time.</button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Or just spit it out. I really, really, didn’t want to. But at least it would be out in the open, and they > wouldn’t put me in this situation again.</button>
 > 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Yeah, I was going to have to carry the team for a while.</button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">How do you increase bravery? Practice.</button>
 
-Oh man, this passage is lovely, the imagery and the vibe it’s showing, like I can just imagine Max sitting there quietly, with one corner smiling in a mix of fondness and wryness or something haha All paternal, liking the vibes ☺️
+Like guh, it just made me sit up and all my attention sharpened to what is happening. Like the chapter is called Bravery. And Max was being Max, brain firing on all cylinders on Attributes and training and he was wondering if you can improve Technique just like that, how would one go about improving Bravery? And then this sceneeeee 🙌 It was so beautiful! Lyrical? Good prose? Good writing?? Part of it was that I was not expecting this sudden depth/realness/careful thought in the writing? Idk, I really like it 😆
