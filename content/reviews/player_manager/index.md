@@ -4,7 +4,7 @@ series_order: 1
 title: "A Review of Ted Steel's 'Player Manager'"
 short_title: "PM Book 1"
 description: "A grounded sports progression story about a smart ass guy that gains a football-based system. Best part, the relationship building."
-date: 2026-09-01
+date: 2026-11-12
 auth: Ted Steel
 categories: [book-reviews]
 review: A
@@ -38,7 +38,7 @@ Player Manager is a progression fantasy set in the modern world. It's perfect fo
 
 ## Thoughts
 
-Love this. This had been with me through some health issues in my family near the lsst third so Max's situation got relatable to me in not desired way. But it did feel like a friend. I read this in a period of 
+Love this. This had been with me through some health issues in my family near the lsst third so Max's situation got relatable to me in not desired way. But it did feel like a friend. I read this in a period of 2+ months since 1st September and it was a wonderful ride reading how Max grows and matures (kind of) as an adult(lol). Spend long enough with something, and the familiarity absolutely endears itself to you. The football serves as the medium in which he grows and it is done wonderfully. 
 
 The first like 3-4 books has some highs, lots of lows and some growing pains. But from then on, it has a gradual but upwards trajectory of enjoyment. The lows slowly reduce in frequency and the highs stay. Just an FYI that "Player Manager" in the title here means Player AND Manager, not being a Manager of Players. So the story progression involves both as a player and a manager. Just FYI, so you don’t fight against the story when he also participate as a player later on haha.
 
@@ -50,6 +50,8 @@ And well, those anime/manga were all years ago for me, except of Ao Ashi. I know
 I love how grounded it feels, other than the nature of the “curse” and Nik. Nik is hella annoying and kinda infuriating, butting into this cool story but yeah, the author works it out to make them both be on the same-ish side. And to fit them into the grounded setting of the story. 
 
 The British culture + football league + football culture were a wonderful new world to get lost into for like 4 mil words. All the new things I learned throughout this series were very fulfilling. Worldbuilding at its finest because it isn’t really 😂 I’m just not from Britain or follow football so no need to read about some fantasy worldwhen you can just focus on the other side of the globe.
+
+## Cons
 
 ### Chapter 1
 
