@@ -335,18 +335,32 @@ const reviewMarkdown =
           list.style.listStyle = 'none';
           list.style.padding = '0';
           list.style.margin = '1.5rem auto';
-              headings.forEach((heading, index) => {
+          headings.forEach((heading, index) => {
             if (!heading.id) heading.id = `review-section-${index + 1}`;
-               const item = document.createElement('li');
-            item.className = 'm-0 inline-flex items-baseline gap-2 text-green-300';
-               const bullet = document.createElement('span');
+
+            const levelClass =
+              heading.tagName === 'H2'
+                ? 'text-xl! sm:text-lg!'
+                : heading.tagName === 'H3'
+                  ? 'text-lg! sm:text-base!'
+                  : heading.tagName === 'H4'
+                    ? 'text-lg! sm:text-base! font-normal'
+                    : 'text-base! sm:text-sm!';
+
+            const item = document.createElement('li');
+            item.className =
+              `m-0 inline-flex items-baseline gap-2 text-green-300 ${levelClass}`;
+
+            const bullet = document.createElement('span');
             bullet.textContent = '•';
             bullet.setAttribute('aria-hidden', 'true');
-               const link = document.createElement('a');
+
+            const link = document.createElement('a');
             link.href = `#${heading.id}`;
-            link.textContent = heading.textContent.trim();            
+            link.textContent = heading.textContent.trim();
             link.className =
-              'no-under text-xl! sm:text-lg! text-green-300! underline hover:text-green-400!';
+              `no-under ${levelClass} text-green-300! underline hover:text-green-400!`;
+
             item.append(bullet);
             item.append(link);
             list.append(item);
