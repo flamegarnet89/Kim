@@ -276,6 +276,12 @@
     @apply text-[1.5rem] sm:text-[2rem] leading-snug sm:leading-normal;
   }
 
+  /* Justify the main text of blog posts and book reviews. */
+  > p,
+  .review-article p {
+    text-align: justify;
+  }
+
   blockquote p {
     @apply my-0 py-4 px-8 italic border-l-4 border-green-400 text-green-400;
   }
