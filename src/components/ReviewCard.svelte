@@ -114,7 +114,8 @@
           + parseFloat(childStyle.marginBottom);
       }, padding);
       
-      contentHeight > figureEl.getBoundingClientRect().height + 1;
+      textPanelTooTall =
+        contentHeight > figureEl.getBoundingClientRect().height + 1;
 
       // Restore the class list to match the reactive state.
       descriptionEl.classList.toggle('text-xl', !textPanelTooTall);
