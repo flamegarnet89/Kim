@@ -64,6 +64,7 @@ I am a quarter into Book 1 and I am getting really invested haha. When I started
 
 #### Chapter 26
 
+
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Or just spit it out. I really, really, didn’t want to. But at least it would be out in the open, and they > wouldn’t put me in this situation again.</button>
 > 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">How do you increase bravery? Practice.</button>
