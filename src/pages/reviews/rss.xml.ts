@@ -16,7 +16,7 @@ export async function GET(context: APIContext) {
     customData: '<language>en-us</language>',
     items: sorted.map((entry) => ({
       title: `${entry.data.name} by ${entry.data.auth}`,
-      description: entry.data.sentence,
+      description: entry.data.description,
       author: entry.data.auth,
       pubDate: entry.data.date,
       link: `/reviews/${entry.id}/`,
