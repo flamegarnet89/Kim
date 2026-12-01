@@ -317,6 +317,44 @@ const reviewMarkdown =
       const article = document.querySelector('.review-article');
       if (article) {
         const headings = [...article.querySelectorAll('h2, h3, h4, h5, h6')];
+
+        headings.forEach((sectionHeading) => {
+          const level = Number(sectionHeading.tagName.slice(1));
+          const sectionContent = [];
+          let sibling = sectionHeading.nextElementSibling;
+
+          while (sibling) {
+            const siblingLevel = /^H[2-6]$/.test(sibling.tagName)
+              ? Number(sibling.tagName.slice(1))
+              : null;
+            if (siblingLevel !== null && siblingLevel <= level) break;
+            sectionContent.push(sibling);
+            sibling = sibling.nextElementSibling;
+          }
+
+          const toggle = document.createElement('button');
+          toggle.type = 'button';
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.style.cssText =
+            'display:block;width:100%;padding:0;border:0;background:transparent;color:inherit;font:inherit;text-align:inherit;cursor:pointer';
+
+          while (sectionHeading.firstChild) {
+            toggle.append(sectionHeading.firstChild);
+          }
+          sectionHeading.append(toggle);
+
+          sectionContent.forEach((element) => {
+            element.hidden = true;
+          });
+
+          toggle.addEventListener('click', () => {
+            const expanded = toggle.getAttribute('aria-expanded') !== 'true';
+            toggle.setAttribute('aria-expanded', String(expanded));
+            sectionContent.forEach((element) => {
+              element.hidden = !expanded;
+            });
+          });
+        });
   
         if (headings.length > 0) {
           const nav = document.createElement('nav');
