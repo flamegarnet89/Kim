@@ -674,6 +674,39 @@
   background-color: transparent;
   color: inherit;
 }
+
+.review-outline-list,
+.review-outline-children {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  list-style: none;
+  padding: 0;
+}
+
+.review-outline-list {
+  margin: 1.5rem auto;
+}
+
+.review-outline-children {
+  margin: 0.25rem 0 0 1.25rem;
+  padding-left: 0.75rem;
+  border-left: 1px solid rgb(134 239 172 / 35%);
+}
+
+.review-outline-item {
+  display: block;
+  position: relative;
+}
+
+.review-outline-children > .review-outline-item::before {
+  content: "";
+  position: absolute;
+  left: -0.75rem;
+  top: 0.85em;
+  width: 0.75rem;
+  border-top: 1px solid rgb(134 239 172 / 35%);
+}
   
 /*
 .spoiler {
