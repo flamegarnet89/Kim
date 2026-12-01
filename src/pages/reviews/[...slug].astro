@@ -318,6 +318,7 @@ const reviewMarkdown =
       if (article) {
         const headings = [...article.querySelectorAll('h2, h3, h4, h5, h6')];
 
+        let openFirstSection = true;
         headings.forEach((sectionHeading) => {
           sectionHeading.dataset.sectionLabel = sectionHeading.textContent.trim();
           const sectionContent = [];
@@ -331,7 +332,9 @@ const reviewMarkdown =
 
           const toggle = document.createElement('button');
           toggle.type = 'button';
-          toggle.setAttribute('aria-expanded', 'false');
+          const initiallyExpanded = openFirstSection && sectionContent.length > 0;
+          if (initiallyExpanded) openFirstSection = false;
+          toggle.setAttribute('aria-expanded', String(initiallyExpanded));
           toggle.style.cssText =
             'display:block;width:100%;padding:0;border:0;background:transparent;color:inherit;font:inherit;text-align:inherit;cursor:pointer';
 
@@ -340,13 +343,13 @@ const reviewMarkdown =
           }
           const arrow = document.createElement('span');
           arrow.setAttribute('aria-hidden', 'true');
-          arrow.textContent = '▸';
+          arrow.textContent = initiallyExpanded ? '▾' : '▸';
           arrow.style.marginLeft = '0.5rem';
           toggle.append(arrow);
           sectionHeading.append(toggle);
 
           sectionContent.forEach((element) => {
-            element.hidden = true;
+            element.hidden = !initiallyExpanded;
           });
 
           toggle.addEventListener('click', () => {
