@@ -319,15 +319,11 @@ const reviewMarkdown =
         const headings = [...article.querySelectorAll('h2, h3, h4, h5, h6')];
 
         headings.forEach((sectionHeading) => {
-          const level = Number(sectionHeading.tagName.slice(1));
           const sectionContent = [];
           let sibling = sectionHeading.nextElementSibling;
 
           while (sibling) {
-            const siblingLevel = /^H[2-6]$/.test(sibling.tagName)
-              ? Number(sibling.tagName.slice(1))
-              : null;
-            if (siblingLevel !== null && siblingLevel <= level) break;
+            if (/^H[2-6]$/.test(sibling.tagName)) break;
             sectionContent.push(sibling);
             sibling = sibling.nextElementSibling;
           }
