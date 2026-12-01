@@ -472,7 +472,7 @@
   @apply text-sm;
 }
 .review-summary ul.review-card-tags.wide-card-tags li {
-  @apply text-lg;
+  @apply text-base;
 }
 @variant sm {
   .review-summary ul.review-card-tags.wide-card-tags li {
