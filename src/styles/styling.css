@@ -691,9 +691,19 @@
 
 .review-outline-children {
   --outline-branch-indent: 0.75rem;
-  margin: 0.5rem 0 0 1.25rem !important;
+  position: relative;
+  margin: 0 0 0 1.25rem !important;
   padding-left: var(--outline-branch-indent);
   gap: 0.5rem !important;
+  border-left: 1px solid rgb(134 239 172 / 35%);
+}
+
+.review-outline-children::before {
+  content: "";
+  position: absolute;
+  left: -1px;
+  top: -0.6875em;
+  height: 0.6875em;
   border-left: 1px solid rgb(134 239 172 / 35%);
 }
 
