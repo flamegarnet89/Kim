@@ -318,6 +318,14 @@ const reviewMarkdown =
       if (article) {
         const headings = [...article.querySelectorAll('h2, h3, h4, h5, h6')];
 
+        const h3Sample = document.createElement('h3');
+        h3Sample.style.position = 'absolute';
+        h3Sample.style.visibility = 'hidden';
+        h3Sample.textContent = 'Arrow size reference';
+        article.append(h3Sample);
+        const arrowSize = getComputedStyle(h3Sample).fontSize;
+        h3Sample.remove();
+
         let openFirstSection = true;
         headings.forEach((sectionHeading) => {
           sectionHeading.dataset.sectionLabel = sectionHeading.textContent.trim();
@@ -344,7 +352,7 @@ const reviewMarkdown =
           const arrow = document.createElement('span');
           arrow.setAttribute('aria-hidden', 'true');
           arrow.textContent = initiallyExpanded ? '▾' : '▸';
-          arrow.style.cssText = 'margin-left: 0.5rem; opacity: 0.5';
+          arrow.style.cssText = `margin-left: 0.5rem; opacity: 0.5; font-size: ${arrowSize}`;
           toggle.append(arrow);
           sectionHeading.append(toggle);
 
