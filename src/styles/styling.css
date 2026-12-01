@@ -690,8 +690,9 @@
 }
 
 .review-outline-children {
+  --outline-branch-indent: 0.75rem;
   margin: 0.5rem 0 0 1.25rem !important;
-  padding-left: 0.75rem;
+  padding-left: var(--outline-branch-indent);
   gap: 0.5rem !important;
   border-left: 1px solid rgb(134 239 172 / 35%);
 }
@@ -716,10 +717,10 @@
 .review-outline-children > .review-outline-item::before {
   content: "";
   position: absolute;
-  left: calc(-0.75rem - 1px);
+  left: calc(0px - var(--outline-branch-indent) - 1px);
   top: 50%;
   transform: translateY(-50%);
-  width: calc(0.75rem + 1px);
+  width: calc(var(--outline-branch-indent) + 1px);
   border-top: 1px solid rgb(134 239 172 / 35%);
 }
 
