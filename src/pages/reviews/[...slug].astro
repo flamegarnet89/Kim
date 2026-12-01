@@ -352,6 +352,7 @@ const reviewMarkdown =
           toggle.addEventListener('click', () => {
             const expanded = toggle.getAttribute('aria-expanded') !== 'true';
             toggle.setAttribute('aria-expanded', String(expanded));
+            arrow.textContent = expanded ? '▾' : '▸';
             sectionContent.forEach((element) => {
               element.hidden = !expanded;
             });
@@ -397,7 +398,7 @@ const reviewMarkdown =
 
             const link = document.createElement('a');
             link.href = `#${heading.id}`;
-            link.textContent = heading.textContent.trim();
+            link.textContent = heading.dataset.sectionLabel ?? heading.textContent.trim();
             link.className =
               `no-under ${levelClass} text-green-300! underline hover:text-green-400!`;
 
