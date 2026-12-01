@@ -690,24 +690,25 @@
 }
 
 .review-outline-children {
-  margin: 0 0 0 1.25rem;
+  margin: 0 0 0 1.25rem !important;
   padding-left: 0.75rem;
   border-left: 1px solid rgb(134 239 172 / 35%);
 }
 
-.review-outline-item {
+.blog-post .review-outline-item {
   display: block;
   position: relative;
-  line-height: 1.375;
+  margin: 0 !important;
+  line-height: 1.375 !important;
 }
 
-.review-outline-item a {
-  line-height: inherit;
+.blog-post .review-outline-item a {
+  line-height: inherit !important;
 }
 
 @media (min-width: 640px) {
-  .review-outline-item {
-    line-height: 1.5;
+  .blog-post .review-outline-item {
+    line-height: 1.5 !important;
   }
 }
 
