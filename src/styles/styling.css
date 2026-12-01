@@ -686,6 +686,7 @@
 
 .review-outline-list {
   margin: 1.5rem auto;
+  gap: 0.75rem;
 }
 
 .review-outline-children {
@@ -713,10 +714,15 @@
 .review-outline-children > .review-outline-item::before {
   content: "";
   position: absolute;
-  left: -0.75rem;
-  top: 0.6875em;
-  width: 0.75rem;
+  left: calc(-0.75rem - 1px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: calc(0.75rem + 1px);
   border-top: 1px solid rgb(134 239 172 / 35%);
+}
+
+.review-outline-children > .review-outline-item > span[aria-hidden="true"] {
+  display: none;
 }
   
 /*
