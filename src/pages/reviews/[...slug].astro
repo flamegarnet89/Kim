@@ -319,6 +319,7 @@ const reviewMarkdown =
         const headings = [...article.querySelectorAll('h2, h3, h4, h5, h6')];
 
         headings.forEach((sectionHeading) => {
+          sectionHeading.dataset.sectionLabel = sectionHeading.textContent.trim();
           const sectionContent = [];
           let sibling = sectionHeading.nextElementSibling;
 
@@ -337,6 +338,11 @@ const reviewMarkdown =
           while (sectionHeading.firstChild) {
             toggle.append(sectionHeading.firstChild);
           }
+          const arrow = document.createElement('span');
+          arrow.setAttribute('aria-hidden', 'true');
+          arrow.textContent = '▸';
+          arrow.style.marginLeft = '0.5rem';
+          toggle.append(arrow);
           sectionHeading.append(toggle);
 
           sectionContent.forEach((element) => {
