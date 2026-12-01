@@ -423,7 +423,7 @@ const reviewMarkdown =
         if (headings.length > 0) {
           const nav = document.createElement('nav');
           nav.className =
-            'mx-auto mt-1 mb-2 w-full max-w-[42rem]';
+            'review-outline mx-auto mt-1 mb-2 w-full max-w-[42rem]';
           nav.setAttribute('aria-label', 'Review sections');
 
           const heading = document.createElement('h4');
@@ -432,14 +432,7 @@ const reviewMarkdown =
             'mx-0 mt-0 mb-2 text-left text-2xl font-bold text-green-100';
 
           const list = document.createElement('ul');
-          list.className =
-            'mx-auto mt-4 mb-4 w-full max-w-[42rem] list-none p-0';
-          list.style.listStyle = 'none';
-          list.style.padding = '0';
-          list.style.margin = '1.5rem auto';
-          list.style.display = 'flex';
-          list.style.flexDirection = 'column';
-          list.style.gap = '0.25rem';
+          list.className = 'review-outline-list';
 
           const lastItemsByDepth = new Map();
           const childLists = new WeakMap();
@@ -462,9 +455,7 @@ const reviewMarkdown =
                     : 'text-base! sm:text-sm!';
 
             const item = document.createElement('li');
-            item.className =
-              `m-0 flex items-baseline gap-2 text-green-300 ${levelClass}`;
-
+            item.className = `review-outline-item m-0 text-green-300 ${levelClass}`;
             const bullet = document.createElement('span');
             bullet.textContent = '•';
             bullet.setAttribute('aria-hidden', 'true');
@@ -487,11 +478,7 @@ const reviewMarkdown =
               let childList = childLists.get(parentItem);
               if (!childList) {
                 childList = document.createElement('ul');
-                childList.className = 'ml-5 mt-1 list-none p-0';
-                childList.style.listStyle = 'none';
-                childList.style.display = 'flex';
-                childList.style.flexDirection = 'column';
-                childList.style.gap = '0.25rem';
+                childList.className = 'review-outline-children';
                 parentItem.append(childList);
                 childLists.set(parentItem, childList);
               }
