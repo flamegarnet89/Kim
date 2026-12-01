@@ -390,7 +390,7 @@
                           >
                             {tag}
                           </li>
-                        {/each}
+                        {/each} 
                         {#if layout !== 'all-posts' && post.serieswordcount != null}
                           <li class="square-review-tag tag-wordcount rounded m-1 inline-flex text-center py-0.5 sm:py-1 px-2">
                             {formatSeriesWordCount(post.serieswordcount)} words
