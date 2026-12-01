@@ -344,7 +344,7 @@ const reviewMarkdown =
           const arrow = document.createElement('span');
           arrow.setAttribute('aria-hidden', 'true');
           arrow.textContent = initiallyExpanded ? '▾' : '▸';
-          arrow.style.marginLeft = '0.5rem';
+          arrow.style.cssText = 'margin-left: 0.5rem; opacity: 0.5';
           toggle.append(arrow);
           sectionHeading.append(toggle);
 
