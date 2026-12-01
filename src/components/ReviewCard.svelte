@@ -372,7 +372,7 @@
                           )
                         ) as tag (tag)}
                           <li
-                            class="m-1 inline-flex text-center py-0.5 sm:py-1 px-3 {tagShapeClass(tag)} {tagColorClasses[tag] ?? ''} tag-{tag}"
+                            class="m-1 inline-flex text-center py-0.5 sm:py-1 px-1 {tagShapeClass(tag)} {tagColorClasses[tag] ?? ''} tag-{tag}"
                           >
                             {displayTagLabels[tag] ?? (tag === 'royal-road' ? 'royal road' : tag)}
                           </li>
