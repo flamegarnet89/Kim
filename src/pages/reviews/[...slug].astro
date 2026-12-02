@@ -427,12 +427,34 @@ const reviewMarkdown =
           nav.setAttribute('aria-label', 'Review sections');
 
           const heading = document.createElement('h4');
-          heading.textContent = 'Outline';
           heading.className =
             'mx-0 mt-0 mb-2 text-left text-2xl font-bold text-green-100';
 
+          const outlineToggle = document.createElement('button');
+          outlineToggle.type = 'button';
+          outlineToggle.setAttribute('aria-expanded', 'true');
+          outlineToggle.style.cssText =
+            'padding:0;border:0;background:transparent;color:inherit;font:inherit;text-align:inherit;cursor:pointer';
+          outlineToggle.append(document.createTextNode('Outline'));
+
+          const outlineArrow = document.createElement('span');
+          outlineArrow.setAttribute('aria-hidden', 'true');
+          outlineArrow.textContent = '▾';
+          outlineArrow.style.cssText =
+            `margin-left:0.5rem;opacity:0.5;font-size:${arrowSize}`;
+          outlineToggle.append(outlineArrow);
+          heading.append(outlineToggle);
+
           const list = document.createElement('ul');
           list.className = 'review-outline-list w-full pl-0';
+
+          outlineToggle.addEventListener('click', () => {
+            const expanded =
+              outlineToggle.getAttribute('aria-expanded') === 'true';
+            outlineToggle.setAttribute('aria-expanded', String(!expanded));
+            outlineArrow.textContent = expanded ? '▸' : '▾';
+            list.hidden = expanded;
+          });
 
           const lastItemsByDepth = new Map();
           const childLists = new WeakMap();
