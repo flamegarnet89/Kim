@@ -708,6 +708,10 @@
   line-height: inherit !important;
 }
 
+.blog-post .review-outline-item > span {
+  margin-right: 0.35em;
+}
+
 @media (min-width: 640px) {
   .blog-post .review-outline-item {
     line-height: 1.5 !important;
