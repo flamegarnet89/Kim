@@ -690,7 +690,7 @@
 }
 
 .review-outline-children {
-  margin: 0.5rem 0 0 0.0625rem !important;
+  margin: 0.5rem 0 0 0 !important;
   padding: 0;
   gap: 0.5rem !important;
 }
