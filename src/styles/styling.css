@@ -691,20 +691,9 @@
 
 .review-outline-children {
   --outline-branch-indent: 0.75rem;
-  position: relative;
-  margin: 0 0 0 1.25rem !important;
+  margin: 0.5rem 0 0 1.25rem !important;
   padding-left: var(--outline-branch-indent);
   gap: 0.5rem !important;
-  border-left: 1px solid rgb(134 239 172 / 35%);
-}
-
-.review-outline-children::before {
-  content: "";
-  position: absolute;
-  left: -1px;
-  top: -0.6875em;
-  height: 0.6875em;
-  border-left: 1px solid rgb(134 239 172 / 35%);
 }
 
 .blog-post .review-outline-item {
@@ -722,16 +711,6 @@
   .blog-post .review-outline-item {
     line-height: 1.5 !important;
   }
-}
-
-.review-outline-children > .review-outline-item::before {
-  content: "";
-  position: absolute;
-  left: calc(0px - var(--outline-branch-indent) - 1px);
-  top: 50%;
-  transform: translateY(-50%);
-  width: calc(var(--outline-branch-indent) + 1px);
-  border-top: 1px solid rgb(134 239 172 / 35%);
 }
 
 .review-outline-children > .review-outline-item > span[aria-hidden="true"] {
