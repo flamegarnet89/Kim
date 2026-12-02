@@ -709,7 +709,7 @@
 }
 
 .blog-post .review-outline-item > span {
-  margin-right: 0.5em;
+  margin-right: 0.625em;
 }
 
 @media (min-width: 640px) {
