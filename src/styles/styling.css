@@ -690,7 +690,7 @@
 }
 
 .review-outline-children {
-  --outline-branch-indent: 0.375rem;
+  --outline-branch-indent: 0.125rem;
   margin: 0.5rem 0 0 0.625rem !important;
   padding-left: var(--outline-branch-indent);
   gap: 0.5rem !important;
