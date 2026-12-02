@@ -712,10 +712,6 @@
     line-height: 1.5 !important;
   }
 }
-
-.review-outline-children > .review-outline-item > span[aria-hidden="true"] {
-  display: none;
-}
   
 /*
 .spoiler {
