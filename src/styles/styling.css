@@ -694,7 +694,7 @@
 
 .review-outline-children {
   margin: 0.5rem 0 0 0 !important;
-  padding: 0 0 0 1.5rem !important;
+  padding: 0 0 0 1.5rem !important; /* The indentation for the Outline items to the left. */
   gap: 0.5rem !important;
 }
 
@@ -710,6 +710,7 @@
   line-height: inherit !important;
 }
 
+/* Gap between the bullet point in Outline and the text */
 .blog-post .review-outline-item > span {
   margin-right: 0.625em;
 }
