@@ -712,7 +712,7 @@
 
 /* Gap between the bullet point in Outline and the text */
 .blog-post .review-outline-item > span {
-  margin-right: 0.625em;
+  margin-right: 0.725em;
 }
 
 @media (min-width: 640px) {
