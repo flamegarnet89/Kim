@@ -108,6 +108,7 @@ Ugh, he keeps using condescending words about his other teammates like "lumberin
 
 #### Edit 2 <br />
 <br />
+
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">And yet … She’d dismissed my ideas with the same certainty that Ian Evans had. I noticed that my jaw was clenched tight;</button>
 
 I do feel for Max, with Emma poking a sore spot. But he also discarded Emma’s opinion on her friend—her best friend, even. Maybe Emma doesn’t have other good friends. Maybe she’s nervous and wants support on this date. Anyway, still not sold on Max and Emma. They seem really, really different from each other.
@@ -124,6 +125,7 @@ We are back in form! Loved the devastation with the boots and then the good feel
 
 #### Edit 4 <br />
 <br/>
+
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">But it was a wall that was very quickly sliding away. A wall on wheels.</button>
 > 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">With my foot on the ball and a quizzical look on my face, I watched them go by. Then I rolled the ball into the empty net.</button>
@@ -154,6 +156,8 @@ Then, he leaves her without a kiss to solve his brain issues with Anna. Fine, a 
 The problem with text messages: no idea what the emotions behind them are. Then later on, in the Ian-Max fight aftermath, Gemma asks why Max won’t fight for her when he fights Ian, his teammates, and for the kids. I vaguely get that Max could have done more to make sure he “gets the girl,” which implies Emma was feeling not fought for? Now Emma just messaged him for a light check-in, and Max said she’s trying to stay friends and isn’t mad anymore. I am so confused. When was she mad, exactly?
 
 #### Edit 3 <br />
+
+<br />
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“Who was that?” said Emma, smiling. </button>
 > 
