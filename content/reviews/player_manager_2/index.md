@@ -31,17 +31,48 @@ From healing up his injured ankle to evaluating his real strengths as an athlete
 
 Player Manager is a progression fantasy set in the modern world. It's perfect for fans of Football Manager, the FIFA games, and last-minute disallowed goals.
 
-## Real Time Reactions
+## Real-Time Reactions
 
-I am getting super hooked now and have so many thoughts and things to get excited about. I need to let them out somewhere 😆 Would normally go to the comments on the RR chapter but all those chapters were taken down 😅 
+*Updating as I read ✌️😬 I am getting super hooked now and have so many thoughts and things to get excited about. I need to let them out somewhere 😆 Would normally go to the comments on the RR chapter but all those chapters were taken down 😅 
 
-Is it annoying to make these type of posts for every PM book? Cause if it gets better than this, I think I’m gonna have so many feelings 😅😅 I don't know how to organise my thoughts so I just did by date.
+Is it annoying to make these types of posts for every PM book? Cause if it gets better than this, I think I’m gonna have so many feelings 😅😅 I don't know how to organise my thoughts so I just did it by date.
 
 ### 1/9/2026
 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Handling
-What am I, a goalkeeper? Next!
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">**Handling***
+> What am I, a goalkeeper? Next!
+> 
+> **Jumping**
+> What am I, a flea? Next!</button>
 
-Jumping
-What am I, a flea? Next!</button>
+This was so funny 🤣 Because it came right after several long paragraphs of Max seriously analysing his football attributes. The sense of comedic timing here haha
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">But teamwork, bro. You’re all about teamwork. You had a whole arc where you ruined your career for the sake of teamwork.</button>
+
+Again! Max poking fun at himself for rating his Teamwork as 1 is just so funny. The sense of humour—you have to read it in context 😂
+
+No, wait, is it me or is the prose getting really good? 🤔 The wittiness of it all just makes me smile.
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">His hair had started to recede, but at some point it had screamed “No surrender!” and where it remained, it was magnificent.</button>
+
+No, seriously, some of these sentences are legit pretty funny. I just keep picturing Max putting on his serious face to deal with Ian, while all this stuff is running through his head internally 😂
+
+———
+Trial match at Chester and wait a sec, wait just a minute. Player Manager means being both a player AND the manager? Is that what the story is going for?? I thought it meant managing the players like he did with Beth Heads. 
+
+The two old retirees mentioned just one other player-manager who both played and managed. I didn’t know that existed and now I’m not sure how I feel about it. The game feels a bit dull at the moment. I was looking forward to more of that soulmate telepathy thing with Raffi and it’s not happening.
+
+———-
+The Ian trial is over and Max meeting up with Ziggy kinda showed me something curious and interesting about Max—or maybe how the author is writing it? When he’s mad at someone or scheming something in football, there are a lot of words to be read. But whenever he does something heartwarming, he just does it with zero thoughts to telegraph it.
+
+Like the hugs or giving that gambling ticket stub to Ziggy. So much thought in the writing. It shows that when he’s present, he’s really present and does stuff. I can’t help thinking of Ziggy’s POV and feeling all touched lol. That was just ngaww.
+
+———
+Man, that whole negotiation with Ian—oof, that was intense. It also, like, made Ian far more real?? I guess genuine conflict does that. It gives more shape to a blurry figure and makes it more solid. This is rather fascinating. Ian isn’t just a random character anymore but someone pretty defined by what values he stuck to against Max.
+
+Also, this little snippet after the Browns received some good news:
+
+Shona leapt for joy—a star jump—silently. Raffi got up, punched the air a few times, and let out a zero-decibel roar.
+
+Just made me smile so widely. The writing for that just paints such a cute picture—a star jump-silently and a zero-decibel roar, arghhh. Dang it, such combination of words, especially because they are adults who even have a kid, just makes me shake my fist at the sky from the overwhelming cuteness gah.
 
