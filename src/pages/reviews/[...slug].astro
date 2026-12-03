@@ -314,14 +314,18 @@ const reviewMarkdown =
         wrapperClass="mx-auto mt-4 mb-8 w-full max-w-[42rem]"
         ariaLabel={`${entry.data.series_name} book reviews above review details`}
       />
+    </div>   
+    <div class="max-w-4xl mx-auto">
       <div id="review-read-date" class="mt-8 text-left">
         <p class="my-1! text-green-200! text-xl! sm:text-lg! ">Read On   :    {dateString}</p>
         {entry.data.read_through && (
           <p class="my-1! text-green-200! text-xl! sm:text-lg! ">Read Up To:    {entry.data.read_through}</p>
         )}
       </div>
-    </div>    
-    <div class="max-w-xl2 mx-auto review-article"><Content /></div>      
+    </div>
+    <div class="max-w-xl2 mx-auto review-article">
+      <Content />
+    </div>      
     <script is:inline>
       const article = document.querySelector('.review-article');
       if (article) {
