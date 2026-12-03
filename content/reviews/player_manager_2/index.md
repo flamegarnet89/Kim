@@ -37,8 +37,9 @@ Player Manager is a progression fantasy set in the modern world. It's perfect fo
 
 Is it annoying to make these types of posts for every PM book? Cause if it gets better than this, I think I’m gonna have so many feelings 😅😅 I don't know how to organise my thoughts so I just did it by date.
 
-### 1/9/2026
+### 1/9/2026 <br/>
 <br/>
+
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Handling<br/>What am I, a goalkeeper? Next!</button>
 > <br/><br/>
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Jumping<br/> hat am I, a flea? Next!</button>
@@ -106,7 +107,7 @@ He’s been "strolling" around the field while the game is on. He keeps using "s
 Ugh, he keeps using condescending words about his other teammates like "lumbering around", "couldn’t defend against me", "a little look", "ambled back", "strolled across", "wandered back", "opinion doesn’t matter to me", "Max Best Show", and him just standing there watching with his arms crossed while the game was actively going on around him. Ugh. He’s being really unlikeable here. As far as I know, the team didn’t do anything to him either. And he’s being all snooty toward them in his head.
 
 #### Edit 2 <br />
-
+<br />
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">And yet … She’d dismissed my ideas with the same certainty that Ian Evans had. I noticed that my jaw was clenched tight;</button>
 
 I do feel for Max, with Emma poking a sore spot. But he also discarded Emma’s opinion on her friend—her best friend, even. Maybe Emma doesn’t have other good friends. Maybe she’s nervous and wants support on this date. Anyway, still not sold on Max and Emma. They seem really, really different from each other.
@@ -122,7 +123,7 @@ We are back in form! Loved the devastation with the boots and then the good feel
 😭 Ugh, dangit Max, you out-storied and outplayed the bullies, your potential clients, your probable girlfriend, your own smart-ass self, and me 😭🥺 I am really crying 😂🥺😭
 
 #### Edit 4 <br />
-
+<br/>
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">But it was a wall that was very quickly sliding away. A wall on wheels.</button>
 > 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">With my foot on the ball and a quizzical look on my face, I watched them go by. Then I rolled the ball into the empty net.</button>
