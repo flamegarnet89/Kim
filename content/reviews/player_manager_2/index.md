@@ -39,6 +39,8 @@ Is it annoying to make these types of posts for every PM book? Cause if it gets 
 
 ### 1/9/2026
 <br/>
+
+<p>
 <blockquote>
   <button class="spoiler" onclick="this.classList.toggle('is-revealed')">
     <strong>Handling</strong><br/>
@@ -50,6 +52,7 @@ Is it annoying to make these types of posts for every PM book? Cause if it gets 
     What am I, a flea? Next!
   </button>
 </blockquote>
+</p>
 
 This was so funny 🤣 Because it came right after several long paragraphs of Max seriously analysing his football attributes. The sense of comedic timing here haha
 
