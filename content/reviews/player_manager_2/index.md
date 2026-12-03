@@ -153,4 +153,17 @@ The problem with text messages: no idea what the emotions behind them are. Then 
 > 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">We stopped. I turned and faced her. There was some subtext to the question that I couldn’t work out. “Because he’s top. Because he gets it.” /button>
 
-I have all the feels. Also loving this relationship breakthrough with Emma—communication! And happy the World Cup mini-quizzes seem over and we get some virtual managing again! But back to Jackie. Long time no see! I legit kept tearing up because I could feel how much Max likes him. And then, you know, the gut-punch, lump-in-throat breakup, which I kept going over and over throughout the call.
+I have all the feels. Also loving this relationship breakthrough with Emma—communication! And happy the World Cup mini-quizzes seem over and we get some virtual managing again! 
+
+But back to Jackie. Long time no see! I legit kept tearing up because I could feel how much Max likes him. And then, you know, the gut-punch, lump-in-throat breakup, which I kept going over and over throughout the call.
+
+———<br/>
+I am about 76% of the way through, and I am disliking the multiple “last bit of calm” and “didn’t know it was the worst mistake I ever made” types of premonition-of-bad-things-happening sentences. It’s making me not want to read more because what else is Max going to do to crash his life. This part of the plot feels a bit directionless because we all know he is going to stop being a player eventually, and the teammates are all ugh.
+
+I think the main cause is the World Cup mini-games/quizzes. Since he has to watch or participate in each one, he can’t go off and manage some random Sunday League team with actual human beings instead of NPCs on a mental screen. And here I am procrastinating instead of powering through lol.
+
+### 4/9/2026
+<br/>
+And I am finally done with Book 2! 🙌🙌🙌 I made it 🙂‍↕️ There was a very dangerous section in the second half where I was hating how rude, manic, and arrogant Max was being to seemingly anyone—even strangers. There were almost no interruptions of Max being his better, more endearing self in between to break up his dickish streak. Add in the weird Nick section and the stupid World Cup mini-games reducing all actual managing or watching people play football in person, and it was turning into a slog.
+
+So I am very happy we are leaving it behind because he got the job he wanted—ish haha. Also happy that he and Emma are official now, so there's less womanising. I like that he stops the obvious looking-for-sex actions once they got official. I really love the parts with the kids. That whole shtick made up for a lot of his deficiencies for me—just like it does for his friends, I suppose haha.
