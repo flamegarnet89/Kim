@@ -3,42 +3,37 @@ series_name: "Player Manager"
 series_order: 2
 title: "A Review of Ted Steel's 'Player Manager Book 2'"
 short_title: "PM Book 2"
-description: "2"
+description: "A grounded sports progression story about a smart ass guy that gains a football-based system. Best part, the relationship building."
 date: 2026-07-13
 auth: Ted Steel
 categories: [book-reviews]
-review: B
-weight: 200001
-serieswordcount: 4000000
+review: A
+weight: 100031
+serieswordcount: 2600000
 name: "Player Manager Book 2"
 links:
-    amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0CCJYPD2Z
-    audible: https://www.audible.com/pd/Player-Manager-A-Sports-Progression-Fantasy-Audiobook/B0CC33WJ5F
-    royal_road: https://www.royalroad.com/fiction/58187/player-manager-a-sports-progression-fantasy
+    amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0CG77X5SD
+    audible: https://www.audible.com/pd/Player-Manager-2-A-Sports-Progression-Fantasy-Audiobook/B0CGF88YV8
+    others: https://soccersupremo.com/
 aliases: [/book-reviews/player_manager_2]
-tags: [completed, litrpg]
-sentence: "sf."
+tags: [completed, book, litrpg, male-lead, community-building, relationship-building, weak-to-strong]
 search_terms: "Soccer Supremo Max Best Football Manager Championship Manager"
 read_through: Player Manager and Soccer Supremo Completed, DoF Book 1
 ---
 
-*As of writing this, I've read the first two books.*
-
 ## Blurb
 
-Could a seemingly average Premier League fan oversee a football club better than a top manager? Max is starting to think so.
+Max is now making a name for himself as an amateur team manager, but it’s not enough for him to ditch his dud of a job.
 
-Max Best is not living his — ahem — best life. His job's a drag, his home's a shooting gallery, his hopes are nil, and lately, even his beloved game of football has devolved from a chaotic, ecstatic delight into a cold, calculating equation of stats, tech terms, and mindless lingo.
+Soon Max realizes there’s only one logical next step to levelling up to his dream of being a top-tier manager: become a player himself. But first a great many things have to fall into place. 
 
-Then Max rescues a mysterious old man from a mugging. "Nick" seems friendly enough until he innocently asks his savior, "Would you sell your soul to be a top football manager?" Naturally, Max says yes, and in that instant, everything changes. Suddenly, whenever he watches a match, the skills and attributes of every player are laid out in front of him in an eyes-only display.
-
-Big deal. But will Max ever realise he's holding a winning lottery ticket? And is this ability a super power... or a curse?
+From healing up his injured ankle to evaluating his real strengths as an athlete to continuing his scouting and dealing with his own client list, he’s got a lot on his plate—to put it mildly.
 
 Player Manager is a progression fantasy set in the modern world. It's perfect for fans of Football Manager, the FIFA games, and last-minute disallowed goals.
 
-## Thoughts
+## Thoughts, Pros, Cons
 
-*Book 8 spoilers ahead! Decided to keep a record off Royal Road because once a book is stubbed, Idk what happens to the comments of those chapters 😅
+*Same as in Book 1.
 
 ### Chapter 1
 
