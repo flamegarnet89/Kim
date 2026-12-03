@@ -2,7 +2,7 @@
 series_name: "Player Manager"
 series_order: 2
 title: "A Review of Ted Steel's 'Player Manager Book 2'"
-short_title: "PM Book 2"
+short_title: "PM 2"
 description: "A grounded sports progression story about a smart ass guy that gains a football-based system. Best part, the relationship building."
 date: 2026-12-03
 auth: Ted Steel
@@ -10,7 +10,7 @@ categories: [book-reviews]
 review: A
 weight: 100031
 serieswordcount: 2600000
-name: "Player Manager Book 2"
+name: "Player Manager 2"
 links:
     amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0CG77X5SD
     audible: https://www.audible.com/pd/Player-Manager-2-A-Sports-Progression-Fantasy-Audiobook/B0CGF88YV8
@@ -18,7 +18,7 @@ links:
 aliases: [/book-reviews/player_manager_2]
 tags: [completed, book, litrpg, male-lead, community-building, relationship-building, weak-to-strong]
 search_terms: "Soccer Supremo Max Best Football Manager Championship Manager"
-read_through: Player Manager and Soccer Supremo Completed, DoF Book 1
+read_through: Player Manager and Soccer Supremo Completed, DoF 1
 ---
 
 ## Blurb
