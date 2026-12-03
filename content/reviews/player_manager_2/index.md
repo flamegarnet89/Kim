@@ -72,7 +72,21 @@ Man, that whole negotiation with Ian—oof, that was intense. It also, like, mad
 
 Also, this little snippet after the Browns received some good news:
 
-Shona leapt for joy—a star jump—silently. Raffi got up, punched the air a few times, and let out a zero-decibel roar.
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Shona leapt for joy—a star jump—silently. > Raffi got up, punched the air a few times, and let out a zero-decibel roar.</button>
 
 Just made me smile so widely. The writing for that just paints such a cute picture—a star jump-silently and a zero-decibel roar, arghhh. Dang it, such combination of words, especially because they are adults who even have a kid, just makes me shake my fist at the sky from the overwhelming cuteness gah.
 
+——-
+Hmmm, there is a lot of Max being this crazy football prodigy, and I’m not sure how I feel about it now. I thought the progression in this was supposed to be him becoming the manager/coach/general of a team during games. The crazy good things he can do are due to the curse, right? It feels quite unearned for him to be getting so much gushing from other football experts. Hurmmm.
+
+### 2/9/2026
+
+Haven’t read much yet, but I keep wondering about the curse. Is the curse a normal thing upper-tier managers have? Suddenly, Max is commenting on a lot of incongruities in his memories about how some managers in big teams seem to foretell stuff.
+
+And then there’s the fact that Max seems to have forgotten things? Like Jackie saying Max was the one who said something when, in Max’s memories, Jackie was the one who told him. And that Champion Fantasy game. You would think that as a football fanatic, the name of this apparently famous football video game would be known to Max. His mum also says he played it a lot in his room before, yet he doesn’t remember.
+
+Then, there are all those comments about the stuff he found online researching the curse in Book 1 making the text swim and giving him a headache. That incident was suspiciously brushed off by him and never mentioned again. I thought he would give it another try after the headache settled.
+
+Another clash was when Jackie was describing how Max budged into his training at the FC during Ziggy’s trial. He said a lot of things that Max didn’t mention in his own description of the event—even words Max seemingly did not say. It’s not even an exaggeration, but the exact opposite of what Max was feeling at the time.
+
+So I am getting very strong unreliable narrator vibes now. Is the curse all in his head?? Not real? Does Max have bipolar disorder? Does he have a legit mental disorder? Does this get addressed later in the story? Is this a serious magical realism story or a LitRPG where the system/curse is just an excuse to make a progression story???
