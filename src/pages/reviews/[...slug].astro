@@ -5,6 +5,7 @@ import CoverImage from '../../components/CoverImage.astro';
 //import NewsletterForm from '../../components/NewsletterForm.astro';
 import ReviewCoverCard from '../../components/ReviewCoverCard.astro';
 import { getSimilarReviews } from '../../lib/content';
+import SeriesReviewPaginator from '../../components/SeriesReviewPaginator.astro';
 import {
   BOOK_TAG,
   BOOK_TAGS,
@@ -304,7 +305,15 @@ const reviewMarkdown =
             </div>
           </div>
         </div>
-      </article>       
+      </article> 
+      <SeriesReviewPaginator
+        entry={entry}
+        seriesReviews={seriesReviews}
+        previousReview={previousReview}
+        nextReview={nextReview}
+        wrapperClass="mx-auto mt-4 mb-8 w-full max-w-[42rem]"
+        ariaLabel={`${entry.data.series_name} book reviews above review details`}
+      />
       <div id="review-read-date" class="mt-8 text-left">
         <p class="my-1! text-green-200! text-xl! sm:text-lg! ">Read On   :    {dateString}</p>
         {entry.data.read_through && (
