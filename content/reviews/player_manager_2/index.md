@@ -39,7 +39,7 @@ Is it annoying to make these types of posts for every PM book? Cause if it gets 
 
 ### 1/9/2026
 <br/>
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">**Handling***
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">**Handling**
  What am I, a goalkeeper? Next!
  
  **Jumping**
