@@ -128,3 +128,29 @@ Hahahaha omaigosh, this was hilarious. If future books have more of this, I'm so
 I was loving all the stuff with Anna—finally some clarification on the curse and Max’s mental state. And the whole thing with the sermon and James—this is what I was looking forward to! 
 
 But the weird curse TINO mini-quiz stuff I did not like. It’s very passive, and I have zero knowledge of a single word of it all. All the player names, the teams, the World Cup—blank. And he had to do it for the whole month? Such a drag. Sigh.
+
+———<br/>
+Oh. Actually, all the mini-quizzes weren’t that bad. We just glossed over each one and they were spaced out intermittently with everything else, like training and making friends haha.
+
+———<br/>
+Can I just say how much I adore every setback Max faces? The writing of it all just keeps making tears leak out of my eyes from pure sympathy! Because I completely get how Max is feeling, and I adore it. I love how it’s not just a simple "someone died" and that is how they make you sad in most adventure stories. No, it’s so much more varied and creative than that—someone not believing in you, being isolated and lonely, trying and trying and trying while someone misunderstands you and refuses to believe you, dealing with stress and exhaustion, suddenly being believed when no one else did, getting sudden support after trying so hard, or an unexpected friendly shoulder when you weren’t expecting anything. I love this, y'all. It’s a very happy day for me to get the opportunity to cry from being absolutely touched by what is happening, and not just because something sad happened 🥹
+
+———<br/>
+Okay, the Emma situation. Not ashamed to say it’s flying over my head a bit—probably because I can’t see what drew Max to her after the movie book club dates, where it seemed they both didn't have the same things in common. So he said he would kiss her after his first goal, and told her to come with a knight in shining armour to the game because he was worried about her in the crowd.
+
+Okay, seems like a normal thing, I suppose. Or to get a few girlfriends. But I don’t see much difference between a beefy guy or a bunch of girls, so that suggestion didn’t ping me as anything strange. So she comes with a guy—I thought a friend or whatever. Since Max didn’t think much of it, I didn’t think much of it either. 
+
+Then, he leaves her without a kiss to solve his brain issues with Anna. Fine, a bit dickish, I suppose, but the vibe I got from her telling him to see Henri didn’t seem mad or anything. Then after all that, Max sends some phone messages to a bunch of friends and finally one to her. She replies with something about her friend not wanting Max with her, but saying yes to him joining their town’s football team. Max doesn’t know what to reply to that. I don’t either.
+
+The problem with text messages: no idea what the emotions behind them are. Then later on, in the Ian-Max fight aftermath, Gemma asks why Max won’t fight for her when he fights Ian, his teammates, and for the kids. I vaguely get that Max could have done more to make sure he “gets the girl,” which implies Emma was feeling not fought for? Now Emma just messaged him for a light check-in, and Max said she’s trying to stay friends and isn’t mad anymore. I am so confused. When was she mad, exactly?
+
+——— <br/>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“Who was that?” said Emma, smiling. /button>
+> 
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“Coach. Jackie.” /button>
+> 
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“Why did you choose him?” /button>
+> 
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">We stopped. I turned and faced her. There was some subtext to the question that I couldn’t work out. “Because he’s top. Because he gets it.” /button>
+
+I have all the feels. Also loving this relationship breakthrough with Emma—communication! And happy the World Cup mini-quizzes seem over and we get some virtual managing again! But back to Jackie. Long time no see! I legit kept tearing up because I could feel how much Max likes him. And then, you know, the gut-punch, lump-in-throat breakup, which I kept going over and over throughout the call.
