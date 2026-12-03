@@ -9,7 +9,7 @@ auth: Ted Steel
 categories: [book-reviews]
 review: A
 weight: 100030
-serieswordcount: 4300000
+serieswordcount:2600000
 name: "Player Manager"
 links:
     amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0CCJYPD2Z
