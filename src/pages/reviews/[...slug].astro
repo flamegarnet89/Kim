@@ -327,6 +327,7 @@ const reviewMarkdown =
       <Content />
     </div>      
     <script is:inline>
+      const readDate = document.querySelector('#review-read-date')?.parentElement;
       const article = document.querySelector('.review-article');
       if (article) {
         const headings = [...article.querySelectorAll('h2, h3, h4, h5, h6')];
@@ -543,7 +544,6 @@ const reviewMarkdown =
 
           nav.append(heading);
           nav.append(list);
-          const firstSection = headings[0].closest('.review-section');
           firstSection?.before(nav);
           if (readDate && firstSection) nav.after(readDate);
 
