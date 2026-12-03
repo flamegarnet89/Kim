@@ -16,7 +16,7 @@ links:
     audible: https://www.audible.com/pd/Player-Manager-A-Sports-Progression-Fantasy-Audiobook/B0CC33WJ5F
     others: https://soccersupremo.com/
 aliases: [/book-reviews/player_manager]
-tags: [ongoing, series, litrpg, male-lead, community-building, relationship-building, weak-to-strong]
+tags: [completed, series, litrpg, male-lead, community-building, relationship-building, weak-to-strong]
 read_through: Player Manager and Soccer Supremo Completed, DoF Book 1
 
 ---
