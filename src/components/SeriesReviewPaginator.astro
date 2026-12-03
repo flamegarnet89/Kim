@@ -1,0 +1,82 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { withBase } from '../config';
+
+type ReviewEntry = CollectionEntry<'reviews'>;
+
+interface Props {
+  entry: ReviewEntry;
+  seriesReviews: ReviewEntry[];
+  previousReview?: ReviewEntry;
+  nextReview?: ReviewEntry;
+  wrapperClass?: string;
+  ariaLabel?: string;
+}
+
+const {
+  entry,
+  seriesReviews,
+  previousReview,
+  nextReview,
+  wrapperClass = 'mx-auto mt-4 w-full max-w-[42rem]',
+  ariaLabel = `${entry.data.series_name} book reviews`,
+} = Astro.props;
+---
+
+{seriesReviews.length > 1 && (
+  <div class={wrapperClass}>
+    <nav
+      aria-label={ariaLabel}
+      class="series-review-paginator grid grid-cols-[auto_minmax(0,1fr)_auto] items-baseline gap-x-3"
+    >
+      <div class="flex min-w-0 items-baseline justify-start">
+        {previousReview && (
+          <a
+            href={withBase(`/reviews/${previousReview.id}/`)}
+            rel="prev"
+            class="inline-flex w-fit whitespace-nowrap bg-colour-800 rounded-md px-2 py-0.5 text-xl! sm:text-base! text-green-300! shadow-none transition-colors hover:bg-green-500 hover:text-green-50!"
+          >
+            ← Prev
+          </a>
+        )}
+      </div>
+
+      <div class="series-review-scroll min-w-0 overflow-x-auto pb-1 [&::-webkit-scrollbar-thumb]:cursor-pointer">
+        <ul class="m-0 flex w-max min-w-full list-none items-baseline justify-start gap-0 p-0">
+          {seriesReviews.map((review) => (
+            <li class="m-0 shrink-0 list-none p-0">
+              <a
+                href={withBase(`/reviews/${review.id}/`)}
+                aria-current={review.id === entry.id ? 'page' : undefined}
+                title={review.data.name}
+                class={`
+                  inline-flex w-fit whitespace-nowrap rounded-md
+                  px-1.5 py-0.5 text-xl! sm:text-base!
+                  underline shadow-none transition-colors
+                  hover:bg-green-500 hover:text-green-50! hover:shadow-none
+                  ${review.id === entry.id
+                    ? 'bg-green-500 text-green-100!'
+                    : 'text-green-300!'}
+                `}
+              >
+                {review.data.short_title ?? review.data.name}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="flex min-w-0 items-baseline justify-end">
+        {nextReview && (
+          <a
+            href={withBase(`/reviews/${nextReview.id}/`)}
+            rel="next"
+            class="inline-flex w-fit whitespace-nowrap bg-colour-800 rounded-md px-2 py-0.5 text-xl! sm:text-base! text-green-300! shadow-none transition-colors hover:bg-green-500 hover:text-green-50!"
+          >
+            Next →
+          </a>
+        )}
+      </div>
+    </nav>
+  </div>
+)}
