@@ -353,6 +353,8 @@ const reviewMarkdown =
           }
         }
 
+        const sectionControls = new WeakMap();
+
         function renderSection(section, initiallyExpanded) {
           const wrapper = document.createElement('div');
           wrapper.className = 'review-section';
@@ -404,6 +406,8 @@ const reviewMarkdown =
           toggle.addEventListener('click', () => {
             setExpanded(toggle.getAttribute('aria-expanded') !== 'true');
           });
+
+          sectionControls.set(wrapper, () => setExpanded(true, false));
 
           setExpanded(initiallyExpanded, initiallyExpanded);
           return { wrapper, setExpanded };
@@ -486,6 +490,20 @@ const reviewMarkdown =
             link.textContent = heading.dataset.sectionLabel ?? heading.textContent.trim();
             link.className =
               `no-under ${levelClass} text-green-300! underline hover:text-green-400!`;
+            link.addEventListener('click', () => {
+              const sections = [];
+              let section = heading.closest('.review-section');
+
+              while (section) {
+                sections.push(section);
+                section = section.parentElement?.closest('.review-section') ?? null;
+              }
+
+              // Expand from the outermost parent down to the selected section.
+              sections.reverse().forEach((section) => {
+                sectionControls.get(section)?.();
+              });
+            });
 
             item.append(bullet);
             item.append(link);
