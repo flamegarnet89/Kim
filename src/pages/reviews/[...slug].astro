@@ -544,6 +544,7 @@ const reviewMarkdown =
 
           nav.append(heading);
           nav.append(list);
+          const firstSection = headings[0].closest('.review-section');
           firstSection?.before(nav);
           if (readDate && firstSection) nav.after(readDate);
 
@@ -552,7 +553,6 @@ const reviewMarkdown =
           heading.style.paddingTop = '0';
           list.style.margin = '0.5rem 0 0';
 
-          const firstSection = headings[0].closest('.review-section');
           const previousParagraph =
             firstSection?.previousElementSibling?.previousElementSibling;
           if (previousParagraph instanceof HTMLElement &&
