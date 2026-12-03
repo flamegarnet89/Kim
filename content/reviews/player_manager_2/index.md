@@ -154,13 +154,13 @@ The problem with text messages: no idea what the emotions behind them are. Then 
 
 #### Edit 3 <br />
 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“Who was that?” said Emma, smiling. /button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“Who was that?” said Emma, smiling. </button>
 > 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“Coach. Jackie.” /button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“Coach. Jackie.” </button>
 > 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“Why did you choose him?” /button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“Why did you choose him?” </button>
 > 
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">We stopped. I turned and faced her. There was some subtext to the question that I couldn’t work out. “Because he’s top. Because he gets it.” /button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">We stopped. I turned and faced her. There was some subtext to the question that I couldn’t work out. “Because he’s top. Because he gets it.” </button>
 
 I have all the feels. Also loving this relationship breakthrough with Emma—communication! And happy the World Cup mini-quizzes seem over and we get some virtual managing again! 
 
