@@ -122,3 +122,9 @@ We are back in form! Loved the devastation with the boots and then the good feel
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">With my foot on the ball and a quizzical look on my face, I watched them go by. Then I rolled the ball into the empty net.</button>
 
 Hahahaha omaigosh, this was hilarious. If future books have more of this, I'm sold hahaha 👍👍
+
+#### 3/9/2026
+
+I was loving all the stuff with Anna—finally some clarification on the curse and Max’s mental state. And the whole thing with the sermon and James—this is what I was looking forward to! 
+
+But the weird curse TINO mini-quiz stuff I did not like. It’s very passive, and I have zero knowledge of a single word of it all. All the player names, the teams, the World Cup—blank. And he had to do it for the whole month? Such a drag. Sigh.
