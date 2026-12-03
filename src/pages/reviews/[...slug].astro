@@ -559,61 +559,12 @@ const reviewMarkdown =
     <div class="mt-20">
       <p class="text-center"><a href={withBase('/reviews/')}>Return to review index.</a></p>
     </div>
-    {seriesReviews.length > 1 && (
-      <div class="mx-auto mt-4 w-full max-w-[42rem]">
-        <nav
-          aria-label={`${entry.data.series_name} book reviews`}
-          class="series-review-paginator grid grid-cols-[auto_minmax(0,1fr)_auto] items-baseline gap-x-3"
-        >
-          <div class="flex min-w-0 items-baseline justify-start">
-            {previousReview && (
-              <a
-                href={withBase(`/reviews/${previousReview.id}/`)}
-                rel="prev"
-                class="inline-flex w-fit whitespace-nowrap bg-colour-800 rounded-md px-2 py-0.5 text-xl! sm:text-base! text-green-300! shadow-none transition-colors hover:bg-green-500 hover:text-green-50! hover:shadow-none"
-              >
-                ← Prev
-              </a>
-            )}
-          </div>
-           <div class="series-review-scroll min-w-0 overflow-x-auto pb-1 [&::-webkit-scrollbar-thumb]:cursor-pointer">
-            <ul class="m-0 flex w-max min-w-full list-none items-baseline justify-start gap-0 p-0">
-              {seriesReviews.map((review) => (
-                <li class="m-0 shrink-0 list-none p-0">
-                  <a
-                    href={withBase(`/reviews/${review.id}/`)}
-                    aria-current={review.id === entry.id ? 'page' : undefined}
-                    title={review.data.name}
-                    class={`
-                      inline-flex w-fit whitespace-nowrap rounded-md
-                      px-1.5 py-0.5 text-xl! sm:text-base!
-                      underline shadow-none transition-colors
-                      hover:bg-green-500 hover:text-green-50! hover:shadow-none
-                      ${review.id === entry.id
-                        ? 'bg-green-500 text-green-100!'
-                        : 'text-green-300!'}
-                    `}
-                  >
-                    {review.data.short_title ?? review.data.name}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div class="flex min-w-0 items-baseline justify-end">
-            {nextReview && (
-              <a
-                href={withBase(`/reviews/${nextReview.id}/`)}
-                rel="next"
-                class="inline-flex w-fit whitespace-nowrap bg-colour-800 rounded-md px-2 py-0.5 text-xl! sm:text-base! text-green-300! shadow-none transition-colors hover:bg-green-500 hover:text-green-50! hover:shadow-none"
-              >
-                Next →
-              </a>
-            )}
-        </div>
-        </nav>
-      </div>
-    )}
+    <SeriesReviewPaginator
+      entry={entry}
+      seriesReviews={seriesReviews}
+      previousReview={previousReview}
+      nextReview={nextReview}
+    />
     {similarReviews.length > 0 && (
       <div class="mt-20">
         <h2 class="text-2xl font-bold text-center mb-8">Recommended books with shared tags:</h2>
