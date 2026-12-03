@@ -123,7 +123,7 @@ We are back in form! Loved the devastation with the boots and then the good feel
 
 Hahahaha omaigosh, this was hilarious. If future books have more of this, I'm sold hahaha 👍👍
 
-#### 3/9/2026
+### 3/9/2026
 <br/>
 I was loving all the stuff with Anna—finally some clarification on the curse and Max’s mental state. And the whole thing with the sermon and James—this is what I was looking forward to! 
 
