@@ -75,7 +75,7 @@ Btw, I am female 🙂 So this annoyed me the shit out of me.
 
 This lessened in frequency once he gets with his future wife. But there's still this male gaze-y aspect to their relationship where Max feels free to look, admire and flirt with other women as long as nothing comes of it. Fair to the wife, she knows and is the playful type so presumably, she has the same thing. I absolutely, 200% can't relate so I just ignored it all. Luckily, in the later parts of the series, like the very end of Player Manager and its sequel, this whole part is just forgotten.
 
-## Real Time Reactions
+## Real-Time Reactions
 
 I am a quarter into Book 1 and I am getting really invested haha. When I started, it was a bit alien because a lot of the culture bits of England like the slang, the places and then you add in all the football jargon as well as all the divisions and athletes. Still finding the very casual sex flings and stuff off-putting but he doesn’t linger so ah well. But once Max got to Ziggy and did his trial, I am starting to lock in. And then I got this surprising piece of writing:
 
