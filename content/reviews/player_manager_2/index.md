@@ -85,8 +85,6 @@ Hmmm, there is a lot of Max being this crazy football prodigy, and I’m not sur
 
 ### 2/9/2026
 
-<br/>
-
 Haven’t read much yet, but I keep wondering about the curse. Is the curse a normal thing upper-tier managers have? Suddenly, Max is commenting on a lot of incongruities in his memories about how some managers in big teams seem to foretell stuff.
 
 And then there’s the fact that Max seems to have forgotten things? Like Jackie saying Max was the one who said something when, in Max’s memories, Jackie was the one who told him. And that Champion Fantasy game. You would think that as a football fanatic, the name of this apparently famous football video game would be known to Max. His mum also says he played it a lot in his room before, yet he doesn’t remember.
