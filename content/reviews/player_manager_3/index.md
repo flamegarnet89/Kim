@@ -43,7 +43,7 @@ Max’s manic bulldozing to meet everyone on the board kinda annoyed me because 
 
 Hmmm, this book is super stressful? Max is super stressed out, which is making me anxious reading this middle third chunk of the book—it’s a lot.
 
-### 5/9/2026
+### 6/9/2026
 
 Guys, why is Wilson so adorable 😩 That zoomies into a surprise koala, the stealth hug and adorable conversations, the pure love towards Max—guh.
 
