@@ -4,7 +4,7 @@ series_order: 3
 title: "A Review of Ted Steel's 'Player Manager Book 3'"
 short_title: "PM 3"
 description: "A grounded sports progression story about a smart ass guy that gains a football-based system. Best part, the relationship building."
-date: 
+date: 2026-09-07
 auth: Ted Steel
 categories: [book-reviews]
 review: A
@@ -12,9 +12,10 @@ weight: 100032
 serieswordcount: 2600000
 name: "Player Manager 3"
 links:
-    amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0CG77X5SD
-    audible: https://www.audible.com/pd/Player-Manager-2-A-Sports-Progression-Fantasy-Audiobook/B0CGF88YV8
-    others: https://soccersupremo.com/
+    amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0CQKNFR65/
+    audible: https://www.audible.com/pd/Player-Manager-3-A-Sports-Progression-Fantasy-Audiobook/B0CQMR4RJF
+    royal_road: https://www.royalroad.com/fiction/58187/player-manager-a-sports-progression-fantasy
+    others: https://soccersupremo.com/    
 aliases: [/book-reviews/player_manager_3]
 tags: [completed, book, litrpg, male-lead, community-building, relationship-building, weak-to-strong]
 search_terms: "Soccer Supremo Max Best Football Manager Championship Manager"
@@ -24,22 +25,17 @@ read_through: Player Manager and Soccer Supremo Completed, DoF 1
 
 ## Blurb
 
-Max is now making a name for himself as an amateur team manager, but it’s not enough for him to ditch his dud of a job.
+Ever since that fateful night, Max has devoted himself to the game far more than any mere fan, becoming not only a serious footballer in his own right but a leader both on and off the pitch.
 
-Soon Max realizes there’s only one logical next step to levelling up to his dream of being a top-tier manager: become a player himself. But first a great many things have to fall into place. 
-
-From healing up his injured ankle to evaluating his real strengths as an athlete to continuing his scouting and dealing with his own client list, he’s got a lot on his plate—to put it mildly.
+Then, just as he’s about to accept a manager position at formerly bottom-of-the-league Telford, Max is offered the job of director of football at Chester FC, a role that may not even exist . . . yet. But in order to have a chance in hell of getting the gig, he’s going to have to convince the team’s fan representative board—one of whose members goes by the charming name “Bulldog”—that he’s for real.
 
 Player Manager is a progression fantasy set in the modern world. It's perfect for fans of Football Manager, the FIFA games, and last-minute disallowed goals.
 
 ## Real-Time Reactions
 
-*Updating as I read ✌️😬 I am getting super hooked now and have so many thoughts and things to get excited about. I need to let them out somewhere 😆 Would normally go to the comments on the RR chapter but all those chapters were taken down 😅 
+*Updating as I read ✌️😬 
 
-Is it annoying to make these types of posts for every PM book? Cause if it gets better than this, I think I’m gonna have so many feelings 😅😅 I don't know how to organise my thoughts so I just did it by date.
-
-### 1/9/2026 
-
+### 4/9/2026 
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Handling<br/>What am I, a goalkeeper? Next!</button>
 > <br/><br/>
