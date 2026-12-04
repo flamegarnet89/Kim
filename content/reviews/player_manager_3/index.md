@@ -39,11 +39,11 @@ Player Manager is a progression fantasy set in the modern world. It's perfect fo
 
 Max’s manic bulldozing to meet everyone on the board kinda annoyed me because he was hella obnoxious. Though I understand his stress, I do wish he’d toned it down a bit. I liked meeting everyone one-on-one, though—nice getting new characters. Then we got to the voting meeting, and it felt a bit anticlimactic? Except for the moment with Crackers and the MP3—that was sweet. It’s just, I dearly wished we’d gotten the full training scene with Tyson. Because Bulldog voted for him just like that? I feel like I missed a couple of pages. It feels like such a 180 where I missed the turning point completely.
 
-### 5/9/26
+### 5/9/2026
 
 Hmmm, this book is super stressful? Max is super stressed out, which is making me anxious reading this middle third chunk of the book—it’s a lot.
 
-### 5/9/26
+### 5/9/2026
 
 Guys, why is Wilson so adorable 😩 That zoomies into a surprise koala, the stealth hug and adorable conversations, the pure love towards Max—guh.
 
@@ -51,9 +51,9 @@ Guys, why is Wilson so adorable 😩 That zoomies into a surprise koala, the ste
 
 Oh my, Dani, Dani, Dani. That match and the hospital scene were top. This is what I’m talking about! The sizzling chemistry, the wordless communication, the connection you get without saying a word! Dang, that whole bit was beautiful. Relationship progress for the win.
 
-### 7/9/26
+### 7/9/2026
 
-Sumo, Sumo, why are you so nice 😩 I had to stop at where he said it’s totally fine to just barge in. 😩 What’s happening, why am I suddenly being bombarded with genuine smiles now—Max and Henri, Max and Wilson, Max and Dani, and now Max and Sumo n Co., ahhh. Is this how Ted Steel takes me alive? Making me suffer with Max for so, so long so every good action to help Max feels like such a precious onion??
+Sumo. Sumo, why are you so nice 😩 I had to stop at where he said it’s totally fine to just barge in. 😩 What’s happening, why am I suddenly being bombarded with genuine smiles now—Max and Henri, Max and Wilson, Max and Dani, and now Max and Sumo n Co., ahhh. Is this how Ted Steel takes me alive? Making me suffer with Max for so, so long so every good action to help Max feels like such a precious onion??
 
 Aww, I really love the kids. They add such a pure and simple outlook to the story. Happy that the Rebels are back 🥲
 
@@ -64,6 +64,7 @@ Hmm, the music video. I’ve actually never heard the whole "As It Was" song, ju
 ———
 
 I think I’ve been burnt too many times by Max, because Max being so happy and saying he had never been happier or more excited for the future kept giving me dread for what is gonna happen—or what dumb rage thing he’s going to do to bring it crashing down 😅 Is it this Der Tournament thing? A lot of times when he’s not being battered into a nicer person, he’s a cocky dick, so his plans blow up in his face. Is this one of them? He’s so self-sabotaging 🥵
+
 ———
 
 Ughhh, Dani said yes, guys, please tell me when I should believe in the goodness all-in and stop being on edge having this calm-before-the-storm feel, because it sucks 😅 I think the author did too good a job in the previous books, and now I keep waiting for the shoe to drop 😅 Is this the calm before the storm?? This streak of things looking up is getting too long—I feel like the next setback is past due and going to be huge. This is making me anxious 😂🫠
