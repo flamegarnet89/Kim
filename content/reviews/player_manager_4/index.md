@@ -8,7 +8,7 @@ date: 2026-09-09
 auth: Ted Steel
 categories: [book-reviews]
 review: A
-weight: 100031
+weight: 100033
 serieswordcount: 2600000
 name: "Player Manager 4"
 links:
