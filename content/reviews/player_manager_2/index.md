@@ -39,8 +39,6 @@ Is it annoying to make these types of posts for every PM book? Cause if it gets 
 
 ### 1/9/2026 
 
-<br/>
-
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Handling<br/>What am I, a goalkeeper? Next!</button>
 > <br/><br/>
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Jumping<br/> hat am I, a flea? Next!</button>
@@ -109,8 +107,6 @@ Ugh, he keeps using condescending words about his other teammates like "lumberin
 
 #### Edit 2 
 
-<br />
-
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">And yet … She’d dismissed my ideas with the same certainty that Ian Evans had. I noticed that my jaw was clenched tight;</button>
 
 I do feel for Max, with Emma poking a sore spot. But he also discarded Emma’s opinion on her friend—her best friend, even. Maybe Emma doesn’t have other good friends. Maybe she’s nervous and wants support on this date. Anyway, still not sold on Max and Emma. They seem really, really different from each other.
@@ -123,11 +119,11 @@ Oh no. First day on the team, and Max hates it already. So he is definitely goin
 
 We are back in form! Loved the devastation with the boots and then the good feelings with the goalies haha. Because I really did not like Max being a casual dick to people who didn’t do anything to him at the time—people he was even loving, aka Cutter, when explaining some of the drills. Then he just got super dickish in the game. But I'm loving the session with the goalies!
 
-————<br/>
+————
+
 😭 Ugh, dangit Max, you out-storied and outplayed the bullies, your potential clients, your probable girlfriend, your own smart-ass self, and me 😭🥺 I am really crying 😂🥺😭
 
-#### Edit 4 <br />
-<br/>
+#### Edit 4 
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">But it was a wall that was very quickly sliding away. A wall on wheels.</button>
 > 
@@ -135,20 +131,21 @@ We are back in form! Loved the devastation with the boots and then the good feel
 
 Hahahaha omaigosh, this was hilarious. If future books have more of this, I'm sold hahaha 👍👍
 
-### 3/9/2026 <br/>
+### 3/9/2026 
 
 I was loving all the stuff with Anna—finally some clarification on the curse and Max’s mental state. And the whole thing with the sermon and James—this is what I was looking forward to! 
 
 But the weird curse TINO mini-quiz stuff I did not like. It’s very passive, and I have zero knowledge of a single word of it all. All the player names, the teams, the World Cup—blank. And he had to do it for the whole month? Such a drag. Sigh.
 
-———<br/>
+———
+
 Oh. Actually, all the mini-quizzes weren’t that bad. We just glossed over each one and they were spaced out intermittently with everything else, like training and making friends haha.
 
-#### Edit 1 <br />
+#### Edit 1 
 
 Can I just say how much I adore every setback Max faces? The writing of it all just keeps making tears leak out of my eyes from pure sympathy! Because I completely get how Max is feeling, and I adore it. I love how it’s not just a simple "someone died" and that is how they make you sad in most adventure stories. No, it’s so much more varied and creative than that—someone not believing in you, being isolated and lonely, trying and trying and trying while someone misunderstands you and refuses to believe you, dealing with stress and exhaustion, suddenly being believed when no one else did, getting sudden support after trying so hard, or an unexpected friendly shoulder when you weren’t expecting anything. I love this, y'all. It’s a very happy day for me to get the opportunity to cry from being absolutely touched by what is happening, and not just because something sad happened 🥹
 
-#### Edit 2 <br />
+#### Edit 2 
 
 Okay, the Emma situation. Not ashamed to say it’s flying over my head a bit—probably because I can’t see what drew Max to her after the movie book club dates, where it seemed they both didn't have the same things in common. So he said he would kiss her after his first goal, and told her to come with a knight in shining armour to the game because he was worried about her in the crowd.
 
@@ -158,9 +155,7 @@ Then, he leaves her without a kiss to solve his brain issues with Anna. Fine, a 
 
 The problem with text messages: no idea what the emotions behind them are. Then later on, in the Ian-Max fight aftermath, Gemma asks why Max won’t fight for her when he fights Ian, his teammates, and for the kids. I vaguely get that Max could have done more to make sure he “gets the girl,” which implies Emma was feeling not fought for? Now Emma just messaged him for a light check-in, and Max said she’s trying to stay friends and isn’t mad anymore. I am so confused. When was she mad, exactly?
 
-#### Edit 3 <br />
-
-<br />
+#### Edit 3 
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“Who was that?” said Emma, smiling. </button>
 > 
@@ -174,13 +169,13 @@ I have all the feels. Also loving this relationship breakthrough with Emma—com
 
 But back to Jackie. Long time no see! I legit kept tearing up because I could feel how much Max likes him. And then, you know, the gut-punch, lump-in-throat breakup, which I kept going over and over throughout the call.
 
-#### Edit 4 <br />
+#### Edit 4 
 
 I am about 76% of the way through, and I am disliking the multiple “last bit of calm” and “didn’t know it was the worst mistake I ever made” types of premonition-of-bad-things-happening sentences. It’s making me not want to read more because what else is Max going to do to crash his life. This part of the plot feels a bit directionless because we all know he is going to stop being a player eventually, and the teammates are all ugh.
 
 I think the main cause is the World Cup mini-games/quizzes. Since he has to watch or participate in each one, he can’t go off and manage some random Sunday League team with actual human beings instead of NPCs on a mental screen. And here I am procrastinating instead of powering through lol.
 
-### 4/9/2026<br/>
+### 4/9/2026
 
 And I am finally done with Book 2! 🙌🙌🙌 I made it 🙂‍↕️ There was a very dangerous section in the second half where I was hating how rude, manic, and arrogant Max was being to seemingly anyone—even strangers. There were almost no interruptions of Max being his better, more endearing self in between to break up his dickish streak. Add in the weird Nick section and the stupid World Cup mini-games reducing all actual managing or watching people play football in person, and it was turning into a slog.
 
