@@ -79,7 +79,7 @@ This lessened in frequency once he gets with his future wife. But there's still 
 
 I am a quarter into Book 1 and I am getting really invested haha. When I started, it was a bit alien because a lot of the culture bits of England like the slang, the places and then you add in all the football jargon as well as all the divisions and athletes. Still finding the very casual sex flings and stuff off-putting but he doesn’t linger so ah well. But once Max got to Ziggy and did his trial, I am starting to lock in. And then I got this surprising piece of writing:
 
-### Book 1 Chapter 26 <br />
+### Book 1 Chapter 26 
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Or just spit it out. I really, really, didn’t want to. But at least it would be out in the open, and they > wouldn’t put me in this situation again.</button>
 > 
