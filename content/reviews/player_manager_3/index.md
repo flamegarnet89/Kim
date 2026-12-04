@@ -79,6 +79,6 @@ That bit with Benny and the ambulance felt like an overreaction though, not gonn
 
 Guys. Guuuuys. That was crazy. Tyson. The character development. Omaigosh. What the heck. Delivered to me through an Interview/Outsider POV, whattheheck. *Tyson flappy arms* Also, omaigosh, Benny and Tyson are like friends now?? From the tiny mentions of Benny and Tyson in the same sentences, to them walking together when Beth caught up to that whole goal?? Dude. The character development 🤯
 
-### 4/9/2026
+———
 
 I have finished! Ahhhhh. That ending! That was crazy, the character development of Tyson, ahhhhhh. And Spectrum! Omaigosh. And duuuude. The other POV was amazing! It was so freaking long, too. Omaigosh, the highhh. Okok. Gonna start Book 4. Apparently, this is where things start taking off and git gud? Or something something S-Tier. What should I expect?
