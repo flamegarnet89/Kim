@@ -30,7 +30,7 @@ Player Manager is a progression fantasy set in the modern world. It's perfect fo
 
 ## Real-Time Reactions
 
-*Updating as I read ✌️😬 
+*Updating as I read ✌️😬 (Edit 1: I went on not a few really long rants ahaha...) 
 
 ### 7/9/2026
 
