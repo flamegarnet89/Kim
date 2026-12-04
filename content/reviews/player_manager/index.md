@@ -14,6 +14,7 @@ name: "Player Manager"
 links:
     amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0CCJYPD2Z
     audible: https://www.audible.com/pd/Player-Manager-A-Sports-Progression-Fantasy-Audiobook/B0CC33WJ5F
+    royal_road: https://www.royalroad.com/fiction/58187/player-manager-a-sports-progression-fantasy
     others: https://soccersupremo.com/
 aliases: [/book-reviews/player_manager]
 tags: [completed, series, litrpg, male-lead, community-building, relationship-building, weak-to-strong]
