@@ -83,7 +83,9 @@ Just made me smile so widely. The writing for that just paints such a cute pictu
 
 Hmmm, there is a lot of Max being this crazy football prodigy, and I’m not sure how I feel about it now. I thought the progression in this was supposed to be him becoming the manager/coach/general of a team during games. The crazy good things he can do are due to the curse, right? It feels quite unearned for him to be getting so much gushing from other football experts. Hurmmm.
 
-### 2/9/2026<br/>
+### 2/9/2026
+
+<br/>
 
 Haven’t read much yet, but I keep wondering about the curse. Is the curse a normal thing upper-tier managers have? Suddenly, Max is commenting on a lot of incongruities in his memories about how some managers in big teams seem to foretell stuff.
 
@@ -95,7 +97,7 @@ Another clash was when Jackie was describing how Max budged into his training at
 
 So I am getting very strong unreliable narrator vibes now. Is the curse all in his head?? Not real? Does Max have bipolar disorder? Does he have a legit mental disorder? Does this get addressed later in the story? Is this a serious magical realism story or a LitRPG where the system/curse is just an excuse to make a progression story???
 
-#### Edit 1 <br />
+#### Edit 1 
 
 Whoa there, Max, that was dickish. He just insulted the reserves of the Darlington team, riight after playing some drills with them where he uplifted the mood. I mean, a bunch of them were all happily laughing and the coaches were all in hysterics. You had a good thing going, and then you go and say you would rather play 10 mins with Team 1 than 30 mins with the reserves??? I honestly don’t get the logic here. Why the instant sour face at the suggestion to play with the reserves? I didn’t think he had some terrible experience with the Chester team. To me, he just ruined everything he did to make the players dislike him less by snubbing the reserves to their faces. I'd like to think some of them are friends with each other too, so Team 1 would cool off toward Max after that display.
 
@@ -107,18 +109,20 @@ He’s been "strolling" around the field while the game is on. He keeps using "s
 
 Ugh, he keeps using condescending words about his other teammates like "lumbering around", "couldn’t defend against me", "a little look", "ambled back", "strolled across", "wandered back", "opinion doesn’t matter to me", "Max Best Show", and him just standing there watching with his arms crossed while the game was actively going on around him. Ugh. He’s being really unlikeable here. As far as I know, the team didn’t do anything to him either. And he’s being all snooty toward them in his head.
 
-#### Edit 2 <br />
+#### Edit 2 
+
 <br />
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">And yet … She’d dismissed my ideas with the same certainty that Ian Evans had. I noticed that my jaw was clenched tight;</button>
 
 I do feel for Max, with Emma poking a sore spot. But he also discarded Emma’s opinion on her friend—her best friend, even. Maybe Emma doesn’t have other good friends. Maybe she’s nervous and wants support on this date. Anyway, still not sold on Max and Emma. They seem really, really different from each other.
 
-#### Edit 3 <br />
+#### Edit 3 
 
 Oh no. First day on the team, and Max hates it already. So he is definitely going to piss someone off. I already think he’s being a dick—let alone at an established club where Max thinks his opinions are the best. And he’s not predisposed to like anybody. I am not looking forward to whatever is going to happen, cause I feel like it’s going to be ugly and messy with bad feelings all around.
 
-————<br/>
+————
+
 We are back in form! Loved the devastation with the boots and then the good feelings with the goalies haha. Because I really did not like Max being a casual dick to people who didn’t do anything to him at the time—people he was even loving, aka Cutter, when explaining some of the drills. Then he just got super dickish in the game. But I'm loving the session with the goalies!
 
 ————<br/>
