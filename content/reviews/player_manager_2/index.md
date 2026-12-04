@@ -4,7 +4,7 @@ series_order: 2
 title: "A Review of Ted Steel's 'Player Manager Book 2'"
 short_title: "PM 2"
 description: "A grounded sports progression story about a smart ass guy that gains a football-based system. Best part, the relationship building."
-date: 2026-12-03
+date: 2026-09-04
 auth: Ted Steel
 categories: [book-reviews]
 review: A
