@@ -37,8 +37,9 @@ Player Manager is a progression fantasy set in the modern world. It's perfect fo
 
 Is it annoying to make these types of posts for every PM book? Cause if it gets better than this, I think I’m gonna have so many feelings 😅😅 I don't know how to organise my thoughts so I just did it by date.
 
-### 1/9/2026 <br/>
-<br/>
+### 1/9/2026 
+
+<br/><br/>
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Handling<br/>What am I, a goalkeeper? Next!</button>
 > <br/><br/>
