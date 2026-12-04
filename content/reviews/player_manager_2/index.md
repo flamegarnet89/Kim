@@ -39,7 +39,7 @@ Is it annoying to make these types of posts for every PM book? Cause if it gets 
 
 ### 1/9/2026 
 
-<br/><br/>
+<br/>
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Handling<br/>What am I, a goalkeeper? Next!</button>
 > <br/><br/>
@@ -57,7 +57,9 @@ No, wait, is it me or is the prose getting really good? 🤔 The wittiness of it
 
 No, seriously, some of these sentences are legit pretty funny. I just keep picturing Max putting on his serious face to deal with Ian, while all this stuff is running through his head internally 😂
 
-#### Edit 1<br/>
+#### Edit 1
+
+<br/>
 
 Trial match at Chester and wait a sec, wait just a minute. Player Manager means being both a player AND the manager? Is that what the story is going for?? I thought it meant managing the players like he did with Beth Heads. 
 
