@@ -475,6 +475,8 @@ const reviewMarkdown =
 
           const lastItemsByDepth = new Map();
           const childLists = new WeakMap();
+          const outlineHeadings = new WeakMap();
+          const itemsWithChildren = [];
 
           headings.forEach((heading, index) => {
             if (!heading.id) heading.id = `review-section-${index + 1}`;
@@ -495,6 +497,7 @@ const reviewMarkdown =
 
             const item = document.createElement('li');
             item.className = `review-outline-item m-0 text-green-300 ${levelClass}`;
+            outlineHeadings.set(item, heading);
             const bullet = document.createElement('span');
             bullet.textContent = '•';
             bullet.setAttribute('aria-hidden', 'true');
@@ -534,6 +537,7 @@ const reviewMarkdown =
                 childList.className = 'review-outline-children';
                 parentItem.append(childList);
                 childLists.set(parentItem, childList);
+                itemsWithChildren.push(parentItem);
               }
               targetList = childList;
             }
@@ -541,6 +545,35 @@ const reviewMarkdown =
             targetList.append(item);
             lastItemsByDepth.set(depth, item);            
           });
+
+          // Keep H4–H6 descendants tucked under their H3 in the outline.
+          for (const item of itemsWithChildren) {
+            const childList = childLists.get(item);
+            const heading = outlineHeadings.get(item);
+            if (heading?.tagName !== 'H3') continue;
+
+            childList.hidden = true;
+
+            const toggle = document.createElement('button');
+            toggle.type = 'button';
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.setAttribute(
+              'aria-label',
+              `Show subsections for ${heading.dataset.sectionLabel ?? heading.textContent.trim()}`,
+            );
+            toggle.textContent = '▸';
+            toggle.style.cssText =
+              'margin-right:0.35rem;padding:0;border:0;background:transparent;color:inherit;cursor:pointer';
+
+            toggle.addEventListener('click', () => {
+              const expanded = toggle.getAttribute('aria-expanded') === 'true';
+              toggle.setAttribute('aria-expanded', String(!expanded));
+              toggle.textContent = expanded ? '▸' : '▾';
+              childList.hidden = expanded;
+            });
+
+            item.prepend(toggle);
+          }
 
           nav.append(heading);
           nav.append(list);
