@@ -59,19 +59,17 @@ No, seriously, some of these sentences are legit pretty funny. I just keep pictu
 
 #### Edit 1
 
-<br/>
-
 Trial match at Chester and wait a sec, wait just a minute. Player Manager means being both a player AND the manager? Is that what the story is going for?? I thought it meant managing the players like he did with Beth Heads. 
 
 The two old retirees mentioned just one other player-manager who both played and managed. I didn’t know that existed and now I’m not sure how I feel about it. The game feels a bit dull at the moment. I was looking forward to more of that soulmate telepathy thing with Raffi and it’s not happening.
 
-#### Edit 2<br/>
+#### Edit 2
 
 The Ian trial is over and Max meeting up with Ziggy kinda showed me something curious and interesting about Max—or maybe how the author is writing it? When he’s mad at someone or scheming something in football, there are a lot of words to be read. But whenever he does something heartwarming, he just does it with zero thoughts to telegraph it.
 
 Like the hugs or giving that gambling ticket stub to Ziggy. So much thought in the writing. It shows that when he’s present, he’s really present and does stuff. I can’t help thinking of Ziggy’s POV and feeling all touched lol. That was just ngaww.
 
-#### Edit 3<br/>
+#### Edit 3
 
 Man, that whole negotiation with Ian—oof, that was intense. It also, like, made Ian far more real?? I guess genuine conflict does that. It gives more shape to a blurry figure and makes it more solid. This is rather fascinating. Ian isn’t just a random character anymore but someone pretty defined by what values he stuck to against Max.
 
@@ -81,7 +79,7 @@ Also, this little snippet after the Browns received some good news:
 
 Just made me smile so widely. The writing for that just paints such a cute picture—a star jump-silently and a zero-decibel roar, arghhh. Dang it, such combination of words, especially because they are adults who even have a kid, just makes me shake my fist at the sky from the overwhelming cuteness gah.
 
-#### Edit 4<br/>
+#### Edit 4
 
 Hmmm, there is a lot of Max being this crazy football prodigy, and I’m not sure how I feel about it now. I thought the progression in this was supposed to be him becoming the manager/coach/general of a team during games. The crazy good things he can do are due to the curse, right? It feels quite unearned for him to be getting so much gushing from other football experts. Hurmmm.
 
