@@ -125,6 +125,105 @@ Wow, the whole Trick situation. Max kept on whining, grumbling, and imagining ge
 
 On one hand, bye bye Trick, finally! On the other, he didn’t have to go that far, right? Just drop him or whatever, easy. It’s just surprising that even with all the hostilities, he is still “Don’t mess with Chester!” in a softer way. And Trickster too kinda mellowed out a bit? He still supported Max after the Judas thing. Or you know, didn’t buy into it. Idk, I just smiled at it all.
 
+### 13/9/2026 Morning
+
+So we get this podcast where Max says he’s gonna do something weird to solve three big issues. And he’s like vaccinating them on the idea lol. Then, for the next chapter title, we get an article titled, “It’s Sandra who?” And I immediately went, no way did he get Kissy’s coach into Chester??? Okay, now I’m going back to read the actual article to see if that’s true 😂😂😂
+
+———
+
+And omaigosh, Max did! What!? When!? How!? Holy cow 😂 How’d he score that?? 😂
+
+———
+
+Ahh, the Q&A in the room with Sandra—I’m just all smiles. The relaxing, the dissing of Max, the us-against-chaotic-neutral Max while he's right in the room! I love how the team took it upon themselves to create a group chat to supply questions. They even got a spokesperson to voice them just so Max won’t be mad at anyone in particular 😆
+
+This whole dynamic just makes me smile. It's like a different flavour of camaraderie than I usually get from slice-of-life + progression stories (my favourite type of stories) where the protag is great and/or endearing and everyone supports/rallies around them. In Player Manager, Max is arrogant, annoying, and self-sabotaging, which gives extra meaning to jeering at him—good-naturedly, of course.
+
+It reminds me of One Piece—I think it's the only one with a similar dynamic. Luffy is this idiot savant who does the same thing as Max, having a crazy, attractive belief in his crew that makes them fall head over heels for him. Both are intense, charismatic, savants in their field, and connect heart-to-heart with people—while also being an annoyance to them 😂 
+
+Only, since it's a shounen, it’s 99% high intensity/slapstick all the time, compared to Player Manager where it's a lot more grounded.
+
+So there, a recommendation for a similar character relationship/dynamic 😆
+
+———
+
+Okay, not enjoying this super long review of all the stuff he saw and bought from the system shop. I remember quite clearly what they are because if it’s important, Max uses it. It’s draggy, sigh.
+
+———
+
+Hmm, second time encountering £٣٠٠,٠٠٠.. what the heck is this lol. I see pounds.
+
+Ok, google says that is 300k pounds. That is confusing. My country was conquered by the British before independence, so how come our schools didn’t get the same numbers? We are also a Muslim-majority country, which makes it doubly weird. We got all the spelling but not the numeric letter? Weird. Right. Gotta learn Arabic numerals, I suppose 😂
+
+———
+
+Awww, the kids’ finals were adorable. And it felt marvellous to read about Spectrum being all confident, happy, and growing!
+
+On a side note, I highly wish the author would add how many days have passed next to their dates. By the time the next date is shown, I have completely forgotten the previous date. I would rather also have time passing by in days and weeks. When you just put in the days and date, I have no context on the importance of it.
+
+———
+
+Hmm, getting to a boring bit. The play is a bit weird, maybe it’s a culture thing? I can’t tell if what’s happening is supposed to land well, or if we’re going to get some jump-scare insult. It feels like Henri might be using this play to deliver bad news he couldn’t bring himself to say face-to-face. 
+
+In any case, the play genuinely isn’t funny to me… I think I just don’t like so much poking fun in a row because I feel someone is definitely going to feel attacked and ruin the Christmas vibe.
+
+———
+
+Aaand it’s done. Okay…
+
+And now we are off to that Tranmere team, and I am getting major "this is a bad idea" vibes. Like, you should always have clear boundaries and stuff. Especially when you are friends with billionaires or something—or if you're genuinely good friends, you should at least share the same values. That helps bridge the financial and power divide. Mateo and Max don’t seem that close here. I am getting subtle exploitation vibes. And what if Mateo eventually expects Max to solve all his club problems? Or get him involved in sketchy business stuff?
+
+———
+
+Ok, end of that day and I have no idea what I am supposed to be feeling. I do know I didn’t enjoy any of it except that swimmers joke 😂 The Tranmere relationship just feels like a time bomb waiting to explode. Max might interfere too much and something breaks, ruining relationships or whatever. 
+
+The more I think about it, the more it’s because there isn’t any heart-to-heart communication between him and the owner or manager at Tranmere. Power dynamics stuff? Also, it’s not his club, so I wish he would just stay away from it. 
+
+And the play was just me being on tiptoes, waiting for a joke to not land and cause some upset. It didn’t, I think, but the whole experience wasn’t enjoyable 🫠
+
+———
+
+Ohhh, okay, so the play thing is normal and meant to be a rare chance to diss people. I’m at peace again 😂
+
+———
+
+Wait, so Max is on loan to Tranmere? 😂 Dunno whether to laugh or dread 😂 But then I get to Max’s first day, and he’s already throwing around his weight as a manager, a better player, and someone who has the ear of the billionaire owner, etc, etc. Oof, I can feel myself cringing at the rudeness as someone who hates confrontation 😂🙂‍↕️
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">He could get out of my way while I saved his skin.</button>
+>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">That’s what he could do.</button>
+
+Ugh, I really don’t like this 😩 Save the guy’s career, but ruin the friendship forever—it feels like. This is definitely not going to have lingering consequences for Max. 🥲
+
+### 14/9/2026
+
+Alright, it wasn’t as bad as I feared. The unknown is worse than the known. Max and the manager have already clashed a bunch, so I now know what the situation is.
+
+And the whole Nick thing, I hope this means that he will finally stop interfering in Max’s matches. I like the imps, though—they are cute.
+
+———
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Would I really risk everything to save James O’Rourke? He had a weak squad and no clue what to do with it, meaning even if I helped him out, he would be back in this position soon enough.</button>
+
+Exactly! Finally we get some actual thoughts from Max on this situation. It’s not your club—stop messing with it. You’re just causing chaos without solving the root issue 🥲 And to do that, you would have to commit a whole lot more, which will affect your plans. It’s half-hearted! Either do it properly, like be its manager, or not at all 😩
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">…but I hadn’t told anyone all of the truth. And I never would. My motivations were all built on the same foundation: Emma.</button>
+>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Emma hugging James because I’d smiled. Emma hugging James because I’d laughed. Emma hugging me because I’d smiled and laughed.</button>
+
+Oh!
+
+Ahhh, finally! 😩 Max finally(!) got tired of it and is having an actual heart-to-heart with James. Why did this take so long to happen 😩
+
+———
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">With the younger players there’s no little hero worship. Check out <this video> from Lee Contreras’s YouTube where he’s looking ahead to the Doncaster game watching clips of the midfielders he’s likely to be up against. It’s late at night and he’s red-eyed and tired but he wants to find something he can contribute at the team meeting. He doesn’t say it, but it’s clear that he’s desperate to impress MB.</button>
+
+That is adorable! 😆
+
+———
+
+Huh. Morecambe_White, I think you nailed it. Not sure about the autistic angle, but everything else seems right to me lol 😂
 
 ---
 
