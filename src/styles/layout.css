@@ -424,8 +424,7 @@ body {
   }
   p {
     @apply max-w-2xl mx-auto my-6 text-green-300;
-    strong,
-    em {
+    strong{
       @apply text-white;
     }
   }
