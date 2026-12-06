@@ -37,7 +37,7 @@ Player Manager is a progression fantasy set in the modern world. It's perfect fo
 
 *Updating as I read ✌️😬 Book 5 spoilers by the way. Every line is basically after I did a chunk of reading.
 
-### 9/9/26
+### 9/9/2026
 
 Awww, that is so cute. Emma’s reactions whenever Max cracks a smile are just sweet.
 
@@ -63,9 +63,9 @@ Hahahhaha
 
 Ahh, this image of a recovering and subdued Max receiving exciting information is just so cute!
 
-### 10/9/26
+### 10/9/2026
 
-Guys! Oh wow guys! 😆 This heart-to-heart, Max’s mind being unveiled, discussing what the heck he is planning to Chester, erhmaigods, chef's kiss 🤌 And then the questioning by the players—and then! Them asking to know more about Max personally, which he always avoids and deflects. Stuff even I want to know. Like I just want to open his head to find out how he developed into this person today. Of course, the dad got deflected, ahhh I want to know! I couldn’t handle the warm fuzzies and had to come gush here lol.
+Guys! Oh wow guys! 😆 This heart-to-heart, Max’s mind being unveiled, and him discussing what the heck he is planning for Chester—erhmaigods, chef's kiss 🤌 Then came the questioning by the players, and then! They asked to know more about Max personally, which he always avoids and deflects. Stuff even I want to know. Like I just want to open his head to find out how he developed into this person today. Of course, the dad got deflected, ahhh I want to know! I couldn’t handle the warm fuzzies and had to come gush here lol.
 
 ———
 
@@ -91,9 +91,9 @@ Huh. Does he not want to take Chester to tier 1? I thought that was his dream—
 
 So why is he not promising to stay at Chester or something? Or even something like not until after they reach the top. Even if he leaves like 5+ years later, that’s 5 seasons and pretty long, no? 
 
-Him sounding so uncommitted in his own head makes this section feel a bit unpleasant. (Edit from many many books in the future: Unreliable narrator everyone, just list down every single action he has taken for Chester and then decide if his thoughts are true or not 🙂‍↕️)
+Him sounding so uncommitted in his own head makes this section feel a bit unpleasant. (Edit from many, many books in the future: Unreliable narrator, everyone. Just list down every single action he has taken for Chester, then decide if his thoughts are true or not 🙂‍↕️)
 
-### 11/9/26
+### 11/9/2026
 
 Okay, the messing with Darlo isn’t fun anymore if it ever was. Feels like he’s ruining his own relationships he created. And in his own thoughts, he kept showing signs that he might leave. Which, what? He’s ridiculously community-minded, so this is weird and jarring. There was no indication as to why he would leave. Ugh.
 
@@ -111,3 +111,16 @@ Omaigosh, Dean, Dean my dude, what the heck 😂 You are wild. So *this* is who 
 
 Yo, Dean, my man—are you alright? He’s so chuunibyou haha, isn’t he a grown-ass adult in middle age or something? 😂😅😂
 
+### 12/9/26 ~2am
+
+Close to the end thoughts, will update after I finish the Epilogue:
+
+Omaigosh, what the heck. That final men’s game was just afdhfjgk. It was so quiet and intense. It was weirdly beautiful?? I am kinda speechless? No words gah. Idk, it’s so wild. I thought every properly marvelous game would be some intense, high-energy, adrenaline-filled match with crazy Max Best chaos that does something. You know, Wizard of Us things. 
+
+But this? Wow. I was spellbound. I didn’t know a football match could be so silent even though it wasn’t actually silent. Because Max was so in the present and it’s so wild how the author can write that feeling out. It was magical for me. Something happened with Max that never quite happened before. And how football shows a person’s character, this was so interesting. What happens to Max under pressure? 😄
+
+Also, holy cow, Brigs—what suaveness you have! That was hella smooth, dayum. Max, he should be the one doing the interviews from now on, no question.
+
+———
+
+And I am done! I liked the ending, no cliffhanger, no real dread for something to happen, no crash from the high of the book’s climax. Quite nice. Of course, Max did something big and then it ended. Strangely, it doesn’t feel all that crazy 😂 I am just curious about how it's going to fit into his goals.
