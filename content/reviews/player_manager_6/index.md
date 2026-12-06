@@ -33,7 +33,7 @@ But success on the field can’t protect Max from a surprise attack that takes t
 
 Ted Lasso meets Moneyball in the sixth volume of this hilarious and addictive football fantasy.
 
-## Thoughts
+## Real-Time Reactions
 
 *Updating as I read ✌️😬 Book 6 spoilers ahead! ~~I am 85% of the way through as of 14/9/26.~~ Will update as I go on 😆 (Edit 1: This is where I really get into the groove of writing and writting and writting hahaha)
 
