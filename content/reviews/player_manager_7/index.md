@@ -35,7 +35,7 @@ Ted Lasso meets Moneyball in the seventh volume of this hilarious and addictive 
 
 Tropes include: found family, unbridled ambition, leveling up, and ultimate betrayal.
 
-## Thoughts
+## Real-Time Reactions
 
 *Book 7 spoilers below. I was warned that Book 7 was being stubbed right after I started 😂 Luckily, I managed to read until C13 before it got taken down, and the chapters were still available in new tabs 😆👍
 
