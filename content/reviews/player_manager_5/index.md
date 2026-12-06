@@ -59,7 +59,7 @@ Hahahhaha
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">And they’d changed formation!</button>
 >
-> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">I gasped. I sucked in air so dramatically the Brig shot to my side, ready to catch me if I fell. “Sir?”</button>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">I gasped. I sucked in air so dramatically the Brig shot to my side, ready to catch me if I fell. "Sir?"</button>
 
 Ahh, this image of a recovering and subdued Max receiving exciting information is just so cute!
 
@@ -84,4 +84,30 @@ Really, really crying 😩
 Being old, his curly hair was receding, but only at the sides, above the temples—the rest was intact. He was one of those guys who would end up with a wispy, central, cotton-candy patch, an oasis of joy on an otherwise lifeless, barren moon.
 
 Such imaginative description goodness 😂
+
+———
+
+Huh. Does he not want to take Chester to tier 1? I thought that was his dream—to have control managing a small club, design football as he wants it to be played, and go as high as possible? And he told the men he and they were likely to spend forever together so he answered about his mum? 
+
+So why is he not promising to stay at Chester or something? Or even something like not until after they reach the top. Even if he leaves like 5+ years later, that’s 5 seasons and pretty long, no? 
+
+Him sounding so uncommitted in his own head makes this section feel a bit unpleasant. (Edit from many many books in the future: Unreliable narrator everyone, just list down every single action he has taken for Chester and then decide if his thoughts are true or not 🙂‍↕️)
+
+### 11/9/26
+
+Okay, the messing with Darlo isn’t fun anymore if it ever was. Feels like he’s ruining his own relationships he created. And in his own thoughts, he kept showing signs that he might leave. Which, what? He’s ridiculously community-minded, so this is weird and jarring. There was no indication as to why he would leave. Ugh.
+
+The other thing beginning to bother me as very likely to blow up in Max’s face is him interfering with the team from his sojourn. It’s not his club so what he’s doing will be borne by them. I feel like it would only go well if he’s there for any follow-up, but again—not his club. It feels like people will get offended, do things badly, and then blame him. So Rhodes O (the manager guy), seems like he is going down that route, but Max gets along well with the owner. Bad feelings are going to happen.
+
+———
+
+Omaigosh, Dean, Dean my dude, what the heck 😂 You are wild. So *this* is who you really are?? Do you really think of yourself this way 😅😂
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">I am a sick man, I am a wicked man. I am an unattractive man. My undiagnosed neuroses are legion, but I choose to believe they compete with each other rather than their host, leaving me able to muddle through as a somewhat functional member of society. I lie awake wondering what I’ll get wrong next. Daily life with all its mundanity is joyless and solitary. My office is a cave burrowed into the side of another cave. Everyone I meet despises me, and I despise them for being justified.</button>
+>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')"> …. as I fix the many and various character defects that make me unemployable.</button>
+>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')"> …. Max is right to keep me in my cave, away from sunlight. Sunlight is the best disinfectant and I am a germ.</button>
+
+Yo, Dean, my man—are you alright? He’s so chuunibyou haha, isn’t he a grown-ass adult in middle age or something? 😂😅😂
 
