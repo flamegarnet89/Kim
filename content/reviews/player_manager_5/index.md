@@ -111,7 +111,7 @@ Omaigosh, Dean, Dean my dude, what the heck 😂 You are wild. So *this* is who 
 
 Yo, Dean, my man—are you alright? He’s so chuunibyou haha, isn’t he a grown-ass adult in middle age or something? 😂😅😂
 
-### 12/9/26 ~2am
+### 12/9/2026 ~2am
 
 Close to the end thoughts, will update after I finish the Epilogue:
 
