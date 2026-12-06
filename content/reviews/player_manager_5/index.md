@@ -33,7 +33,7 @@ Ted Lasso meets Moneyball in the fifth volume of this hilarious and addictive fo
 
 Player Manager is a progression fantasy set in the modern world. It's perfect for fans of Football Manager, the FIFA games, and last-minute disallowed goals.
 
-## Thoughts
+## Real-Time Reactions
 
 *Updating as I read ✌️😬 Book 5 spoilers by the way. Every line is basically after I did a chunk of reading.
 
