@@ -85,6 +85,47 @@ None of them are quite jaded, yet they are all deeply jaded over their perceived
 
 It’s weird because the story feels so real, what with it taking place in the real world. It’s kind of bittersweet that this beautiful trust and belief can exist in a world so similar to ours.
 
+———
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">From this new state, I heard the fans to my left. They were almost as angry as me. I gestured, demanded more noise. They obliged, spitting bile at the pitch. Salford might not have been intimidated, but the ref was.</button>
+
+Yo, what is happening? The writing quality is increasing so much that I have something to write every few pages. I’m barely past 13% of the book. This scene made me so mad with Max. And him just conducting the fans—gah, I am buzzing 😩
+
+### 13/9/2026 1.30am 😄
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Justified flashback cliffhanger!</button>
+>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">In book 4, chapter 6, The Art of Phwoar,…</button>
+
+What, what the heck hahaha 🤣
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">I rolled the ball, very, very slowly,…</button>
+
+Omaigosh, what the shitz hahaha
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">But Henri still hadn’t shot yet. Why not, you DICK?</button>
+
+🤣🤣🤣 But also, guys, the tension, arghh
+
+———
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“In this world, it’s just us.”</button>
+
+Dang, this line keeps hitting the heart no matter how much it's used. So freaking romantic.
+
+———
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Audacious single-chapter epilogue.</button>
+
+😂😂😂 Man, this book has been slapping. I’m only almost a third in.
+
+———
+
+Wow, the whole Trick situation. Max kept on whining, grumbling, and imagining getting rid of the trash (aka Trick) and cleaning the dirt (aka Trick)—basically wishing bad things and insulting Trick all the time. And then we get this: Max going through all this effort over a long period of time, even bringing MD into the plan, to make sure Trick gets a good contract.
+
+On one hand, bye bye Trick, finally! On the other, he didn’t have to go that far, right? Just drop him or whatever, easy. It’s just surprising that even with all the hostilities, he is still “Don’t mess with Chester!” in a softer way. And Trickster too kinda mellowed out a bit? He still supported Max after the Judas thing. Or you know, didn’t buy into it. Idk, I just smiled at it all.
+
+
 ---
 
 And I am done! That was a more rollercoaster ride than book 5, phew. And the devastation at the end with a reminder that the future is still bright with the youth systems 😆 I am already on to the RR for the rest muahaha
