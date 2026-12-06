@@ -793,6 +793,10 @@
     return groups;
   });
 
+  const compactTierRows = $derived(
+    layout === 'tier' && groupedPosts.every((group) => group.posts.length <= 4)
+  );
+
   function activeClass(tag: string): string {
     if (Object.keys(tagActivations).length === 0) return 'active-nan';
     if (tagActivations[tag] === true) return 'active-true';
@@ -1395,7 +1399,7 @@
            container, which never scrolls, so the label would never stick. -->
       <section
         class="tier-row flex rounded-md overflow-clip bg-green-800/50"
-		class:tier-row--compact={group.posts.length <= 4}
+		class:tier-row--compact={compactTierRows}
         aria-label="Tier {group.tier}"
       >
         <div
