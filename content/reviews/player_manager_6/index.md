@@ -225,6 +225,39 @@ That is adorable! 😆
 
 Huh. Morecambe_White, I think you nailed it. Not sure about the autistic angle, but everything else seems right to me lol 😂
 
----
+———
+
+Ooof, Raffi’s gone. You know, I got spoiled that someone was going to betray Max. Some Reddit comments recommending Player Manager praised its progression stuff—like in fantasy isekais, but with football. And they mentioned something, something, and betrayals.
+
+Because I knew before starting that someone would betray Max, I was subconsciously looking out for which named character he got close to would be the betrayal candidate. It actually affected my reading experience a bit because I kept being sceptical of each new character that Max got close to, wondering if this person is the one who does it.
+
+It got so bad that I straight up googled which book it happens in so I could drop the constant suspicion of every character back in Books 1, 2, and 3. Saw it will happen in book 7 so I relaxed lol. Pretty lucky I wasn’t spoiled on who. My candidates for who would be the most gut-punching loss to Max as I read on were Youngster, Henri, or Raffi. 
+
+I was leaning toward Henri actually haha. Very happy it wasn’t. I can rationalise Raffi a bit more because of his wife and that dad. Gonna check out the fallout now. Pretty sure my tears will get going once I’m in Max’s head, since Raffi was like Max’s first-ever football partner on the field 😂👍
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">…the first time I’d had to leave someone out of the lineup because of morale.</button>
+>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">That person was Pascal, and Pascal was a wreck.</button>
+
+Oh no, I forgot about Pascal, that he would be taking it hard too 🥲
+
+———
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">When was the last time someone had underestimated me from a free kick? Had it been my trial at Chester, when I’d used Raffi to turn an indirect free kick into a direct one?</button>
+
+Raffi. Raffi, mate, what have you done?
+🥺
+
+———
+
+Robert, oh Robert 😄 I am loving the change in the match—Max is having fun now.
+
+———
+
+The stats of Chester all in one place were such a treat! I really wanted that but was too lazy to find where the player stats are in what book lol. 
+
+It was rather sad to read about the Women’s team. A bunch of the girls have already maxed their PA and are all in their late teens. Pretty young, yet with no chance of ever improving anymore while the team still goes up without them. It’s also kinda wild to read about a bunch of 10-year-olds with higher PAs than the Men’s Team 😂
+
+———
 
 And I am done! That was a more rollercoaster ride than book 5, phew. And the devastation at the end with a reminder that the future is still bright with the youth systems 😆 I am already on to the RR for the rest muahaha
