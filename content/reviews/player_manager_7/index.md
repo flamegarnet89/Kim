@@ -55,11 +55,11 @@ Oh man, some beautiful prose here 😆👍
 
 Also, I just realised what Max meant by using Chris the "Max Best" way, which I think is similar to Haikyuu: using him as a very good player, but ultimately as an amazing decoy. Right? He’s too big and tall, so everyone assumes he will receive every ball or whatever. However, Max has extra options to use him in many different plans, including choosing whether to use him or not depending on what the opposition thinks.
 
-### C3
+#### C3
 
 Speaking of fan demographics—specifically young people like Wibrob idolising singular players like Max—I reeeeally miss excitable Wilson, his bullet run into Max, and him turning into a koala. 🥹
 
-### C4
+#### C4
 
 I can’t help but smile at the thought of everyone being in a conspiracy to help Max deal with Pascal! It’s nice to think about the camaraderie. I’m just grinning throughout this whole thing haha
 
@@ -85,7 +85,7 @@ Coalition of the unwilling? Goodness, the drama of the name 😂
 
 Hot dang, Pascal. Also, isn’t the waitress older? It’s kinda weird, given the wide range of ages, that the whole football team sighs and moons after her.
 
-### C5
+#### C5
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">…was soon booked for a hard foul on Saltney. Next Alton was booked for a hard foul on Saltney. Lyons was booked for a hard foul on Saltney. Topps was next, then there was the utterly bizarre sight of Max Best dropping into the centre back position so that his captain, Glenn Ryder, could take his turn fouling you-know-who.</button>
 
@@ -97,7 +97,7 @@ Right, at this point, I keep getting the names of the lesser-known side characte
 
 A lot of the lesser-known ones are only mentioned a couple of times. So when they come back up, I have no idea who they are 🙂‍↕️ I would like a bit more identification in the sentence just to remind me who the person is and what Max’s opinion of them is 🥹
 
-### C8
+#### C8
 
 I am loving the different take on Max being loaned to another club compared to Tenmare, because this time, the objective is very clear and there is no "evening the scales" goal to muddy the waters. I like the fact that he can’t help comparing what he is feeling now to what Sandra is doing back at Chester. 
 
@@ -110,7 +110,7 @@ It’s a wonderful opportunity to notice how much Chester has changed for the be
 I loved that 😌
 
 
-### C9
+#### C9
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"What did you make of Max Best?"</button>
 > 
@@ -118,7 +118,7 @@ I loved that 😌
 
 Oof, poor Max. I mean, I know what they actually meant, but Max definitely took that the complete opposite way. (Err, I think.)
 
-### C11
+#### C11
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">The Pontoon went ballistic. I fell to my knees, continuing the prayer thing, but found myself being crushed by sacrilegious Grimsby youngsters and yeah, both physios, I think. "Don't you know I'm a god?" I yelled. "You can't pile on me."</button>
 > 
@@ -126,7 +126,7 @@ Oof, poor Max. I mean, I know what they actually meant, but Max definitely took 
 
 The situation after a crazy goal, where Max was hella nervous and praying—that was so funny 😆😆
 
-### C12
+#### C12
 
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"Max! You keep breaking new ground. This is football as quantum mechanics. You've been sacked but you've not been sacked."</button>
 > 
@@ -142,7 +142,7 @@ LOL, what the heck? What is this ridiculous situation that the author created so
 
 I snorted. Man, I love Max; he always has a way with words 😂
 
-### C14
+#### C14
 
 Oh! Max and Ian are surprisingly nice together. Grimsby kinda brought things into perspective, huh? It makes you wonder what could have been 🤔 But Max needed some knocking down for diplomacy experience, and Ian needed to get shown up for a bit for it to work. I wonder if Max ever found out whether Ian got scammed, or if he deliberately messed with Chester before he left? I wish he had said why he resigned, hmm.
 
@@ -156,7 +156,7 @@ But in football, it is a net positive if you do so, unlike in office environment
 
 Max is reminiscing about his year, and this is yet another time he mentions SILK! And I don’t get the hype 😅 I just remember Max feeling stressed about it, and me feeling very stressed waiting for something to go wrong. I don’t really get why it’s such a fond/amazing thing they all liked. It must be a different culture + football thing 😅
 
-### C15
+#### C15
 
 And errr, I don't know how to feel about Max encouraging Ben to play while sick. Wouldn’t that make it more likely to injure him? I don't know, it feels OOC.
 
@@ -170,7 +170,7 @@ Whenever Max "falls to his haunches," plus the nail-biting thing, I keep imagini
 
 Hahaha, this and when Henri learnt the art of using Chris as a decoy—it’s just so cute 😂 The gentle giant and a bunch of pesky chihuahuas sprinting around him, hiding behind him, and going, "Hah! Can’t catch me!" 😂😂😂 The image 😂
 
-### C16
+#### C16
 
 No way! 😆 Luisa is a Max Best fan?? What a plot twist hahaha 😂 Max, oh Max, your radar is broken, hahaha 😆
 
