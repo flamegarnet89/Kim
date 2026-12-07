@@ -95,11 +95,13 @@
     const anchorY = buttonVisible
       ? button.top
       : Math.max(8, Math.min(cover.top, window.innerHeight - 8));
+    const anchorTop = buttonVisible ? button.top : anchorY;
+    const anchorBottom = buttonVisible ? button.bottom : anchorY;
     const anchor = {
       left: anchorCenterX,
       right: anchorCenterX,
-      top: anchorY,
-      bottom: anchorY,
+      top: anchorTop,
+      bottom: anchorBottom,
     };
     const popup = tagDialogEl.getBoundingClientRect();
     const padding = 8;
