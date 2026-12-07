@@ -769,6 +769,7 @@
     var(--arrow-x) 100%,
     calc(var(--arrow-x) - 10px) calc(100% - 12px),
     0 calc(100% - 12px)
+    round 1rem
   );
   pointer-events: none;
 }
@@ -787,6 +788,7 @@
     calc(var(--arrow-x) - 3px) calc(100% - 2px),
     calc(var(--arrow-x) - 3px - 8px) calc(100% - 14px),
     0 calc(100% - 14px)
+    round 0.8rem
   );
 }
 
@@ -799,6 +801,7 @@
     100% 0,
     100% 100%,
     0 100%
+    round 1rem
   );
 }
 
@@ -811,6 +814,7 @@
     100% 0,
     100% 100%,
     0 100%
+    round 0.8rem
   );
 }
 
