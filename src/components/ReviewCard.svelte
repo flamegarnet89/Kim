@@ -263,6 +263,12 @@
       onToggleBookmark(slugFromAbslink(post.abslink));
     }
   }
+
+  function closeTagDialogOnBackdrop(event: MouseEvent) {
+    if (event.target === event.currentTarget) {
+      tagDialogEl?.close();
+    }
+  }
 </script>
 
 <div class="fancy_card horizontal mx-auto relative" data-review-card>
@@ -468,6 +474,7 @@
         class="review-tag-dialog {tagDialogPositioned ? 'is-positioned' : ''} {tagDialogBelow ? 'is-below' : ''}"
         style={`--info-border: ${infoBorderGradient}`}
         aria-label={`Tags for ${post.name}`}
+        onclick={closeTagDialogOnBackdrop}
       >
         <div class="review-tag-dialog__surface">
           <div class="mb-3 flex items-center justify-end">
