@@ -470,8 +470,7 @@
         aria-label={`Tags for ${post.name}`}
       >
         <div class="review-tag-dialog__surface">
-          <div class="mb-3 flex items-center justify-between gap-4">
-            <h2 class="text-lg font-bold">{post.name}</h2>
+          <div class="mb-3 flex items-center justify-end">
             <button
               type="button"
               class="dialog-close-btn"
