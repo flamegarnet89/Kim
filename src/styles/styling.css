@@ -730,7 +730,7 @@
   height: 1.75rem;
   border: 2px solid currentColor;
   border-radius: 9999px;
-  background: rgb(17 24 39 / 85%);
+  background: transparent;
   font-weight: 700;
   line-height: 1;
   cursor: pointer;
