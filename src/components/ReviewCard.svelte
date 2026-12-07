@@ -195,6 +195,7 @@
     post.review === 'B' ? 'text-B-300' :
     post.review === 'C' ? 'text-C-400' :
     post.review === 'D' ? 'text-D-400' :
+    post.review === 'E' ? 'text-D-400' :
     post.review === 'F' ? 'text-F-400' :
     'text-purple-400'
   );
@@ -204,6 +205,7 @@
     post.review === 'B' ? 'hover:text-B-300' :
     post.review === 'C' ? 'hover:text-C-400' :
     post.review === 'D' ? 'hover:text-D-400' :
+    post.review === 'E' ? 'hover:text-D-400' :
     post.review === 'F' ? 'hover:text-F-400' :
     'hover:text-purple-400'
   );
@@ -243,14 +245,14 @@
                     class="bookmark-btn absolute top-1 right-1 z-50 p-1 rounded-full transition-all
                         {isBookmarked
                             ? `${bookmarkActiveColor} opacity-100`
-                            : `text-green-300 opacity-50 ${bookmarkHoverClass} hover:opacity-100`}"
+                            : `text-green-300 opacity-40 ${bookmarkHoverClass} hover:opacity-100`}"
                     onclick={toggleBookmark}
                 >
                     <svg
                     xmlns="http://www.w3.org/2000/svg"
                     viewBox="0 0 24 26"
                     width="24"
-                    height="26"
+                    height="28"
                     fill={isBookmarked ? 'currentColor' : 'none'}
                     stroke="currentColor"
                     stroke-width="2"
