@@ -739,6 +739,7 @@
 }
 
 .review-tag-dialog {
+  isolation: isolate;
   position: fixed;
   inset: auto;
   margin: 0;
@@ -746,8 +747,9 @@
   max-height: min(80vh, 32rem);
   padding: 0;
   border: 0;
+  border-radius: 1rem;
   --dialog-bg: var(--color-gray-900, #111827);
-  background: transparent;
+  background: var(--info-border);
   color: var(--color-green-300, #86efac);
   visibility: hidden;
 }
@@ -759,18 +761,13 @@
 .review-tag-dialog::before {
   content: "";
   position: absolute;
-  inset: 0;
+  z-index: 0;
+  left: calc(var(--arrow-x) - 10px);
+  bottom: -12px;
+  width: 20px;
+  height: 15px;
   background: var(--info-border);
-  clip-path: polygon(
-    0 0,
-    100% 0,
-    100% calc(100% - 12px),
-    calc(var(--arrow-x) + 10px) calc(100% - 12px),
-    var(--arrow-x) 100%,
-    calc(var(--arrow-x) - 10px) calc(100% - 12px),
-    0 calc(100% - 12px)
-    round 1rem
-  );
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
   pointer-events: none;
 }
 
@@ -779,44 +776,36 @@
   z-index: 1;
   margin: 3px;
   padding: 1rem 1rem 1.5rem;
+  border-radius: 0.8rem;
   background: var(--dialog-bg);
   --surface-arrow-x: calc(var(--arrow-x) - 3px);
-  clip-path: polygon(
-    0 0,
-    100% 0,
-    100% calc(100% - 15px),
-    calc(var(--surface-arrow-x) + 7px) calc(100% - 9px),
-    var(--surface-arrow-x) 100%,
-    calc(var(--surface-arrow-x) - 7px) calc(100% - 9px),
-    0 calc(100% - 14px)
-    round 0.8rem
-  );
+}
+
+.review-tag-dialog__surface::after {
+  content: "";
+  position: absolute;
+  left: calc(var(--surface-arrow-x) - 7px);
+  bottom: -12px;
+  width: 14px;
+  height: 12px;
+  background: var(--dialog-bg);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  pointer-events: none;
 }
 
 .review-tag-dialog.is-below::before {
-  clip-path: polygon(
-    0 0,
-    calc(var(--arrow-x) - 10px) 0,
-    var(--arrow-x) 12px,
-    calc(var(--arrow-x) + 10px) 0,
-    100% 0,
-    100% 100%,
-    0 100%
-    round 1rem
-  );
+  top: -12px;
+  bottom: auto;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
 }
 
 .review-tag-dialog.is-below .review-tag-dialog__surface {
-  clip-path: polygon(
-    0 0,
-    calc(var(--surface-arrow-x) - 7px) 0,
-    var(--surface-arrow-x) 9px,
-    calc(var(--surface-arrow-x) + 7px) 0,
-    100% 0,
-    100% 100%,
-    0 100%
-    round 0.8rem
-  );
+}
+
+.review-tag-dialog.is-below .review-tag-dialog__surface::after {
+  top: -12px;
+  bottom: auto;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
 }
 
 
