@@ -74,9 +74,17 @@
   let descriptionEl: HTMLParagraphElement | undefined = $state();
   let textPanelTooTall = $state(false);
 
-  const infoBorderColor = $derived(
-    post.review === 'π' ? 'var(--color-π-200)' : `var(--color-${post.review}-200)`
-  );
+  const infoBorderColor = $derived({
+    S: 'var(--color-S-200)',
+    A: 'var(--color-A-200)',
+    B: 'var(--color-B-200)',
+    C: 'var(--color-C-200)',
+    D: 'var(--color-D-200)',
+    E: 'var(--color-E-200)',
+    F: 'var(--color-F-200)',
+    G: 'var(--color-G-200)',
+    'π': 'var(--color-π-200)',
+  }[post.review] ?? 'var(--color-green-300)');
   function positionTagDialog() {
     if (!tagDialogEl?.open || !infoButtonEl || !figureEl) return;
 
@@ -284,6 +292,7 @@
     post.review === 'D' ? 'text-D-400' :
     post.review === 'E' ? 'text-D-400' :
     post.review === 'F' ? 'text-F-400' :
+    post.review === 'G' ? 'text-G-400' :
     'text-purple-400'
   );
   const bookmarkHoverClass = $derived(
@@ -294,6 +303,7 @@
     post.review === 'D' ? 'hover:text-D-400' :
     post.review === 'E' ? 'hover:text-D-400' :
     post.review === 'F' ? 'hover:text-F-400' :
+    post.review === 'G' ? 'hover:text-G-400' :
     'hover:text-purple-400'
   );
 
