@@ -739,20 +739,15 @@
 }
 
 .review-tag-dialog {
-  isolation: isolate;
   position: fixed;
   inset: auto;
   margin: 0;
   width: min(24rem, calc(100vw - 2rem));
   max-height: min(80vh, 32rem);
-  overflow: visible;
-  padding: 1rem;
-  border: 3px solid transparent;
-  border-radius: 0.75rem;
+  padding: 0;
+  border: 0;
   --dialog-bg: var(--color-gray-900, #111827);
-  background:
-    linear-gradient(var(--dialog-bg), var(--dialog-bg)) padding-box,
-    var(--info-border) border-box;
+  background: transparent;
   color: var(--color-green-300, #86efac);
   visibility: hidden;
 }
@@ -761,31 +756,64 @@
   visibility: visible;
 }
 
-.review-tag-dialog::before,
-.review-tag-dialog::after {
+.review-tag-dialog::before {
   content: "";
   position: absolute;
-  width: 2px;
-  height: 16px;
+  inset: 0;
   background: var(--info-border);
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - 12px),
+    calc(var(--arrow-x) + 10px) calc(100% - 12px),
+    var(--arrow-x) 100%,
+    calc(var(--arrow-x) - 10px) calc(100% - 12px),
+    0 calc(100% - 12px)
+  );
+  pointer-events: none;
 }
 
-.review-tag-dialog::before {
-  left: calc(var(--arrow-x) - 5.45px);
-  bottom: -6.63px;
-  transform: rotate(-34deg);
+.review-tag-dialog__surface {
+  position: relative;
+  z-index: 1;
+  margin: 3px;
+  padding: 1rem 1rem 1.5rem;
+  background: var(--dialog-bg);
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - 15px),
+    calc(var(--arrow-x) - 3px + 7px) calc(100% - 15px),
+    calc(var(--arrow-x) - 3px) calc(100% - 3px),
+    calc(var(--arrow-x) - 3px - 7px) calc(100% - 15px),
+    0 calc(100% - 15px)
+  );
 }
 
-.review-tag-dialog::after {
-  left: calc(var(--arrow-x) + 3.45px);
-  bottom: -6.63px;
-  transform: rotate(34deg);
+.review-tag-dialog.is-below::before {
+  clip-path: polygon(
+    0 0,
+    calc(var(--arrow-x) - 10px) 0,
+    var(--arrow-x) 12px,
+    calc(var(--arrow-x) + 10px) 0,
+    100% 0,
+    100% 100%,
+    0 100%
+  );
 }
 
-.review-tag-dialog.is-below::before,
-.review-tag-dialog.is-below::after {
-  top: -6.63px;
+.review-tag-dialog.is-below .review-tag-dialog__surface {
+  clip-path: polygon(
+    0 0,
+    calc(var(--arrow-x) - 3px - 7px) 0,
+    calc(var(--arrow-x) - 3px) 12px,
+    calc(var(--arrow-x) - 3px + 7px) 0,
+    100% 0,
+    100% 100%,
+    0 100%
+  );
 }
+
 
 .review-tag-dialog::backdrop {
   background: rgb(0 0 0 / 60%);
