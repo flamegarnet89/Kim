@@ -744,6 +744,7 @@
   margin: 0;
   width: min(24rem, calc(100vw - 2rem));
   max-height: min(80vh, 32rem);
+  overflow: visible;
   padding: 1rem;
   border: 3px solid transparent;
   border-radius: 0.75rem;
