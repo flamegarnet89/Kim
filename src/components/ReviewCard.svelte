@@ -103,7 +103,7 @@
     tagDialogEl.style.top = `${top}px`;
     tagDialogEl.style.setProperty(
       '--arrow-x',
-      `${Math.max(16, Math.min(anchor.left + anchor.width / 2 - left, popup.width - 16))}px`
+      `${Math.max(26, Math.min(anchor.left + anchor.width / 2 - left, popup.width - 26))}px`
     );
     tagDialogPositioned = true;
   }
