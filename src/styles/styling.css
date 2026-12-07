@@ -788,7 +788,7 @@
   bottom: -14px;
   width: 14px;
   height: 12px;
-  background: var(--color-green-900);
+  background: var(--info-border);
   clip-path: polygon(0 0, 100% 0, 50% 100%);
   pointer-events: none;
 }
