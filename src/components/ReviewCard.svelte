@@ -515,6 +515,7 @@
         style={`--info-border: ${infoBorderGradient}`}
         aria-label={`Tags for ${post.name}`}
         onclick={closeTagDialogOnBackdrop}
+        onclose={stopTrackingTagDialog}
       >
         <div class="review-tag-dialog__surface">
           <div class="mb-3 flex items-center justify-end">
@@ -522,7 +523,7 @@
               type="button"
               class="dialog-close-btn"
               aria-label="Close tags"
-              onclick={() => tagDialogEl?.close()}
+              onclick={closeTagDialog}
             >×</button>
           </div>
           <ul class="review-card-tags flex flex-wrap text-sm font-medium">
