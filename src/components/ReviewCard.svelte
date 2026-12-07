@@ -75,15 +75,15 @@
   let textPanelTooTall = $state(false);
 
   const infoBorderColor = $derived({
-    S: 'var(--color-S-200)',
-    A: 'var(--color-A-200)',
-    B: 'var(--color-B-200)',
-    C: 'var(--color-C-200)',
-    D: 'var(--color-D-200)',
-    E: 'var(--color-E-200)',
-    F: 'var(--color-F-200)',
-    G: 'var(--color-G-200)',
-    'π': 'var(--color-π-200)',
+    S: 'var(--color-S-400)',
+    A: 'var(--color-A-400)',
+    B: 'var(--color-B-400)',
+    C: 'var(--color-C-400)',
+    D: 'var(--color-D-400)',
+    E: 'var(--color-E-400)',
+    F: 'var(--color-F-400)',
+    G: 'var(--color-G-400)',
+    'π': 'var(--color-π-400)',
   }[post.review] ?? 'var(--color-green-300)');
   function positionTagDialog() {
     if (!tagDialogEl?.open || !infoButtonEl || !figureEl) return;
