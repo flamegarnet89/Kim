@@ -789,7 +789,7 @@
   bottom: -14px;
   width: 14px;
   height: 12px;
-  background: var(--dialog-bg);
+  background: var(--color-gray-900, #111827);
   clip-path: polygon(0 0, 100% 0, 50% 100%);
   pointer-events: none;
 }
