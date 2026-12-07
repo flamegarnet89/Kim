@@ -766,30 +766,31 @@
   content: "";
   position: absolute;
   left: var(--arrow-x);
-  background: var(--info-border);
-  transform: translateX(-50%) rotate(45deg);
+  transform: translateX(-50%);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
 }
 
 .review-tag-dialog::before {
-  z-index: -2;
-  bottom: -7px;
-  width: 16px;
-  height: 16px;
+  z-index: 1;
+  bottom: -10px;
+  width: 20px;
+  height: 12px;
+  background: var(--info-border);
 }
 
 .review-tag-dialog::after {
-  z-index: -1;
-  bottom: -4px;
-  width: 10px;
-  height: 10px;
+  z-index: 2;
+  bottom: -8px;
+  width: 14px;
+  height: 9px;
   background: var(--dialog-bg);
 }
 
 .review-tag-dialog.is-below::before,
 .review-tag-dialog.is-below::after {
-  top: -7px;
+  top: -10px;
   bottom: auto;
-  transform: translateX(-50%) rotate(225deg);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
 }
 
 .review-tag-dialog.is-below::after {
