@@ -69,23 +69,35 @@
   let infoButtonEl: HTMLButtonElement | undefined = $state();
   let tagDialogPositioned = $state(false);
   let tagDialogBelow = $state(false);
+  let dialogScrollHandler: (() => void) | undefined;
   let descriptionEl: HTMLParagraphElement | undefined = $state();
   let textPanelTooTall = $state(false);
 
   const infoBorderGradient = $derived(
     post.review === 'π' ? 'var(--grad-m)' : `var(--grad-${post.review.toLowerCase()})`
   );
+  function positionTagDialog() {
+    if (!tagDialogEl?.open || !infoButtonEl || !figureEl) return;
 
-  async function openTagDialog(event: MouseEvent) {
-    event.preventDefault();
-    event.stopPropagation();
-    if (!tagDialogEl || !infoButtonEl) return;
+    const cover = figureEl.getBoundingClientRect();
+    // Close once the cover has scrolled entirely out of the viewport.
+    if (cover.bottom <= 0 || cover.top >= window.innerHeight) {
+      closeTagDialog();
+      return;
+    }
 
-    tagDialogPositioned = false;
-    tagDialogEl.showModal();
-    await tick();
-
-    const anchor = infoButtonEl.getBoundingClientRect();
+    const button = infoButtonEl.getBoundingClientRect();
+    const buttonVisible = button.bottom > 0 && button.top < window.innerHeight;
+    // When the ? has scrolled away, keep the popup attached to the visible
+    // part of the cover instead.
+    const anchor = buttonVisible
+      ? button
+      : {
+          left: cover.left + 14,
+          right: cover.left + 14,
+          top: Math.max(8, Math.min(cover.top, window.innerHeight - 8)),
+          bottom: Math.max(8, Math.min(cover.top, window.innerHeight - 8)),
+        };
     const popup = tagDialogEl.getBoundingClientRect();
     const padding = 8;
     const gap = 10;
@@ -106,6 +118,34 @@
       `${Math.max(26, Math.min(anchor.left + anchor.width / 2 - left, popup.width - 26))}px`
     );
     tagDialogPositioned = true;
+  }
+  async function openTagDialog(event: MouseEvent) {
+    event.preventDefault();
+    event.stopPropagation();
+    if (!tagDialogEl || !infoButtonEl) return;
+
+    tagDialogPositioned = false;
+    tagDialogEl.showModal();
+    await tick();
+    positionTagDialog();
+
+    dialogScrollHandler = positionTagDialog;
+    window.addEventListener('scroll', dialogScrollHandler, true);
+    window.addEventListener('resize', dialogScrollHandler);
+  }
+
+  function stopTrackingTagDialog() {
+    if (dialogScrollHandler) {
+      window.removeEventListener('scroll', dialogScrollHandler, true);
+      window.removeEventListener('resize', dialogScrollHandler);
+      dialogScrollHandler = undefined;
+    }
+    tagDialogPositioned = false;
+  }
+
+  function closeTagDialog() {
+    if (tagDialogEl?.open) tagDialogEl.close();
+    stopTrackingTagDialog();
   }
 
   function selectedCoverMatches(img: HTMLImageElement): boolean {
@@ -266,7 +306,7 @@
 
   function closeTagDialogOnBackdrop(event: MouseEvent) {
     if (event.target === event.currentTarget) {
-      tagDialogEl?.close();
+      closeTagDialog();
     }
   }
 </script>
