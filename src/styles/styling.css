@@ -810,6 +810,16 @@
   background: transparent;
 }
 
+.review-tag-dialog ul.review-card-tags li {
+  @apply text-base;
+}
+
+@variant sm {
+  .review-tag-dialog ul.review-card-tags li {
+    @apply text-xs;
+  }
+}
+
 .dialog-close-btn {
   background: transparent;
   border: 0;
