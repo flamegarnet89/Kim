@@ -780,13 +780,14 @@
   margin: 3px;
   padding: 1rem 1rem 1.5rem;
   background: var(--dialog-bg);
+  --surface-arrow-x: calc(var(--arrow-x) - 3px);
   clip-path: polygon(
     0 0,
     100% 0,
     100% calc(100% - 15px),
-    calc(var(--arrow-x) - 3px + 8px) calc(100% - 14px),
-    calc(var(--arrow-x) - 3px) calc(100% - 2px),
-    calc(var(--arrow-x) - 3px - 8px) calc(100% - 14px),
+    calc(var(--surface-arrow-x) + 7px) calc(100% - 9px),
+    var(--surface-arrow-x) 100%,
+    calc(var(--surface-arrow-x) - 7px) calc(100% - 9px),
     0 calc(100% - 14px)
     round 0.8rem
   );
@@ -808,9 +809,9 @@
 .review-tag-dialog.is-below .review-tag-dialog__surface {
   clip-path: polygon(
     0 0,
-    calc(var(--arrow-x) - 3px - 8px) 0,
-    calc(var(--arrow-x) - 3px) 10px,
-    calc(var(--arrow-x) - 3px + 8px) 0,
+    calc(var(--surface-arrow-x) - 7px) 0,
+    var(--surface-arrow-x) 9px,
+    calc(var(--surface-arrow-x) + 7px) 0,
     100% 0,
     100% 100%,
     0 100%
