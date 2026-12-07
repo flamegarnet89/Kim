@@ -783,10 +783,10 @@
     0 0,
     100% 0,
     100% calc(100% - 15px),
-    calc(var(--arrow-x) - 3px + 7px) calc(100% - 15px),
-    calc(var(--arrow-x) - 3px) calc(100% - 3px),
-    calc(var(--arrow-x) - 3px - 7px) calc(100% - 15px),
-    0 calc(100% - 15px)
+    calc(var(--arrow-x) - 3px + 8px) calc(100% - 14px),
+    calc(var(--arrow-x) - 3px) calc(100% - 2px),
+    calc(var(--arrow-x) - 3px - 8px) calc(100% - 14px),
+    0 calc(100% - 14px)
   );
 }
 
@@ -805,9 +805,9 @@
 .review-tag-dialog.is-below .review-tag-dialog__surface {
   clip-path: polygon(
     0 0,
-    calc(var(--arrow-x) - 3px - 7px) 0,
-    calc(var(--arrow-x) - 3px) 12px,
-    calc(var(--arrow-x) - 3px + 7px) 0,
+    calc(var(--arrow-x) - 3px - 8px) 0,
+    calc(var(--arrow-x) - 3px) 10px,
+    calc(var(--arrow-x) - 3px + 8px) 0,
     100% 0,
     100% 100%,
     0 100%
