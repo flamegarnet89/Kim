@@ -76,14 +76,14 @@
 
   const infoBorderColor = $derived({
     S: 'var(--color-S-600)',
-    A: 'var(--color-A-400)',
-    B: 'var(--color-B-400)',
-    C: 'var(--color-C-400)',
-    D: 'var(--color-D-400)',
-    E: 'var(--color-E-400)',
-    F: 'var(--color-F-400)',
-    G: 'var(--color-G-400)',
-    'π': 'var(--color-π-400)',
+    A: 'var(--color-A-300)',
+    B: 'var(--color-B-300)',
+    C: 'var(--color-C-300)',
+    D: 'var(--color-D-300)',
+    E: 'var(--color-E-300)',
+    F: 'var(--color-F-300)',
+    G: 'var(--color-G-300)',
+    'π': 'var(--color-π-300)',
   }[post.review] ?? 'var(--color-green-300)');
   function positionTagDialog() {
     if (!tagDialogEl?.open || !infoButtonEl || !figureEl) return;
