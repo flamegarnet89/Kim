@@ -542,10 +542,10 @@
               onclick={closeTagDialog}
             >×</button>
           </div>
-          <ul class="review-card-tags flex flex-wrap text-sm font-medium">
+          <ul class="review-card-tags wide-card-tags flex flex-wrap font-medium">
             {#each sortReviewTags(post.tags) as tag (tag)}
               <li
-                class="m-1 inline-flex text-center py-1 px-3 {tagShapeClass(tag)} {isSquareReviewTag(tag) ? 'square-review-tag' : `${roundedTagColorClass(tag)} ${tagColorClasses[tag] ?? ''}`} tag-{tag}"
+                class="m-1 inline-flex text-center py-0.5 sm:py-1 px-2.5 {tagShapeClass(tag)} {isSquareReviewTag(tag) ? 'square-review-tag' : `${roundedTagColorClass(tag)} ${tagColorClasses[tag] ?? ''}`} tag-{tag}"
               >
                 {displayTagLabels[tag] ?? tag}
               </li>
