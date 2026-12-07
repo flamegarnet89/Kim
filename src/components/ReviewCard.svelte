@@ -469,24 +469,26 @@
         style={`--info-border: ${infoBorderGradient}`}
         aria-label={`Tags for ${post.name}`}
       >
-        <div class="mb-3 flex items-center justify-between gap-4">
-          <h2 class="text-lg font-bold">{post.name}</h2>
-          <button
-            type="button"
-            class="dialog-close-btn"
-            aria-label="Close tags"
-            onclick={() => tagDialogEl?.close()}
-          >×</button>
+        <div class="review-tag-dialog__surface">
+          <div class="mb-3 flex items-center justify-between gap-4">
+            <h2 class="text-lg font-bold">{post.name}</h2>
+            <button
+              type="button"
+              class="dialog-close-btn"
+              aria-label="Close tags"
+              onclick={() => tagDialogEl?.close()}
+            >×</button>
+          </div>
+          <ul class="review-card-tags flex flex-wrap text-sm font-medium">
+            {#each sortReviewTags(post.tags) as tag (tag)}
+              <li
+                class="m-1 inline-flex text-center py-1 px-3 {tagShapeClass(tag)} {isSquareReviewTag(tag) ? 'square-review-tag' : `${roundedTagColorClass(tag)} ${tagColorClasses[tag] ?? ''}`} tag-{tag}"
+              >
+                {displayTagLabels[tag] ?? tag}
+              </li>
+            {/each}
+          </ul>
         </div>
-        <ul class="review-card-tags flex flex-wrap text-sm font-medium">
-          {#each sortReviewTags(post.tags) as tag (tag)}
-            <li
-              class="m-1 inline-flex text-center py-1 px-3 {tagShapeClass(tag)} {isSquareReviewTag(tag) ? 'square-review-tag' : `${roundedTagColorClass(tag)} ${tagColorClasses[tag] ?? ''}`} tag-{tag}"
-            >
-              {displayTagLabels[tag] ?? tag}
-            </li>
-          {/each}
-        </ul>
       </dialog>
     {/if}
   </div>
