@@ -111,6 +111,8 @@
       top: anchorTop,
       bottom: anchorBottom,
     };
+    const coverWidth = imgEl?.getBoundingClientRect().width || cover.width;
+    tagDialogEl.style.setProperty('--cover-width', `${coverWidth}px`);
     const popup = tagDialogEl.getBoundingClientRect();
     const padding = 8;
     const arrowLength = 14;
