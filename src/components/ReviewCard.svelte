@@ -90,19 +90,20 @@
     const buttonVisible = button.bottom > 0 && button.top < window.innerHeight;
     // When the ? has scrolled away, keep the popup attached to the visible
     // part of the cover instead.
-    const anchor = buttonVisible
-      ? button
-      : {
-          left: cover.left + 14,
-          right: cover.left + 14,
-          top: Math.max(8, Math.min(cover.top, window.innerHeight - 8)),
-          bottom: Math.max(8, Math.min(cover.top, window.innerHeight - 8)),
-        };
+    const anchorCenterX = button.left + button.width / 2;
+    const anchorY = buttonVisible
+      ? button.top
+      : Math.max(8, Math.min(cover.top, window.innerHeight - 8));
+    const anchor = {
+      left: anchorCenterX,
+      right: anchorCenterX,
+      top: anchorY,
+      bottom: anchorY,
+    };
     const popup = tagDialogEl.getBoundingClientRect();
     const padding = 8;
     const gap = 10;
     const below = anchor.top - popup.height - gap < padding;
-    const anchorCenterX = anchor.left + anchor.width / 2;
     const left = Math.max(
       padding,
       Math.min(anchorCenterX - popup.width / 2, window.innerWidth - popup.width - padding)
