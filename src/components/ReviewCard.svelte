@@ -75,7 +75,7 @@
   let textPanelTooTall = $state(false);
 
   const infoBorderColor = $derived({
-    S: 'var(--color-S-400)',
+    S: 'var(--color-S-600)',
     A: 'var(--color-A-400)',
     B: 'var(--color-B-400)',
     C: 'var(--color-C-400)',
