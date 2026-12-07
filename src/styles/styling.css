@@ -764,7 +764,7 @@
   position: absolute;
   z-index: 0;
   left: calc(var(--arrow-x) - 10px);
-  bottom: -12px;
+  bottom: -15px;
   width: 20px;
   height: 15px;
   background: var(--info-border);
@@ -786,7 +786,7 @@
   content: "";
   position: absolute;
   left: calc(var(--surface-arrow-x) - 7px);
-  bottom: -12px;
+  bottom: -15px;
   width: 14px;
   height: 12px;
   background: var(--dialog-bg);
@@ -795,7 +795,7 @@
 }
 
 .review-tag-dialog.is-below::before {
-  top: -12px;
+  top: -15px;
   bottom: auto;
   clip-path: polygon(50% 0, 100% 100%, 0 100%);
 }
