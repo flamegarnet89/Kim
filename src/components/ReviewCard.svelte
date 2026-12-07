@@ -69,6 +69,7 @@
   let infoButtonEl: HTMLButtonElement | undefined = $state();
   let tagDialogPositioned = $state(false);
   let tagDialogBelow = $state(false);
+  let tagDialogOpen = $state(false);
   let dialogScrollHandler: (() => void) | undefined;
   let descriptionEl: HTMLParagraphElement | undefined = $state();
   let textPanelTooTall = $state(false);
@@ -128,6 +129,7 @@
 
     tagDialogPositioned = false;
     tagDialogEl.showModal();
+    tagDialogOpen = true;
     await tick();
     positionTagDialog();
 
@@ -143,6 +145,7 @@
       dialogScrollHandler = undefined;
     }
     tagDialogPositioned = false;
+    tagDialogOpen = false;
   }
 
   function closeTagDialog() {
@@ -397,7 +400,7 @@
                   <button
                     bind:this={infoButtonEl}
                     type="button"
-                    class="cover-info-btn absolute left-2 top-2 z-50"
+                    class="cover-info-btn absolute left-2 top-2 z-50 {tagDialogOpen ? bookmarkActiveColor : 'text-green-300/40'}"
                     aria-label={`Show tags for ${post.name}`}
                     aria-haspopup="dialog"
                     onclick={openTagDialog}
