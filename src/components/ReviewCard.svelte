@@ -103,16 +103,15 @@
     };
     const popup = tagDialogEl.getBoundingClientRect();
     const padding = 8;
-    const gap = 10;
-    const below = anchor.top - popup.height - gap < padding;
+    const arrowLength = 14;
+    const below = anchor.top - popup.height - arrowLength < padding;
     const left = Math.max(
       padding,
       Math.min(anchorCenterX - popup.width / 2, window.innerWidth - popup.width - padding)
     );
     const top = below
-      ? Math.min(anchor.bottom + gap, window.innerHeight - popup.height - padding)
-      : anchor.top - popup.height - gap;
-
+      ? anchor.bottom + arrowLength
+      : anchor.top - popup.height - arrowLength;
     tagDialogBelow = below;
     tagDialogEl.style.left = `${left}px`;
     tagDialogEl.style.top = `${top}px`;
