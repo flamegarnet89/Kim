@@ -283,7 +283,7 @@
           class={`review-summary ${layout === 'all-posts' ? '' : `review-${post.review}`}`}
         >
           <div class="bg2">
-            <div class="bg-inner flex flex-col {layout === 'wide' ? 'md:flex-row' : ''} w-full bg-green-700">
+            <div class="bg-inner flex flex-col {layout === 'wide' ? 'md:flex-row' : ''} w-full bg-green-700 {layout === 'cover' || layout === 'tier' ? 'relative' : ''}">
             {#if onToggleBookmark}
                 <button
                     type="button"
@@ -350,16 +350,6 @@
                     height="400"
                     alt={post.name}
                   />
-                {/if}
-                {#if layout === 'cover' || layout === 'tier'}
-                  <button
-                    bind:this={infoButtonEl}
-                    type="button"
-                    class="cover-info-btn absolute bottom-2 right-2 z-50"
-                    aria-label={`Show tags for ${post.name}`}
-                    aria-haspopup="dialog"
-                    onclick={openTagDialog}
-                  >?</button>
                 {/if}
               </figure>
               {#if layout === 'tier'}
@@ -469,6 +459,14 @@
       <div class="card_layer card_effect card_glare"></div>
     </a>
     {#if layout === 'cover' || layout === 'tier'}
+      <button
+        bind:this={infoButtonEl}
+        type="button"
+        class="cover-info-btn absolute bottom-2 right-2 z-50"
+        aria-label={`Show tags for ${post.name}`}
+        aria-haspopup="dialog"
+        onclick={openTagDialog}
+      >?</button>
       <dialog
         bind:this={tagDialogEl}
         class="review-tag-dialog {tagDialogPositioned ? 'is-positioned' : ''} {tagDialogBelow ? 'is-below' : ''}"
