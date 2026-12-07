@@ -102,9 +102,10 @@
     const padding = 8;
     const gap = 10;
     const below = anchor.top - popup.height - gap < padding;
+    const anchorCenterX = anchor.left + anchor.width / 2;
     const left = Math.max(
       padding,
-      Math.min(anchor.right - popup.width, window.innerWidth - popup.width - padding)
+      Math.min(anchorCenterX - popup.width / 2, window.innerWidth - popup.width - padding)
     );
     const top = below
       ? Math.min(anchor.bottom + gap, window.innerHeight - popup.height - padding)
@@ -115,7 +116,7 @@
     tagDialogEl.style.top = `${top}px`;
     tagDialogEl.style.setProperty(
       '--arrow-x',
-      `${Math.max(26, Math.min(anchor.left + anchor.width / 2 - left, popup.width - 26))}px`
+      `${Math.max(26, Math.min(anchorCenterX - left, popup.width - 26))}px`
     );
     tagDialogPositioned = true;
   }
