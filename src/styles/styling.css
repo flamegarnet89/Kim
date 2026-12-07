@@ -794,7 +794,7 @@
 }
 
 .review-tag-dialog.is-below::after {
-  top: -4px;
+  top: -8px;
 }
 
 .review-tag-dialog::backdrop {
