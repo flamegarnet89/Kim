@@ -799,11 +799,8 @@
   clip-path: polygon(50% 0, 100% 100%, 0 100%);
 }
 
-.review-tag-dialog.is-below .review-tag-dialog__surface {
-}
-
 .review-tag-dialog.is-below .review-tag-dialog__surface::after {
-  top: -11px;
+  top: -17px;
   bottom: auto;
   clip-path: polygon(50% 0, 100% 100%, 0 100%);
 }
