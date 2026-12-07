@@ -64,8 +64,19 @@
   let coverReady = $state(true);
   let cardEl: HTMLElement | undefined = $state();
   let figureEl: HTMLElement | undefined = $state();
+  let tagDialogEl: HTMLDialogElement | undefined = $state();
   let descriptionEl: HTMLParagraphElement | undefined = $state();
   let textPanelTooTall = $state(false);
+
+  const infoBorderGradient = $derived(
+    post.review === 'π' ? 'var(--grad-m)' : `var(--grad-${post.review.toLowerCase()})`
+  );
+
+  function openTagDialog(event: MouseEvent) {
+    event.preventDefault();
+    event.stopPropagation();
+    tagDialogEl?.showModal();
+  }
 
   function selectedCoverMatches(img: HTMLImageElement): boolean {
     return [post.img, ...(post.cover?.srcset ?? '').split(',').map(s => s.trim().split(' ')[0])]
@@ -266,7 +277,7 @@
                 {/if}
               <figure
                 bind:this={figureEl}
-                class="block flex-none bg-cover {layout === 'wide' ? '' : 'w-full'} {layout === 'all-posts' ? 'mb-4' : ''}"
+                class="relative block flex-none bg-cover {layout === 'wide' ? '' : 'w-full'} {layout === 'all-posts' ? 'mb-4' : ''}"
                 style={layout === 'all-posts'
                   ? 'width:100%;max-width:none;aspect-ratio:16/9;overflow:hidden;margin:0 0 1rem'
                   : undefined}
@@ -303,6 +314,15 @@
                     height="400"
                     alt={post.name}
                   />
+                {/if}
+                {#if layout === 'cover' || layout === 'tier'}
+                  <button
+                    type="button"
+                    class="cover-info-btn absolute bottom-2 right-2 z-50"
+                    aria-label={`Show tags for ${post.name}`}
+                    aria-haspopup="dialog"
+                    onclick={openTagDialog}
+                  >?</button>
                 {/if}
               </figure>
               {#if layout === 'tier'}
@@ -411,10 +431,71 @@
       <div class="card_layer card_effect card_overlay_{post.review}"></div>
       <div class="card_layer card_effect card_glare"></div>
     </a>
+    {#if layout === 'cover' || layout === 'tier'}
+      <dialog
+        bind:this={tagDialogEl}
+        class="review-tag-dialog"
+        style={`--info-border: ${infoBorderGradient}`}
+        aria-label={`Tags for ${post.name}`}
+      >
+        <div class="mb-3 flex items-center justify-between gap-4">
+          <h2 class="text-lg font-bold">{post.name}</h2>
+          <button
+            type="button"
+            class="dialog-close-btn"
+            aria-label="Close tags"
+            onclick={() => tagDialogEl?.close()}
+          >×</button>
+        </div>
+        <ul class="review-card-tags flex flex-wrap text-sm font-medium">
+          {#each sortReviewTags(post.tags) as tag (tag)}
+            <li
+              class="m-1 inline-flex text-center py-1 px-3 {tagShapeClass(tag)} {isSquareReviewTag(tag) ? 'square-review-tag' : `${roundedTagColorClass(tag)} ${tagColorClasses[tag] ?? ''}`} tag-{tag}"
+            >
+              {displayTagLabels[tag] ?? tag}
+            </li>
+          {/each}
+        </ul>
+      </dialog>
+    {/if}
   </div>
 </div>
 
 <style>
+ .cover-info-btn {
+    width: 1.75rem;
+    height: 1.75rem;
+    border: 1px solid currentColor;
+    border-radius: 9999px;
+    background: rgb(17 24 39 / 85%);
+    color: #86efac;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .review-tag-dialog {
+    width: min(24rem, calc(100vw - 2rem));
+    max-height: min(80vh, 32rem);
+    padding: 1rem;
+    border: 3px solid transparent;
+    border-radius: 0.75rem;
+    background:
+      linear-gradient(var(--color-gray-900, #111827), var(--color-gray-900, #111827)) padding-box,
+      var(--info-border) border-box;
+    color: var(--color-green-300, #86efac);
+  }
+  .review-tag-dialog::backdrop {
+    background: rgb(0 0 0 / 60%);
+  }
+  .dialog-close-btn {
+    background: transparent;
+    border: 0;
+    color: inherit;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
   .all-posts-description {
     display: -webkit-box;
     -webkit-box-orient: vertical;
