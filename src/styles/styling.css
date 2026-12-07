@@ -739,6 +739,7 @@
 }
 
 .review-tag-dialog {
+  isolation: isolate;
   position: fixed;
   inset: auto;
   margin: 0;
@@ -765,33 +766,34 @@
   content: "";
   position: absolute;
   left: var(--arrow-x);
-  width: 18px;
-  height: 10px;
-  clip-path: polygon(0 0, 100% 0, 50% 100%);
-  transform: translateX(-50%);
+  background: var(--info-border);
+  transform: translateX(-50%) rotate(45deg);
 }
 
 .review-tag-dialog::before {
-  bottom: -9px;
-  background: var(--info-border);
+  z-index: -2;
+  bottom: -7px;
+  width: 16px;
+  height: 16px;
 }
 
 .review-tag-dialog::after {
-  bottom: -7px;
-  width: 12px;
-  height: 7px;
+  z-index: -1;
+  bottom: -4px;
+  width: 10px;
+  height: 10px;
   background: var(--dialog-bg);
 }
 
 .review-tag-dialog.is-below::before,
 .review-tag-dialog.is-below::after {
-  top: -9px;
+  top: -7px;
   bottom: auto;
-  transform: translateX(-50%) rotate(180deg);
+  transform: translateX(-50%) rotate(225deg);
 }
 
 .review-tag-dialog.is-below::after {
-  top: -7px;
+  top: -4px;
 }
 
 .review-tag-dialog::backdrop {
