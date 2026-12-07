@@ -74,8 +74,8 @@
   let descriptionEl: HTMLParagraphElement | undefined = $state();
   let textPanelTooTall = $state(false);
 
-  const infoBorderGradient = $derived(
-    post.review === 'π' ? 'var(--grad-m)' : `var(--grad-${post.review.toLowerCase()})`
+  const infoBorderColor = $derived(
+    post.review === 'π' ? 'var(--color-π-200)' : `var(--color-${post.review}-200)`
   );
   function positionTagDialog() {
     if (!tagDialogEl?.open || !infoButtonEl || !figureEl) return;
@@ -518,7 +518,7 @@
       <dialog
         bind:this={tagDialogEl}
         class="review-tag-dialog {tagDialogPositioned ? 'is-positioned' : ''} {tagDialogBelow ? 'is-below' : ''}"
-        style={`--info-border: ${infoBorderGradient}`}
+        style={`--info-border: ${infoBorderColor}`}
         aria-label={`Tags for ${post.name}`}
         onclick={closeTagDialogOnBackdrop}
         onclose={stopTrackingTagDialog}
