@@ -65,6 +65,9 @@
   let cardEl: HTMLElement | undefined = $state();
   let figureEl: HTMLElement | undefined = $state();
   let tagDialogEl: HTMLDialogElement | undefined = $state();
+  let infoButtonEl: HTMLButtonElement | undefined = $state();
+  let tagDialogPositioned = $state(false);
+  let tagDialogBelow = $state(false);
   let descriptionEl: HTMLParagraphElement | undefined = $state();
   let textPanelTooTall = $state(false);
 
@@ -72,10 +75,36 @@
     post.review === 'π' ? 'var(--grad-m)' : `var(--grad-${post.review.toLowerCase()})`
   );
 
-  function openTagDialog(event: MouseEvent) {
+  async function openTagDialog(event: MouseEvent) {
     event.preventDefault();
     event.stopPropagation();
-    tagDialogEl?.showModal();
+    if (!tagDialogEl || !infoButtonEl) return;
+
+    tagDialogPositioned = false;
+    tagDialogEl.showModal();
+    await tick();
+
+    const anchor = infoButtonEl.getBoundingClientRect();
+    const popup = tagDialogEl.getBoundingClientRect();
+    const padding = 8;
+    const gap = 10;
+    const below = anchor.top - popup.height - gap < padding;
+    const left = Math.max(
+      padding,
+      Math.min(anchor.right - popup.width, window.innerWidth - popup.width - padding)
+    );
+    const top = below
+      ? Math.min(anchor.bottom + gap, window.innerHeight - popup.height - padding)
+      : anchor.top - popup.height - gap;
+
+    tagDialogBelow = below;
+    tagDialogEl.style.left = `${left}px`;
+    tagDialogEl.style.top = `${top}px`;
+    tagDialogEl.style.setProperty(
+      '--arrow-x',
+      `${Math.max(16, Math.min(anchor.left + anchor.width / 2 - left, popup.width - 16))}px`
+    );
+    tagDialogPositioned = true;
   }
 
   function selectedCoverMatches(img: HTMLImageElement): boolean {
@@ -317,6 +346,7 @@
                 {/if}
                 {#if layout === 'cover' || layout === 'tier'}
                   <button
+                    bind:this={infoButtonEl}
                     type="button"
                     class="cover-info-btn absolute bottom-2 right-2 z-50"
                     aria-label={`Show tags for ${post.name}`}
@@ -434,7 +464,7 @@
     {#if layout === 'cover' || layout === 'tier'}
       <dialog
         bind:this={tagDialogEl}
-        class="review-tag-dialog"
+        class="review-tag-dialog {tagDialogPositioned ? 'is-positioned' : ''} {tagDialogBelow ? 'is-below' : ''}"
         style={`--info-border: ${infoBorderGradient}`}
         aria-label={`Tags for ${post.name}`}
       >
@@ -474,15 +504,52 @@
     cursor: pointer;
   }
   .review-tag-dialog {
+    position: fixed;
+    inset: auto;
+    margin: 0;
     width: min(24rem, calc(100vw - 2rem));
     max-height: min(80vh, 32rem);
     padding: 1rem;
     border: 3px solid transparent;
     border-radius: 0.75rem;
+    --dialog-bg: var(--color-gray-900, #111827);
     background:
-      linear-gradient(var(--color-gray-900, #111827), var(--color-gray-900, #111827)) padding-box,
+      linear-gradient(var(--dialog-bg), var(--dialog-bg)) padding-box,
       var(--info-border) border-box;
     color: var(--color-green-300, #86efac);
+    visibility: hidden;
+  }
+  .review-tag-dialog.is-positioned {
+    visibility: visible;
+  }
+  .review-tag-dialog::before,
+  .review-tag-dialog::after {
+    content: "";
+    position: absolute;
+    left: var(--arrow-x);
+    width: 18px;
+    height: 10px;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform: translateX(-50%);
+  }
+  .review-tag-dialog::before {
+    bottom: -9px;
+    background: var(--info-border);
+  }
+  .review-tag-dialog::after {
+    bottom: -7px;
+    width: 12px;
+    height: 7px;
+    background: var(--dialog-bg);
+  }
+  .review-tag-dialog.is-below::before,
+  .review-tag-dialog.is-below::after {
+    top: -9px;
+    bottom: auto;
+    transform: translateX(-50%) rotate(180deg);
+  }
+  .review-tag-dialog.is-below::after {
+    top: -7px;
   }
   .review-tag-dialog::backdrop {
     background: rgb(0 0 0 / 60%);
