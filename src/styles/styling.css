@@ -765,36 +765,26 @@
 .review-tag-dialog::after {
   content: "";
   position: absolute;
-  left: var(--arrow-x);
-  transform: translateX(-50%);
-  clip-path: polygon(0 0, 100% 0, 50% 100%);
-}
-
-.review-tag-dialog::before {
-  z-index: 1;
-  bottom: -10px;
-  width: 20px;
-  height: 12px;
+  width: 2px;
+  height: 16px;
   background: var(--info-border);
 }
 
+.review-tag-dialog::before {
+  left: calc(var(--arrow-x) - 5.45px);
+  bottom: -6.63px;
+  transform: rotate(-34deg);
+}
+
 .review-tag-dialog::after {
-  z-index: 2;
-  bottom: -8px;
-  width: 14px;
-  height: 9px;
-  background: var(--dialog-bg);
+  left: calc(var(--arrow-x) + 3.45px);
+  bottom: -6.63px;
+  transform: rotate(34deg);
 }
 
 .review-tag-dialog.is-below::before,
 .review-tag-dialog.is-below::after {
-  top: -10px;
-  bottom: auto;
-  clip-path: polygon(50% 0, 100% 100%, 0 100%);
-}
-
-.review-tag-dialog.is-below::after {
-  top: -8px;
+  top: -6.63px;
 }
 
 .review-tag-dialog::backdrop {
