@@ -307,7 +307,7 @@
     post.review === 'B' ? 'hover:text-B-300' :
     post.review === 'C' ? 'hover:text-C-300' :
     post.review === 'D' ? 'hover:text-D-300' :
-    post.review === 'E' ? 'hover:text-D-300' :
+    post.review === 'E' ? 'hover:text-E-300' :
     post.review === 'F' ? 'hover:text-F-300' :
     post.review === 'G' ? 'hover:text-G-300' :
     'hover:text-purple-300
