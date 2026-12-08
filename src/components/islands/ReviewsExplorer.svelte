@@ -1375,14 +1375,12 @@
 
 {#snippet cards(posts: Post[])}
   {#each posts as post (post.link)}
-    <!-- No bookmark button in tier mode: the 150px tiles are too small
-         for the overlay and the board should read as covers only. -->
     <ReviewCard
       {post}
       {layout}
 			tagColorClasses={reviewTagColorClasses}
       isBookmarked={readingList.has(slugFromAbslink(post.abslink))}
-      onToggleBookmark={layout === 'tier' ? undefined : toggleBookmark}
+      onToggleBookmark={toggleBookmark}
     />
   {/each}
 {/snippet}
