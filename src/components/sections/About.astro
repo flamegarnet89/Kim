@@ -1,4 +1,10 @@
 ---
+interface Props {
+  showMoreLink?: boolean;
+}
+
+const { showMoreLink = true } = Astro.props;
+
 /**
  * Hero / about section, ported from
  * `themes/sams-theme/layouts/partials/sections/about.html` 1:1.
@@ -17,4 +23,9 @@
     Book and game <a class="under orange-under" href="reviews">reviews</a>, 
     <a class="under orange-under" href="blogs">rambling thoughts</a> about my interests and more XD
   </p>
+  {showMoreLink && (
+    <p class="mt-4">
+      <a class="under orange-under" href="/Kim/about/">More about me</a>
+    </p>
+  )}
 </div>
