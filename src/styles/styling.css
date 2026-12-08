@@ -737,6 +737,12 @@
   transform-style: flat;
 }
 
+.cover-info-btn.cover-info-btn--small {
+  width: 1.5rem;
+  height: 1.5rem;
+  font-size: 0.875rem;
+}  
+
 .review-tag-dialog {
   isolation: isolate;
   position: fixed;
