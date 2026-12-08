@@ -536,7 +536,7 @@
         onclose={stopTrackingTagDialog}
       >
         <div class="review-tag-dialog__surface">
-          <div class="mb-3 flex items-center justify-end">
+          <div class="flex items-center justify-end">
             <button
               type="button"
               class="dialog-close-btn"
