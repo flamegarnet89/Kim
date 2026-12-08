@@ -33,6 +33,10 @@
     return isSquareReviewTag(tag) ? 'rounded' : 'rounded-full';
   }
 
+  function displayableTags(tags: string[]): string[] {
+    return tags.filter((tag) => tag !== 'book' && tag !== 'series');
+  }
+
   function formatSeriesWordCount(count: number): string {
     return new Intl.NumberFormat('en-US').format(count);
   }
@@ -455,7 +459,7 @@
                     {/if}
                     <div class="mb-3">
                       <ul class="review-card-tags flex flex-wrap text-sm font-medium -m-1 justify-center">
-                        {#each post.tags as tag (tag)}
+                        {#each displayableTags(post.tags) as tag (tag)}
                           <li class="m-1 inline-flex text-center py-1 px-3 rounded-full tag-{tag}">
                             {displayTagLabels[tag] ?? tag}
                           </li>
@@ -545,7 +549,7 @@
             >×</button>
           </div>
           <ul class="review-card-tags wide-card-tags flex flex-wrap font-medium">
-            {#each sortReviewTags(post.tags) as tag (tag)}
+            {#each sortReviewTags(displayableTags(post.tags)) as tag (tag)}
               <li
                 class="m-1 inline-flex text-center py-0.5 sm:py-1 px-2.5 {tagShapeClass(tag)} {isSquareReviewTag(tag) ? 'square-review-tag' : `${roundedTagColorClass(tag)} ${tagColorClasses[tag] ?? ''}`} tag-{tag}"
               >
