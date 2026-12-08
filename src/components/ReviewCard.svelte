@@ -142,6 +142,7 @@
 
     const coverWidth = imgEl?.offsetWidth || figureEl?.offsetWidth || 250;
     tagDialogEl.style.setProperty('--cover-width', `${coverWidth}px`);
+    tagDialogEl.style.setProperty('--mobile-dialog-width', `${coverWidth * 1.75}px`);
     tagDialogPositioned = false;
     tagDialogEl.showModal();
     tagDialogOpen = true;
