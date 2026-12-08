@@ -12,8 +12,6 @@ weight: 100037
 serieswordcount: 2600000
 name: "Player Manager 8"
 links:
-    amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0HCRT2HGZ
-    audible: https://www.audible.com/pd/Player-Manager-7-A-Sports-Progression-Fantasy-Audiobook/B0HCBFTQ9G
     royal_road: https://www.royalroad.com/fiction/58187/player-manager-a-sports-progression-fantasy
     personal: https://soccersupremo.com/  
 aliases: [/book-reviews/player_manager_8]
@@ -25,23 +23,20 @@ read_through: Player Manager and Soccer Supremo Completed, DoF 1
 
 ## Blurb
 
-Max Best has gained the upper hand over his opponents every time they’ve met. But being on top doesn’t make him invincible, and it certainly doesn’t lessen the sting when his best mate cuts loose for another team.
-
-Despite this betrayal, Max can’t afford to have his focus diverted from the Chester organisation. He wants to create a true family within his team, and to do so, he’s signing young talent before they’re poached by the big boys and fostering a culture of loyalty among his players. The future of Chester is bright, and their new stadium and growing fanbase are only further proof of it.
-
-But Max’s charm and quick wit can only get him so far. The cold realities of being an owner, manager, and player are piling up fast, and when he starts getting involved in shady deals and cold-hearted business tactics, an opportunity for personal glory presents itself that he never saw coming. Now he’ll have to decide whether to give in and play the game like the rest of the crowd—or make a run for the true greatness he’s always dreamed of.
-
-Ted Lasso meets Moneyball in the seventh volume of this hilarious and addictive football fantasy.
-
-Tropes include: found family, unbridled ambition, leveling up, and ultimate betrayal.
+Max Best has led Chester FC to the National League North title; his team will now be promoted to the absurdly tough National League. The women’s team won their league and will also move to the fifth tier. Max has vowed to win the FA Youth Cup, has an opportunity to shine on German television, and must help the small team he owns progress up the pyramid.
 
 ## Real-Time Reactions
 
-*Book 7 spoilers below. I was warned that Book 7 was being stubbed right after I started 😂 Luckily, I managed to read until C13 before it got taken down, and the chapters were still available in new tabs 😆👍
+*Book 8 spoilers ahead! Decided to keep a record off Royal Road because once a book is stubbed, Idk what happens to the comments of those chapters 😅
 
-### 14/9/2026
+### Chapter 1
 
-Partway through the 1st chap, and it seems the reason Book 7 is rated S Tier by many Redditors might be because it’s gonna focus on the youths? Because if so, I am excited for that 😆 I find Max with kids the most compelling type of Max haha
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">...I asked him what it was like managing against you and he said it was like being caught in a trap and when you got out there was a bigger, deeper trap.</button>
+
+Oh, that’s true—that is what it looks like from the opposite side, doesn’t it? Cause he changes formation immediately so that it feels like he set up layers of what to do if this happens 😆
+
+Anyway, so this is what you guys were saying about liking the summaries of previous books after book 7! Fun haha. It’s combining an outside POV with Max in a publication sort of thing! Such an amazing idea 👏🙌 I didn’t remember which book the recaps supposedly get good in, so for the past couple of books, I was wondering if that was it 😂
+
 
 ———
 
