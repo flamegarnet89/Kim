@@ -287,7 +287,7 @@
   });
 
   const bookmarkActiveColor = $derived(
-    post.review === 'S' ? 'text-S-400' :
+    post.review === 'S' ? 'text-S-600' :
     post.review === 'A' ? 'text-A-400' :
     post.review === 'B' ? 'text-B-300' :
     post.review === 'C' ? 'text-C-400' :
@@ -298,7 +298,7 @@
     'text-purple-400'
   );
   const bookmarkHoverClass = $derived(
-    post.review === 'S' ? 'hover:text-S-400' :
+    post.review === 'S' ? 'hover:text-S-600' :
     post.review === 'A' ? 'hover:text-A-400' :
     post.review === 'B' ? 'hover:text-B-300' :
     post.review === 'C' ? 'hover:text-C-400' :
