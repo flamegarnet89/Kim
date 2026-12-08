@@ -104,3 +104,99 @@ So you know, then why do it, Max? 😅
 > <button class="spoiler" onclick="this.classList.toggle('is-revealed')">His eyes flickered around. He loved being part of the group more than he hated me for being a massive hypocrite.</button>
 
 I am definitely smiling.
+
+### Chapter 9
+
+So, hypocrite Max maybe? He keeps rooting for fan-owned clubs, but then he keeps insulting the fans about football with such derision lol. Like he wants all the good without the natural bad that comes with it. Kinda wish someone would call him out on it.
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Pascal went hard but with an extra layer of intelligence - letting an opponent's aggression beat him, or doing taunty little moves to provoke a mistake. Where did he learn all that?</button>
+
+Lol, yes Max, who else in his vicinity plays like this 😂
+
+———
+
+Oof the burn haha. Pascal and Henri are out.
+
+———
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Looking at the team sheet and realising I'd never write his name again</button>
+
+Noooo, Sam’s really gone 🥺 I have tears in my eyes y'all. He was a reliable safety net and now he’s gone 😫
+
+———
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Sandra gave me a strange grin. "You're upbeat considering we just got hammered."</button>
+>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"Hammered?" I said, confused. "When?"</button>
+
+Yes, Max is back! Max and the youths are like, synergistic 🙌😆 The Max Best football attention on you and you alone is super heady 😆
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">He pointed to my right hand. "What was that?"</button>
+>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">As I had said the word quest I had shaken an imaginary little stick. "Oh. I think I was being a shaman."</button>
+
+Max is back, Max is back! 😆
+
+### Chapter 11
+
+Oh no. It’s SILK! again 🫠 It’s an important event that happened to multiple people, but I don’t get it nooo. All the references, all the multiple tropes (it seems just these being present is inherently a good thing? But for me, it doesn’t add anything to the play so I don’t get it 😩), the comments, the lines, the banter, the humour(?)—it’s not landing for me, so I’m just reading without understanding anything, why people are happy watching it, or why they feel such glee or anything. I don’t get it ahhhh 🫠🫠
+
+———
+
+This Silk 2 is way better!! It has a point that’s explained pretty soon after it started, so I wasn’t on tenterhooks the entire time! Max is trying to tell Henri something that he kept avoiding! Through a play! So mint.
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">M: [Rubbing his arm.] I want my friend back though.</button>
+
+My heart 🥹🥹
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">M: No. I want to resolve this right now like a man. Not just wait and hope for the best but directly tell my friend how I feel.</button>
+>
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">The actors looked at me. The guards and the Brig looked at me. Henri... looked at me.</button>
+
+Omaigod yes 👏👍😩🤌
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">Horny: I don't want to hear from Max the football manager. I want to hear from Max, my friend. Max, my friend, who set up this whole charade instead of talking to me face to face.</button>
+
+Ahhh, omaigod, this silk production charade is the best thing this book produced ahhh 🙌 The feels, the elaborate production, the addition of the guards and the prisoners, the tension of it all, the crazy fact that these actors and guards took over and are helping/interjecting/forcing Max to act/communicate with Henri, the fact that the prisoners watch Max and Chester and support him—it’s so freaking good! The buzz, guys, the excitement!
+
+Sun and moon—dang, those are some good metaphors, Max and Ted. Good prose! Err, concepts? Explanation of relationship dynamics, and it’s just so good!
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">"You’re trying to stop me making grand romantic gestures by making a grand romantic gesture. You have spoken my language. All this time you have been snubbing me you have been preparing this wonderful play. I feel wooed. I feel seduced. I am the sun. Yes. I, Horny Lie-Ins, will be your sun." He nodded a few times.</button>
+
+Guys, I love this, I adore this chapter, this is what I had been craving like a drug addict 😩🤌
+
+### Chapter 12
+
+2 great chapters in a row? Ahhh
+
+> <button class="spoiler" onclick="this.classList.toggle('is-revealed')">“And Zach's like trying to rant but Max is doing a different rant and Max's rant is weird but it's the dominant rant."</button>
+
+I am absolutely loving the outsider POVs here. And the way this explanation is delivered is funny 😆 We also get some deeper dives into WibRob and the other young players in Chester’s digs! WibRob is pretty perceptive, huh? As expected of being personally trained by Max lol.
+
+———
+
+Hmmm, okay, normally I would be swept away, but this time reading what Max did from so far away in Angel’s POV, I didn’t feel as taken by his social media solution, not gonna lie. Maybe I got used to it? Or Angel was too far away from the nexus of the drama Max put on. Sad 😞 I wasn’t really convinced of his solution to Chunky. I think this might be a rare occasion where it might have hit harder from Max’s POV instead of an outsider POV. Cause I could have been swept up by his emotions haha.
+
+### Chapter 13
+
+…sigh. Not a fan of including such big references because it gets preachy, and also, I never watched GoT or read it. My excitement basically dropped by half.
+
+———
+
+Oof, poor Pascal. C’mon Max, he’s a kid and he’s pretty isolated—yes, by his own doing of leaving the digs, but he’s pretty isolated and you were also his friend, you know. Though I guess he did try 🤷‍♀️
+
+### Chapter 14
+
+Err, wha? I feel like I skipped a whole chapter. Last chap, they were winning and the vibes were on the up. Then in this one, Max is sulking because they lost 2-nil due to his players not doing things? That wasn’t shown? Weird whiplash. And I can’t get the transition from amazing to terrible performance, especially if it happened off-screen, which is a weird choice.
+
+———
+
+Aww, Pascal’s really leaving? He’s being such an idiot. 🙄
+
+### Chapter 15
+
+Wait, it’s the Epilogue already? This book is short. And yay! It was a scam! Pascal is staying 🙌
+
+———
+
+Final thoughts: decent book, some good moments. But mostly it was uphill fighting and lots of man-management for Max. An interesting change of pace with some nice scenes of characters overcoming emotional or non-tangible obstacles. I miss a bunch of the older players though 🥹 And we still have nothing on the youth teams since 🥲 Oh, ya, we still have no mention of the new employees, like the new physios I think, that were mentioned in the Maxterplan chapter. Were they part-time? Can’t remember 🤔 Ok, on to the next!
