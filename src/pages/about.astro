@@ -1,0 +1,30 @@
+---
+import About from '../components/sections/About.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="About Me"
+  description="A little more about Puregarnet, my background, and how it shapes my reading preferences."
+>
+  <main class="primary-content">
+    <About showMoreLink={false} />
+
+    <section class="content-wide pb-16">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 md:px-8 text-xl text-green-300 leading-relaxed">
+        <p>
+          If you want to chat about these books or have any recommendations based on what I have reviewed,
+          I'm <a class="under orange-under" href="https://www.reddit.com/user/Confident_Mulberry29/">Confident_Mulberry29</a>
+          on Reddit—talk to meee :D Just uhh, any authors of books I complain about, it's all just my
+          personal feelings about the books and not you as a person!
+        </p>
+
+        <p class="mt-6"
+          Some disclaimers and a bit about my background, and how it affects my preferences and what I
+          find relatable—and, in turn, how highly I rate something. I'm a millennial, female, and Asian.
+          I work in IT only because my parents didn't want me doing art as my main source of
+          <!-- Finish this sentence: the supplied text ended at “main sour”. -->
+        </p>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
