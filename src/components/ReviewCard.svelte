@@ -111,8 +111,6 @@
       top: anchorTop,
       bottom: anchorBottom,
     };
-    const coverWidth = imgEl?.getBoundingClientRect().width || cover.width;
-    tagDialogEl.style.setProperty('--cover-width', `${coverWidth}px`);
     const popup = tagDialogEl.getBoundingClientRect();
     const padding = 8;
     const arrowLength = 18;
@@ -138,6 +136,8 @@
     event.stopPropagation();
     if (!tagDialogEl || !infoButtonEl) return;
 
+    const coverWidth = imgEl?.offsetWidth || figureEl?.offsetWidth || 250;
+    tagDialogEl.style.setProperty('--cover-width', `${coverWidth}px`);
     tagDialogPositioned = false;
     tagDialogEl.showModal();
     tagDialogOpen = true;
