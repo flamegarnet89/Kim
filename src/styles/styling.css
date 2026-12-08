@@ -760,6 +760,12 @@
   visibility: hidden;
 }
 
+@media (max-width: 639px) {
+  .review-tag-dialog {
+    width: min(var(--mobile-dialog-width), calc(100vw - 1rem));
+  }
+}
+
 .review-tag-dialog.is-positioned {
   visibility: visible;
 }
