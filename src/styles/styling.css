@@ -775,10 +775,21 @@
   position: relative;
   z-index: 1;
   margin: 3px;
-  padding: 1rem 1rem 1.5rem;
+  padding: 1rem;
   border-radius: 0.8rem;
   background: var(--dialog-bg);
   --surface-arrow-x: calc(var(--arrow-x) - 3px);
+}
+
+.review-tag-dialog__close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  z-index: 2;
+}
+
+.review-tag-dialog__surface > ul.review-card-tags {
+  padding-right: 2rem;
 }
 
 .review-tag-dialog__surface::after {
