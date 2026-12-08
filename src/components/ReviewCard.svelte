@@ -417,7 +417,12 @@
                   <button
                     bind:this={infoButtonEl}
                     type="button"
-                    class="cover-info-btn absolute {layout === 'tier' ? 'left-1 top-1' : 'left-2 top-2'} z-50 hover:brightness-150 {isBookmarked || tagDialogOpen ? bookmarkActiveColor : 'text-green-300/60'}"
+                    class={`cover-info-btn absolute
+                      ${layout === 'tier' ? 'left-1 top-1' : 'left-2 top-2'}
+                      z-50 hover:brightness-150
+                      ${isBookmarked || tagDialogOpen
+                        ? bookmarkActiveColor
+                        : `text-green-300/60 ${bookmarkHoverClass}`}`}
                     aria-label={`Show tags for ${post.name}`}
                     aria-haspopup="dialog"
                     onclick={openTagDialog}
