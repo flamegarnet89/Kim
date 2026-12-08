@@ -419,9 +419,7 @@
                     type="button"
                     class={`cover-info-btn absolute
                       ${layout === 'tier' ? 'left-1 top-1' : 'left-2 top-2'}
-                      ${layout === 'tier'
-                        ? 'w-6 h-6 text-sm'
-                        : 'w-7 h-7 text-base'}
+                      ${layout === 'tier' ? 'cover-info-btn--small' : ''}
                       z-50 hover:brightness-150
                       ${isBookmarked || tagDialogOpen
                         ? bookmarkActiveColor
