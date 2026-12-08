@@ -351,7 +351,7 @@
                     type="button"
                     aria-label={isBookmarked ? 'Remove from reading list' : 'Add to reading list'}
                     title={isBookmarked ? 'Remove from reading list' : 'Add to reading list'}
-                    class="bookmark-btn absolute top-1 right-1 z-50 p-1 rounded-full transition-all
+                    class="bookmark-btn absolute top-1 right-1 z-50 p-1 rounded-full transition-all hover:brightness-125
                         {isBookmarked
                             ? `${bookmarkActiveColor} opacity-100`
                             : `text-green-300 opacity-40 ${bookmarkHoverClass} hover:opacity-100`}"
@@ -417,7 +417,7 @@
                   <button
                     bind:this={infoButtonEl}
                     type="button"
-                    class="cover-info-btn absolute left-2 top-2 z-50 {tagDialogOpen ? bookmarkActiveColor : 'text-green-300/60'}"
+                    class="cover-info-btn absolute left-2 top-2 z-50 hover:brightness-125 {tagDialogOpen ? bookmarkActiveColor : 'text-green-300/60'}"
                     aria-label={`Show tags for ${post.name}`}
                     aria-haspopup="dialog"
                     onclick={openTagDialog}
