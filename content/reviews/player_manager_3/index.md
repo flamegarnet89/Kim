@@ -15,7 +15,7 @@ links:
     amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0CQKNFR65/
     audible: https://www.audible.com/pd/Player-Manager-3-A-Sports-Progression-Fantasy-Audiobook/B0CQMR4RJF
     royal_road: https://www.royalroad.com/fiction/58187/player-manager-a-sports-progression-fantasy
-    others: https://soccersupremo.com/    
+    personal: https://soccersupremo.com/    
 aliases: [/book-reviews/player_manager_3]
 tags: [completed, book, litrpg, male-lead, community-building, relationship-building, weak-to-strong]
 search_terms: "Soccer Supremo Max Best Football Manager Championship Manager"
