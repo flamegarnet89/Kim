@@ -413,7 +413,7 @@
                   <button
                     bind:this={infoButtonEl}
                     type="button"
-                    class="cover-info-btn absolute left-2 top-2 z-50 {tagDialogOpen ? bookmarkActiveColor : 'text-green-300/40'}"
+                    class="cover-info-btn absolute left-2 top-2 z-50 {tagDialogOpen ? bookmarkActiveColor : 'text-green-300/60'}"
                     aria-label={`Show tags for ${post.name}`}
                     aria-haspopup="dialog"
                     onclick={openTagDialog}
