@@ -1,4 +1,6 @@
 ---
+import { withBase } from '../../config';
+
 interface Props {
   showMoreLink?: boolean;
 }
@@ -25,7 +27,7 @@ const { showMoreLink = true } = Astro.props;
   </p>
   {showMoreLink && (
     <p class="mt-4">
-      <a class="under orange-under" href="/Kim/about/">More about me</a>
+      <a class="under orange-under" href={withBase('/about/')}>More about me</a>
     </p>
   )}
 </div>
