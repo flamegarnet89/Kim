@@ -292,25 +292,25 @@
 
   const bookmarkActiveColor = $derived(
     post.review === 'S' ? 'text-S-600' :
-    post.review === 'A' ? 'text-A-400' :
+    post.review === 'A' ? 'text-A-300' :
     post.review === 'B' ? 'text-B-300' :
-    post.review === 'C' ? 'text-C-400' :
-    post.review === 'D' ? 'text-D-400' :
-    post.review === 'E' ? 'text-D-400' :
-    post.review === 'F' ? 'text-F-400' :
-    post.review === 'G' ? 'text-G-400' :
-    'text-purple-400'
+    post.review === 'C' ? 'text-C-300' :
+    post.review === 'D' ? 'text-D-300' :
+    post.review === 'E' ? 'text-D-300' :
+    post.review === 'F' ? 'text-F-300' :
+    post.review === 'G' ? 'text-G-300' :
+    'text-purple-300'
   );
   const bookmarkHoverClass = $derived(
     post.review === 'S' ? 'hover:text-S-600' :
-    post.review === 'A' ? 'hover:text-A-400' :
+    post.review === 'A' ? 'hover:text-A-300' :
     post.review === 'B' ? 'hover:text-B-300' :
-    post.review === 'C' ? 'hover:text-C-400' :
-    post.review === 'D' ? 'hover:text-D-400' :
-    post.review === 'E' ? 'hover:text-D-400' :
-    post.review === 'F' ? 'hover:text-F-400' :
-    post.review === 'G' ? 'hover:text-G-400' :
-    'hover:text-purple-400'
+    post.review === 'C' ? 'hover:text-C-300' :
+    post.review === 'D' ? 'hover:text-D-300' :
+    post.review === 'E' ? 'hover:text-D-300' :
+    post.review === 'F' ? 'hover:text-F-300' :
+    post.review === 'G' ? 'hover:text-G-300' :
+    'hover:text-purple-300
   );
 
   function slugFromAbslink(abslink: string): string {
