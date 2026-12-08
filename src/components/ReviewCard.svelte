@@ -115,7 +115,7 @@
     tagDialogEl.style.setProperty('--cover-width', `${coverWidth}px`);
     const popup = tagDialogEl.getBoundingClientRect();
     const padding = 8;
-    const arrowLength = 14;
+    const arrowLength = 18;
     const below = anchor.top - popup.height - arrowLength < padding;
     const left = Math.max(
       padding,
