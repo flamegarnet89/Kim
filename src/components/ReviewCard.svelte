@@ -75,6 +75,7 @@
   let tagDialogBelow = $state(false);
   let tagDialogOpen = $state(false);
   let dialogScrollHandler: (() => void) | undefined;
+  let dialogOutsideClickHandler: ((event: MouseEvent) => void) | undefined;
   let descriptionEl: HTMLParagraphElement | undefined = $state();
   let textPanelTooTall = $state(false);
 
@@ -144,7 +145,7 @@
     tagDialogEl.style.setProperty('--cover-width', `${coverWidth}px`);
     tagDialogEl.style.setProperty('--mobile-dialog-width', `${coverWidth * 1.75}px`);
     tagDialogPositioned = false;
-    tagDialogEl.showModal();
+    tagDialogEl.show();
     tagDialogOpen = true;
     await tick();
     positionTagDialog();
@@ -152,6 +153,16 @@
     dialogScrollHandler = positionTagDialog;
     window.addEventListener('scroll', dialogScrollHandler, true);
     window.addEventListener('resize', dialogScrollHandler);
+    dialogOutsideClickHandler = (event) => {
+      if (
+        event.target instanceof Node &&
+        tagDialogEl &&
+        !tagDialogEl.contains(event.target)
+      ) {
+        closeTagDialog();
+      }
+    };
+    window.addEventListener('click', dialogOutsideClickHandler, true);
   }
 
   function stopTrackingTagDialog() {
@@ -159,6 +170,10 @@
       window.removeEventListener('scroll', dialogScrollHandler, true);
       window.removeEventListener('resize', dialogScrollHandler);
       dialogScrollHandler = undefined;
+    }
+    if (dialogOutsideClickHandler) {
+      window.removeEventListener('click', dialogOutsideClickHandler, true);
+      dialogOutsideClickHandler = undefined;
     }
     tagDialogPositioned = false;
     tagDialogOpen = false;
@@ -543,7 +558,6 @@
         class="review-tag-dialog {tagDialogPositioned ? 'is-positioned' : ''} {tagDialogBelow ? 'is-below' : ''}"
         style={`--info-border: ${infoBorderColor}`}
         aria-label={`Tags for ${post.name}`}
-        onclick={closeTagDialogOnBackdrop}
         onclose={stopTrackingTagDialog}
       >
         <div class="review-tag-dialog__surface">
