@@ -91,7 +91,7 @@
     'π': 'var(--color-π-300)',
   }[post.review] ?? 'var(--color-green-300)');
   function positionTagDialog() {
-    if (!tagDialogEl?.open || !infoButtonEl || !figureEl) return;
+    if (!tagDialogEl?.matches(':popover-open') || !infoButtonEl || !figureEl) return;
 
     const cover = figureEl.getBoundingClientRect();
     // Close once the cover has scrolled entirely out of the viewport.
@@ -145,7 +145,7 @@
     tagDialogEl.style.setProperty('--cover-width', `${coverWidth}px`);
     tagDialogEl.style.setProperty('--mobile-dialog-width', `${coverWidth * 1.75}px`);
     tagDialogPositioned = false;
-    tagDialogEl.show();
+    tagDialogEl.showPopover();
     tagDialogOpen = true;
     await tick();
     positionTagDialog();
@@ -180,8 +180,13 @@
   }
 
   function closeTagDialog() {
-    if (tagDialogEl?.open) tagDialogEl.close();
+    if (tagDialogEl?.matches(':popover-open')) tagDialogEl.hidePopover();
     stopTrackingTagDialog();
+  }
+
+  function handleTagPopoverToggle(event: Event) {
+    const dialog = event.currentTarget as HTMLDialogElement;
+    if (!dialog.matches(':popover-open')) stopTrackingTagDialog();
   }
 
   function selectedCoverMatches(img: HTMLImageElement): boolean {
@@ -555,10 +560,11 @@
     {#if layout === 'cover' || layout === 'tier'}      
       <dialog
         bind:this={tagDialogEl}
+        popover="auto"
         class="review-tag-dialog {tagDialogPositioned ? 'is-positioned' : ''} {tagDialogBelow ? 'is-below' : ''}"
         style={`--info-border: ${infoBorderColor}`}
         aria-label={`Tags for ${post.name}`}
-        onclose={stopTrackingTagDialog}
+        ontoggle={handleTagPopoverToggle}
       >
         <div class="review-tag-dialog__surface">
           <div class="review-tag-dialog__close">
