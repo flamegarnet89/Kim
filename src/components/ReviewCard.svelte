@@ -361,7 +361,7 @@
                     xmlns="http://www.w3.org/2000/svg"
                     viewBox="0 0 24 26"
                     width={layout === 'tier' ? '18' : '24'}
-+                    height={layout === 'tier' ? '21' : '28'}
+                    height={layout === 'tier' ? '21' : '28'}
                     fill={isBookmarked ? 'currentColor' : 'none'}
                     stroke="currentColor"
                     stroke-width="2"
