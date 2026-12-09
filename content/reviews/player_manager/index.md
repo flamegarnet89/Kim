@@ -4,7 +4,7 @@ series_order: 1
 title: "A Review of Ted Steel's 'Player Manager'"
 short_title: "PM 1"
 description: "A grounded sports progression story about a smart ass guy that gains a football-based system. Best part, the relationship building."
-date: 2026-11-12
+date: 2026-10-13
 read_on: 2026-11-12
 auth: Ted Steel
 categories: [book-reviews]
