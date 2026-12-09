@@ -748,7 +748,7 @@
   position: fixed;
   inset: auto;
   margin: 0;
-  width: max-content;
+  width: fit-content;
   max-width: min(calc(var(--cover-width, 250px) + 1rem), calc(100vw - 2rem));
   overflow: visible;
   padding: 0;
@@ -762,8 +762,7 @@
 
 @media (max-width: 639px) {
   .review-tag-dialog {
-    width: min(var(--mobile-dialog-width), calc(100vw - 1rem));
-    max-width: calc(100vw - 1rem);
+    max-width: min(var(--mobile-dialog-width), calc(100vw - 1rem));
   }
 }
 
