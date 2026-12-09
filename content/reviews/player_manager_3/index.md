@@ -4,7 +4,8 @@ series_order: 3
 title: "A Review of Ted Steel's 'Player Manager 3'"
 short_title: "PM 3"
 description: 
-date: 2026-09-07
+date: 2026-12-04
+read_on: 2026-09-07
 auth: Ted Steel
 categories: [book-reviews]
 review: A
