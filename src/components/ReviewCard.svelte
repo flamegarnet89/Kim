@@ -451,7 +451,7 @@
                       ${layout === 'tier' ? 'left-1 top-1' : 'left-2 top-2'}
                       ${layout === 'tier' ? 'cover-info-btn--small' : ''}
                       z-50 hover:brightness-150
-                      ${isBookmarked || tagDialogOpen
+                      ${tagDialogOpen
                         ? bookmarkActiveColor
                         : `text-green-300/60 ${bookmarkHoverClass}`}`}
                     aria-label={`Show tags for ${post.name}`}
