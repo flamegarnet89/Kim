@@ -1,5 +1,5 @@
 ---
-series_name: "Player Manager"
+series_name: "Player Manager" 
 series_order: 2
 title: "A Review of Ted Steel's 'Player Manager 2'"
 short_title: "PM 2"
