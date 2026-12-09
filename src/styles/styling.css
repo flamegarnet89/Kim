@@ -794,7 +794,7 @@
 }
 
 .review-tag-dialog__surface > ul.review-card-tags {
-  width: max-content;
+  width: fit-content;
   max-width: 100%;
   margin: 0;
   padding: 0;
