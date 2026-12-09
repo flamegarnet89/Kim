@@ -18,7 +18,7 @@ links:
     personal: https://soccersupremo.com/
 aliases: [/book-reviews/player_manager]
 tags: [completed, series, litrpg, male-lead, community-building, relationship-building, weak-to-strong]
-read_through: Player Manager and Soccer Supremo Completed, DoF 1
+read_through: Player Manager, Soccer Supremo, DoF 1
 
 ---
 
