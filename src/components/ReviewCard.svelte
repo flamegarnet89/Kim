@@ -90,8 +90,8 @@
     G: 'var(--color-G-300)',
     'π': 'var(--color-π-300)',
   }[post.review] ?? 'var(--color-green-300)');
-  function positionTagDialog() {
-    if (!tagDialogEl?.matches(':popover-open') || !infoButtonEl || !figureEl) return;
+ function positionTagDialog(button: DOMRect) {
+    if (!tagDialogEl?.matches(':popover-open') || !figureEl) return;
 
     const cover = figureEl.getBoundingClientRect();
     // Close once the cover has scrolled entirely out of the viewport.
@@ -100,7 +100,6 @@
       return;
     }
 
-    const button = infoButtonEl.getBoundingClientRect();
     const buttonVisible = button.bottom > 0 && button.top < window.innerHeight;
     // When the ? has scrolled away, keep the popup attached to the visible
     // part of the cover instead.
@@ -146,6 +145,7 @@
       return;
     }
 
+    const buttonRect = infoButtonEl.getBoundingClientRect();
     const coverWidth =
       layout === 'tier'
         ? Math.min(250, Math.max(0, window.innerWidth * 0.45 - 20.4))
@@ -156,7 +156,7 @@
     tagDialogEl.showPopover();
     tagDialogOpen = true;
     await tick();
-    positionTagDialog();
+    positionTagDialog(buttonRect);
 
     dialogScrollHandler = positionTagDialog;
     window.addEventListener('scroll', dialogScrollHandler, true);
