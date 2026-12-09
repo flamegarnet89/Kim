@@ -21,7 +21,7 @@ const inheritableFields = [
 ] as const;
 
 const reviews = defineCollection({
-  loader: glob({ pattern: '*/index.md', base: './content/reviews' }),
+  loader: glob({ pattern: '**/index.md', base: './content/reviews' }),
   schema: ({ image: _image }) =>
    z.preprocess((value) => {
       const source =
