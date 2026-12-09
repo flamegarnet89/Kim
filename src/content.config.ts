@@ -3,22 +3,55 @@ import { glob } from 'astro/loaders';
 
 const REVIEW_TIER = z.enum(['π', 'S', 'A', 'B', 'C', 'D', 'E', 'F', 'G']);
 
+const seriesInheritedFields = z.object({
+  description: z.boolean(),
+  review: z.boolean(),
+  serieswordcount: z.boolean(),
+  tags: z.boolean(),
+  search_terms: z.boolean(),
+  read_through: z.boolean(),
+});
+const inheritableFields = [
+  'description',
+  'review',
+  'serieswordcount',
+  'tags',
+  'search_terms',
+  'read_through',
+] as const;
+
 const reviews = defineCollection({
   loader: glob({ pattern: '*/index.md', base: './content/reviews' }),
   schema: ({ image: _image }) =>
-    z.object({
+   z.preprocess((value) => {
+      const source =
+        value && typeof value === 'object'
+          ? (value as Record<string, unknown>)
+          : {};
+
+      return {
+        ...source,
+        _seriesInheritedFields: Object.fromEntries(
+          inheritableFields.map((field) => [
+            field,
+            !Object.prototype.hasOwnProperty.call(source, field),
+          ]),
+        ),
+      };
+    }, z.object({
       series_name: z.string().trim().min(1).optional(),
       series_order: z.number().int().positive().optional(),
       title: z.string(),
       name: z.string(),
-      description: z.string(),
+      description: z.string().default(''),
       date: z.coerce.date(),
       read_on: z.coerce.date().optional(),
       auth: z.string(),
       categories: z.array(z.string()).default(['reviews']),
-      review: REVIEW_TIER,
+      review: REVIEW_TIER.default('G'),
       weight: z.number(),
       tags: z.array(z.string()).default([]),
+      _seriesInheritedFields: seriesInheritedFields,
       recommended_books: z.array(
         z.object({
           slug: z.string().trim().min(1),
@@ -46,7 +79,7 @@ const reviews = defineCollection({
       images: z.array(z.string()).optional(),
       short_title: z.string().optional(),
       math: z.boolean().default(false),
-    }),
+    })),
 });
 
 const blogs = defineCollection({
