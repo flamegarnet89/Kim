@@ -569,7 +569,7 @@
     {#if layout === 'cover' || layout === 'tier'}      
       <dialog
         bind:this={tagDialogEl}
-        popover="auto"
+        popover="manual"
         class="review-tag-dialog {tagDialogPositioned ? 'is-positioned' : ''} {tagDialogBelow ? 'is-below' : ''}"
         style={`--info-border: ${infoBorderColor}`}
         aria-label={`Tags for ${post.name}`}
