@@ -748,8 +748,8 @@
   position: fixed;
   inset: auto;
   margin: 0;
-  width: min(calc(var(--cover-width, 250px) + 1rem), calc(100vw - 2rem));
-  max-height: min(80vh, 32rem);
+  width: max-content;
+  max-width: min(calc(var(--cover-width, 250px) + 1rem), calc(100vw - 2rem));
   overflow: visible;
   padding: 0;
   border: 0;
@@ -794,6 +794,8 @@
 }
 
 .review-tag-dialog__surface > ul.review-card-tags {
+  width: max-content;
+  max-width: 100%;
   margin: 0;
   padding: 0;
 }
