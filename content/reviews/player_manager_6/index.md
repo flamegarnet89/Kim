@@ -3,13 +3,13 @@ series_name: "Player Manager"
 series_order: 6
 title: "A Review of Ted Steel's 'Player Manager 6'"
 short_title: "PM 6"
-description: "A grounded sports progression story about a smart ass guy that gains a football-based system. Best part, the relationship building."
+description: 
 date: 2026-09-14
 auth: Ted Steel
 categories: [book-reviews]
 review: A
 weight: 100035
-serieswordcount: 2600000
+serieswordcount: 
 name: "Player Manager 6"
 links:
     amazon: https://www.amazon.com/Player-Manager-Sports-Progression-Fantasy-ebook/dp/B0F5QYSDMH
@@ -17,8 +17,8 @@ links:
     royal_road: https://www.royalroad.com/fiction/58187/player-manager-a-sports-progression-fantasy
     personal: https://soccersupremo.com/  
 aliases: [/book-reviews/player_manager_6]
-tags: [completed, book, litrpg, male-lead, community-building, relationship-building, weak-to-strong]
-search_terms: "Soccer Supremo Max Best Football Manager Championship Manager"
+tags: 
+search_terms: 
 read_through:
 
 ---
