@@ -148,6 +148,9 @@
       return;
     }
 
+    stopTrackingTagDialog();
+
+    const anchorButton = event.currentTarget as HTMLButtonElement;
     const coverWidth =
       layout === 'tier'
         ? Math.min(250, Math.max(0, window.innerWidth * 0.45 - 20.4))
