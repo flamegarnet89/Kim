@@ -23,6 +23,7 @@ import {
 } from '../../lib/review-tags';
 import { formatWordCount } from '../../lib/wordcount';
 import { withBase } from '../../config';
+import { resolveSeriesReviewData } from '../../lib/review-series';
 
 export async function getStaticPaths() {
   const entries = await getCollection('reviews');
@@ -31,7 +32,8 @@ export async function getStaticPaths() {
 
 const { entry, allEntries } = Astro.props;
 const { Content } = await render(entry);
-const r = entry.data.review;
+const data = resolveSeriesReviewData(entry, allEntries);
+const r = data.review;
 const seriesReviews = entry.data.series_name
   ? allEntries
       .filter(
@@ -64,7 +66,7 @@ const ogImage = `/og/${entry.id}.webp`;
 const ogDescription =
   r === 'π'
     ? "A review of my own novel — judge accordingly"
-    : entry.data.description;
+    : data.description;
 
 const RATING_TEXT = {
   'π': 'My stuff. I hope you like it.',
@@ -87,7 +89,7 @@ const isSimilarMatchTag = (tag: string) =>
   !STATUS_TAGS.includes(tag as (typeof STATUS_TAGS)[number]) &&
   tag !== 'wordcount' &&
   !/^\d{4}$/.test(tag);
-const currentSimilarTags = new Set(entry.data.tags.filter(isSimilarMatchTag));
+const currentSimilarTags = new Set(data.tags.filter(isSimilarMatchTag));
 const sameSeriesReviews = entry.data.series_name
   ? allEntries.filter(
       (review) => review.data.series_name === entry.data.series_name,
@@ -143,7 +145,7 @@ const hasFormatTag = entry.data.tags.some((tag) => FORMAT_TAGS.includes(tag as (
 const yearTag = String(entry.data.date.getFullYear());
 
 const reviewTags = sortReviewTags([
-  ...entry.data.tags,
+  ...data.tags,
   ...(!hasBookTag ? [BOOK_TAG] : []),
   ...(!hasStatusTag ? [DEFAULT_STATUS_TAG] : []),
   ...(!hasFormatTag ? [DEFAULT_FORMAT_TAG] : []),
@@ -222,8 +224,8 @@ const reviewMarkdown =
   `# **${entry.data.name}**\n\n` +
   `**Author:** ${entry.data.auth}\n\n` +
   `**Links:** ${linkList}\n\n` +
-  `**Summary:** ${entry.data.description}\n\n` +
-  `**Hook:** ${entry.data.description}\n\n*********\n` +
+  `**Summary:** ${data.description}\n\n` +
+  `**Hook:** ${data.description}\n\n*********\n` +
   (entry.body ?? '');
 ---
 <BaseLayout title={entry.data.name} description={ogDescription} image={ogImage} type="article">
