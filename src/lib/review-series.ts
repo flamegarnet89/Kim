@@ -31,7 +31,9 @@ export function resolveSeriesReviewData(
       inherited.serieswordcount && first
         ? first.serieswordcount
         : entry.data.serieswordcount,
-    tags: inherited.tags && first ? first.tags : entry.data.tags,
+    tags: inherited.tags && first 
+      ? first.tags.filter((tag) => tag !== 'series')
+      : entry.data.tags,
     search_terms:
       inherited.search_terms && first ? first.search_terms : entry.data.search_terms,
     read_through:
