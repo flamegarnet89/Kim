@@ -90,7 +90,8 @@
     G: 'var(--color-G-300)',
     'π': 'var(--color-π-300)',
   }[post.review] ?? 'var(--color-green-300)');
- function positionTagDialog() {
+
+ function positionTagDialog(anchorButton: HTMLButtonElement) {
     if (!tagDialogEl?.matches(':popover-open') || !figureEl) return;
 
     const cover = figureEl.getBoundingClientRect();
@@ -100,8 +101,7 @@
       return;
     }
 
-    const button = infoButtonEl?.getBoundingClientRect();
-    if (!button) return;
+    const button = anchorButton.getBoundingClientRect();
     const buttonVisible = button.bottom > 0 && button.top < window.innerHeight;
     // When the ? has scrolled away, keep the popup attached to the visible
     // part of the cover instead.
@@ -142,6 +142,7 @@
     event.stopPropagation();
     if (!tagDialogEl || !infoButtonEl) return;
 
+    const anchorButton = event.currentTarget as HTMLButtonElement;
     if (tagDialogEl.matches(':popover-open')) {
       closeTagDialog();
       return;
@@ -157,9 +158,10 @@
     tagDialogEl.showPopover();
     tagDialogOpen = true;
     await tick();
-    positionTagDialog();
+    await new Promise<void>((resolve) => requestAnimationFrame(() => resolve()));
+    positionTagDialog(anchorButton);
 
-    dialogScrollHandler = positionTagDialog;
+    dialogScrollHandler = () => positionTagDialog(anchorButton);
     window.addEventListener('scroll', dialogScrollHandler, true);
     window.addEventListener('resize', dialogScrollHandler);
     dialogOutsideClickHandler = (event) => {
