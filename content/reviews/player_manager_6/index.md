@@ -19,7 +19,6 @@ links:
 aliases: [/book-reviews/player_manager_6]
 tags: [completed, book, litrpg, male-lead, community-building, relationship-building, weak-to-strong]
 search_terms: "Soccer Supremo Max Best Football Manager Championship Manager"
-read_through: Player Manager and Soccer Supremo Completed, DoF 1
 
 ---
 
