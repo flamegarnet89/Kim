@@ -794,14 +794,14 @@
 }
 
 .review-tag-dialog__close {
-  position: absolute;
-  top: 0.5rem;
-  right: 0.75rem;
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.25rem;
   z-index: 2;
 }
 
 .review-tag-dialog__surface > ul.review-card-tags {
-  padding-right: 1.5rem;
+  padding-right: 0;
 }
 
 .review-tag-dialog__surface::after {
