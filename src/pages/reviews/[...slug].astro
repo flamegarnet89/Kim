@@ -139,9 +139,9 @@ const similarReviews = [
   ...curatedSimilarReviews,
   ...automaticSimilarReviews.map((similar) => ({ ...similar, comment: undefined })),
 ];
-const hasBookTag = entry.data.tags.some((tag) => BOOK_TAGS.includes(tag as (typeof BOOK_TAGS)[number]));
-const hasStatusTag = entry.data.tags.some((tag) => STATUS_TAGS.includes(tag as (typeof STATUS_TAGS)[number]));
-const hasFormatTag = entry.data.tags.some((tag) => FORMAT_TAGS.includes(tag as (typeof FORMAT_TAGS)[number]));
+const hasBookTag = data.tags.some((tag) => BOOK_TAGS.includes(tag as (typeof BOOK_TAGS)[number]));
+const hasStatusTag = data.tags.some((tag) => STATUS_TAGS.includes(tag as (typeof STATUS_TAGS)[number]));
+const hasFormatTag = data.tags.some((tag) => FORMAT_TAGS.includes(tag as (typeof FORMAT_TAGS)[number]));
 const yearTag = String(entry.data.date.getFullYear());
 
 const reviewTags = sortReviewTags([
@@ -256,7 +256,7 @@ const reviewMarkdown =
                 </p>
               </div>
               <p class="text-lg text-green-400 flex-1 flex items-center">
-                {entry.data.description}
+                {data.description}
               </p>
               <div class="mt-auto pt-4 md:pt-0 flex flex-col gap-3">
                 <ul class="review-card-tags flex flex-col gap-2 text-xs font-medium justify-center md:justify-start">
@@ -280,13 +280,13 @@ const reviewMarkdown =
                           </a>
                         </li>
                       ))}
-                      {entry.data.serieswordcount != null && (
+                      {data.serieswordcount != null && (
                         <li class="square-review-tag tag-wordcount inline-flex text-center rounded">
                           <a
                             class="review-tag-link no-under"
-                            href={wordCountFilterUrl(entry.data.serieswordcount)}
+                            href={wordCountFilterUrl(data.serieswordcount)}
                           >
-                            {formatWordCount(entry.data.serieswordcount)} words
+                            {formatWordCount(data.serieswordcount)} words
                           </a>
                         </li>
                       )}
@@ -320,8 +320,8 @@ const reviewMarkdown =
     <div class="max-w-4xl mx-auto">
       <div id="review-read-date" class="mt-8 text-left">
         <p class="my-1! text-green-200! text-xl! sm:text-lg! ">Read On&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:    {dateString}</p>
-        {entry.data.read_through && (
-          <p class="my-1! text-green-200! text-xl! sm:text-lg! ">Read Up To&nbsp;:    {entry.data.read_through}</p>
+        {data.read_through && (
+          <p class="my-1! text-green-200! text-xl! sm:text-lg! ">Read Up To&nbsp;:    {data.read_through}</p>
         )}
       </div>
     </div>
