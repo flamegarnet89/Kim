@@ -575,15 +575,7 @@
         aria-label={`Tags for ${post.name}`}
         ontoggle={handleTagPopoverToggle}
       >
-        <div class="review-tag-dialog__surface">
-          <div class="review-tag-dialog__close">
-            <button
-              type="button"
-              class="dialog-close-btn"
-              aria-label="Close tags"
-              onclick={closeTagDialog}
-            >×</button>
-          </div>
+        <div class="review-tag-dialog__surface">          
           <ul class="review-card-tags wide-card-tags flex flex-wrap font-medium">
             {#each sortReviewTags(displayableTags(post.tags)) as tag (tag)}
               <li
