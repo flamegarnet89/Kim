@@ -4,7 +4,8 @@ series_order: 8
 title: "A Review of Ted Steel's 'Player Manager 8'"
 short_title: "PM 8"
 description: 
-date: 2026-09-18
+read_on: 2026-09-18
+date: 2026-12-08
 auth: Ted Steel
 categories: [book-reviews]
 review: A
