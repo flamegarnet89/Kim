@@ -9,6 +9,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import TaggedList from '../../components/islands/TaggedList.svelte';
 import type { TaggedEntry, TaggedPost } from '../../components/islands/TaggedList.svelte';
 import { resolveCover, resolveReviewCover } from '../../lib/covers';
+import { resolveSeriesReviewData } from '../../lib/review-series';
 import type { Post, ReviewTier } from '../../lib/types';
 import {
   BOOK_TAG,
@@ -51,9 +52,10 @@ const posts: TaggedPost[] = await Promise.all(
 const reviewEntries = await getCollection('reviews');
 const reviewPosts: TaggedEntry[] = await Promise.all(
   reviewEntries.map(async (entry) => {
+    const data = resolveSeriesReviewData(entry, reviewEntries);
     const cover = await resolveReviewCover(entry);
     const reviewPath = withBase(`/reviews/${entry.id}/`);
-    const tags = new Set([...entry.data.tags].map((tag) => tag.toLowerCase()));
+    const tags = new Set([...data.tags].map((tag) => tag.toLowerCase()));
 
     for (const [name] of Object.entries(data.links)) {
       const sourceTag = LINK_TAG_MAP[name];
