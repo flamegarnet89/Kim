@@ -141,6 +141,11 @@
     event.stopPropagation();
     if (!tagDialogEl || !infoButtonEl) return;
 
+    if (tagDialogEl.matches(':popover-open')) {
+      closeTagDialog();
+      return;
+    }
+
     const coverWidth =
       layout === 'tier'
         ? Math.min(250, Math.max(0, window.innerWidth * 0.45 - 20.4))
