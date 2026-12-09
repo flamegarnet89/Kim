@@ -90,7 +90,7 @@
     G: 'var(--color-G-300)',
     'π': 'var(--color-π-300)',
   }[post.review] ?? 'var(--color-green-300)');
- function positionTagDialog(button: DOMRect) {
+ function positionTagDialog() {
     if (!tagDialogEl?.matches(':popover-open') || !figureEl) return;
 
     const cover = figureEl.getBoundingClientRect();
@@ -100,6 +100,8 @@
       return;
     }
 
+    const button = infoButtonEl?.getBoundingClientRect();
+    if (!button) return;
     const buttonVisible = button.bottom > 0 && button.top < window.innerHeight;
     // When the ? has scrolled away, keep the popup attached to the visible
     // part of the cover instead.
