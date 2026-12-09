@@ -787,7 +787,7 @@
   position: relative;
   z-index: 1;
   margin: 3px;
-  padding: 0.75rem;
+  padding: clamp(0.5rem, 3vw, 0.75rem);
   border-radius: 0.8rem;
   background: var(--dialog-bg);
   --surface-arrow-x: calc(var(--arrow-x) - 3px);
