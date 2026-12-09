@@ -165,6 +165,7 @@
       if (
         event.target instanceof Node &&
         tagDialogEl &&
+        !infoButtonEl?.contains(event.target) &&
         !tagDialogEl.contains(event.target)
       ) {
         closeTagDialog();
