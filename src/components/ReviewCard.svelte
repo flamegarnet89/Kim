@@ -381,7 +381,7 @@
                     type="button"
                     aria-label={isBookmarked ? 'Remove from reading list' : 'Add to reading list'}
                     title={isBookmarked ? 'Remove from reading list' : 'Add to reading list'}
-                    class="bookmark-btn absolute top-0.5 right-0.5 z-50 {layout === 'tier' ? 'p-0.5' : 'p-1'} rounded-full transition-all hover:brightness-125
+                    class="bookmark-btn absolute top-0.5 right-0.5 z-50 {layout === 'tier' ? 'p-0.5' : 'p-1'} rounded-full transition-all
                         {isBookmarked
                             ? `${bookmarkActiveColor} opacity-100`
                             : `text-green-300 opacity-40 ${bookmarkHoverClass} hover:opacity-100`}"
@@ -450,7 +450,7 @@
                     class={`cover-info-btn absolute
                       ${layout === 'tier' ? 'left-1 top-1' : 'left-2 top-2'}
                       ${layout === 'tier' ? 'cover-info-btn--small' : ''}
-                      z-50 hover:brightness-150
+                      z-50
                       ${tagDialogOpen
                         ? bookmarkActiveColor
                         : `text-green-300/60 ${bookmarkHoverClass}`}`}
