@@ -147,7 +147,6 @@
       return;
     }
 
-    const buttonRect = infoButtonEl.getBoundingClientRect();
     const coverWidth =
       layout === 'tier'
         ? Math.min(250, Math.max(0, window.innerWidth * 0.45 - 20.4))
@@ -158,7 +157,7 @@
     tagDialogEl.showPopover();
     tagDialogOpen = true;
     await tick();
-    positionTagDialog(buttonRect);
+    positionTagDialog();
 
     dialogScrollHandler = positionTagDialog;
     window.addEventListener('scroll', dialogScrollHandler, true);
