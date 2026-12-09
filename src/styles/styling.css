@@ -793,13 +793,6 @@
   --surface-arrow-x: calc(var(--arrow-x) - 3px);
 }
 
-.review-tag-dialog__close {
-  position: absolute;
-  top: 0.5rem;
-  right: 0.75rem;
-  z-index: 2;
-}
-
 .review-tag-dialog__surface > ul.review-card-tags {
   margin: 0;
   padding: 0;
@@ -842,15 +835,6 @@
   .review-tag-dialog ul.review-card-tags li {
     @apply text-xs;
   }
-}
-
-.dialog-close-btn {
-  background: transparent;
-  border: 0;
-  color: inherit;
-  font-size: 1.5rem;
-  line-height: 1;
-  cursor: pointer;
 }
   
 /*
