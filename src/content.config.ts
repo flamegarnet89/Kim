@@ -28,26 +28,24 @@ const reviews = defineCollection({
         value && typeof value === 'object'
           ? (value as Record<string, unknown>)
           : {};
-      const readThrough = source.read_through;
-      const readThroughIsBlank =
-        readThrough == null ||
-        (typeof readThrough === 'string' && readThrough.trim() === '');
+      const isBlank = (field: (typeof inheritableFields)[number]) =>
+        source[field] == null ||
+        (typeof source[field] === 'string' && source[field].trim() === '');
+      const blankFields = new Set(inheritableFields.filter(isBlank));
+      const normalized = { ...source };
+
+      for (const field of blankFields) {
+        normalized[field] = undefined;
+      }
 
       return {
-        ...source,
-        // A blank YAML value (`read_through:`) parses as null. Normalize it
-        // so the optional string schema accepts it and inheritance can apply.
-        ...(readThroughIsBlank ? { read_through: undefined } : {}),
+        ...normalized,
         _seriesInheritedFields: Object.fromEntries(
-          inheritableFields.map((field) => {
-            const isBlankReadThrough =
-              field === 'read_through' && readThroughIsBlank;
-            return [
-              field,
-              !Object.prototype.hasOwnProperty.call(source, field) ||
-                isBlankReadThrough,
-            ];
-          }),
+          inheritableFields.map((field) => [
+            field,
+            !Object.prototype.hasOwnProperty.call(source, field) ||
+              blankFields.has(field),
+          ]),
         ),
       };
     }, z.object({
