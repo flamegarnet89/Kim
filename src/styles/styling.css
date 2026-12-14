@@ -733,7 +733,7 @@
 .bookmark-btn--large-hit::before {
   content: "";
   position: absolute;
-  inset: -4px;
+  inset: -0.375rem;
 }
 
 .review-tag-dialog {
