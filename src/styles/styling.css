@@ -200,15 +200,6 @@
     }
   }
 
-  &.blue-under {
-    box-shadow: 0 10px 0 0 #ff386000, inset 0 -0.125em #38afff33;
-
-    &:hover {
-      color: #0a80e0;
-      box-shadow: 0 1px 0 4px #5fc4f31a, inset 0 -1.375em 0 #3ac1f71a;
-    }
-  }
-
   &.orange-under {
     box-shadow: 0 10px 0 0 #ffa93800, inset 0 -0.125em #ff813833;
 
@@ -219,20 +210,15 @@
   }
 
   &.green-under {
-    box-shadow: 0 10px 0 0 #59ff3800, inset 0 -0.125em #4fff3833;
+    box-shadow:
+        0 10px 0 0 #8b9f7c00,
+        inset 0 -0.125em #8b9f7c33;
 
     &:hover {
-      color: #05ca05;
-      box-shadow: 0 1px 0 4px #78f35f1a, inset 0 -1.375em 0 #40f73a1a;
-    }
-  }
-
-  &.purple-under {
-    box-shadow: 0 10px 0 0 #ff38ff00, inset 0 -0.125em #ff38e433;
-
-    &:hover {
-      color: #ba0bf0;
-      box-shadow: 0 1px 0 4px #f35fec1a, inset 0 -1.375em 0 #f73ae71a;
+        color: #a6bf98;
+        box-shadow:
+            0 1px 0 4px #c8dcc11a,
+            inset 0 -1.375em 0 #8b9f7c33;
     }
   }
 }
