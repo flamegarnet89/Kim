@@ -816,7 +816,7 @@
 }
 
 .review-tag-dialog ul.review-card-tags li {
-  @apply text-base;
+  @apply text-xs;
 }
 
 @variant sm {
