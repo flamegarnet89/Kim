@@ -832,7 +832,7 @@
 }
 
 .review-tag-dialog ul.review-card-tags li {
-  @apply text-xs;
+  @apply text-sm;
 }
 
 @variant sm {
