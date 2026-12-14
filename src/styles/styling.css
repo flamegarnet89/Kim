@@ -804,6 +804,22 @@
   clip-path: polygon(50% 0, 100% 100%, 0 100%);
 }
 
+.review-tag-dialog.is-left::before {
+  top: calc(var(--arrow-y) - 7px);
+  right: -14px;
+  bottom: auto;
+  left: auto;
+  clip-path: polygon(0 0, 0 100%, 100% 50%);
+}
+
+.review-tag-dialog.is-left .review-tag-dialog__surface::after {
+  top: calc(var(--arrow-y) - 9px);
+  right: -14px;
+  bottom: auto;
+  left: auto;
+  clip-path: polygon(0 0, 0 100%, 100% 50%);
+}
+
 .review-tag-dialog.is-below .review-tag-dialog__surface::after {
   top: -12px;
   bottom: auto;
