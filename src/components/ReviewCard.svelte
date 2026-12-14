@@ -73,6 +73,7 @@
   let infoButtonEl: HTMLButtonElement | undefined = $state();
   let tagDialogPositioned = $state(false);
   let tagDialogBelow = $state(false);
+  let tagDialogLeft = $state(false);
   let tagDialogOpen = $state(false);
   let dialogScrollHandler: (() => void) | undefined;
   let dialogOutsideClickHandler: ((event: MouseEvent) => void) | undefined;
@@ -120,15 +121,39 @@
     const popup = tagDialogEl.getBoundingClientRect();
     const padding = 8;
     const arrowLength = 18;
-    const below = anchor.top - popup.height - arrowLength < padding;
-    const left = Math.max(
-      padding,
-      Math.min(anchorCenterX - popup.width / 2, window.innerWidth - popup.width - padding)
-    );
-    const top = below
-      ? anchor.bottom + arrowLength
-      : anchor.top - popup.height - arrowLength;
-    tagDialogBelow = below;
+    let left: number;
+    let top: number;
+
+    if (cover.top - popup.height - arrowLength >= padding) {
+      left = Math.max(
+        padding,
+        Math.min(anchorCenterX - popup.width / 2, window.innerWidth - popup.width - padding)
+      );
+      top = cover.top - popup.height - arrowLength;
+      tagDialogBelow = false;
+      tagDialogLeft = false;
+    } else if (cover.left - popup.width - arrowLength >= padding) {
+      left = cover.left - popup.width - arrowLength;
+      top = Math.max(
+        padding,
+        Math.min((cover.top + cover.bottom - popup.height) / 2, window.innerHeight - popup.height - padding)
+      );
+      tagDialogBelow = false;
+      tagDialogLeft = true;
+      tagDialogEl.style.setProperty(
+        '--arrow-y',
+        `${Math.max(26, Math.min(button.top + button.height / 2 - top, popup.height - 26))}px`
+      );
+    } else {
+      const below = anchor.top - popup.height - arrowLength < padding;
+      left = Math.max(
+        padding,
+        Math.min(anchorCenterX - popup.width / 2, window.innerWidth - popup.width - padding)
+      );
+      top = below ? anchor.bottom + arrowLength : anchor.top - popup.height - arrowLength;
+      tagDialogBelow = below;
+      tagDialogLeft = false;
+    }
     tagDialogEl.style.left = `${left}px`;
     tagDialogEl.style.top = `${top}px`;
     tagDialogEl.style.setProperty(
@@ -575,7 +600,7 @@
       <dialog
         bind:this={tagDialogEl}
         popover="manual"
-        class="review-tag-dialog {tagDialogPositioned ? 'is-positioned' : ''} {tagDialogBelow ? 'is-below' : ''}"
+        class="review-tag-dialog {tagDialogPositioned ? 'is-positioned' : ''} {tagDialogBelow ? 'is-below' : ''} {tagDialogLeft ? 'is-left' : ''}"
         style={`--info-border: ${infoBorderColor}`}
         aria-label={`Tags for ${post.name}`}
         ontoggle={handleTagPopoverToggle}
