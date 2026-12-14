@@ -320,9 +320,17 @@ const reviewMarkdown =
     </div>   
     <div class="max-w-4xl mx-auto">
       <div id="review-read-date" class="mt-8 text-left">
-        <p class="my-1! text-green-200! text-xl! sm:text-lg! ">Read On&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:    {dateString}</p>
+        <div class="grid grid-cols-[7.5rem_1rem_1fr] gap-x-3 text-green-200! text-xl! sm:text-lg!">
+          <span>Read On</span>
+          <span>:</span>
+          <span>{dateString}</span>
+        </div>
         {data.read_through && (
-          <p class="my-1! text-green-200! text-xl! sm:text-lg! ">Read Up To&nbsp;:    {data.read_through}</p>
+          <div class="grid grid-cols-[7.5rem_1rem_1fr] gap-x-3 text-green-200! text-xl! sm:text-lg!">
+            <span>Read Up To</span>
+            <span>:</span>
+            <span>{data.read_through}</span>
+          </div>
         )}
       </div>
     </div>
