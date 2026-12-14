@@ -612,7 +612,7 @@
               <li
                 class="
                   m-1 inline-flex text-center
-                  py-0 sm:py-0.5 px-1.5
+                  py-0.5 sm:py-1 px-2
                   {tagShapeClass(tag)}
                   {isSquareReviewTag(tag)
                     ? 'square-review-tag'
