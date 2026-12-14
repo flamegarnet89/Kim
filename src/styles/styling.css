@@ -729,6 +729,13 @@
   font-size: 0.8125rem;
 }  
 
+.cover-info-btn--large-hit::before,
+.bookmark-btn--large-hit::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+}
+
 .review-tag-dialog {
   isolation: isolate;
   position: fixed;
