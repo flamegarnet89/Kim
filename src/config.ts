@@ -8,7 +8,7 @@
 export const SITE_DOMAIN = "https://kimley89.github.io/Kim";
 export const SITE_URL = SITE_DOMAIN + "/";
 export const SITE_BASE = "/Kim/";
-export const SITE_HOME_TITLE = "Kim... and musings on books, bakes and games.";
+export const SITE_HOME_TITLE = "Puregarnet's Journal";
 
 export function withBase(path: string): string {
   const normalized = path.startsWith('/') ? path : `/${path}`;
@@ -30,7 +30,7 @@ export const TEXTURE_GALLERY = ASSET_BASE + "/img/textures/galaxy.webp";
 export const TEXTURE_ILLUSION = ASSET_BASE + "/img/textures/illusion.webp";
 
 /** Site metadata */
-export const SITE_TITLE = "Kim";
+export const SITE_TITLE = "Puregarnet's Journal";
 export const SITE_DESCRIPTION =
   "Reader, gamer, healthy-ish baker with a sweet tooth. Book reviews, game reviews, read-alongs, rambling thoughts about anything and everything and more.";
 
