@@ -134,15 +134,16 @@
       tagDialogLeft = false;
     } else if (cover.left - popup.width - arrowLength >= padding) {
       left = cover.left - popup.width - arrowLength;
+      const buttonCenterY = button.top + button.height / 2;
       top = Math.max(
         padding,
-        Math.min((cover.top + cover.bottom - popup.height) / 2, window.innerHeight - popup.height - padding)
+        Math.min(buttonCenterY - popup.height / 2, window.innerHeight - popup.height - padding)
       );
       tagDialogBelow = false;
       tagDialogLeft = true;
       tagDialogEl.style.setProperty(
         '--arrow-y',
-        `${Math.max(26, Math.min(button.top + button.height / 2 - top, popup.height - 26))}px`
+        `${buttonCenterY - top}px`
       );
     } else {
       const below = anchor.top - popup.height - arrowLength < padding;
