@@ -181,7 +181,7 @@
         ? Math.min(250, Math.max(0, window.innerWidth * 0.45 - 20.4))
         : imgEl?.offsetWidth || figureEl?.offsetWidth || 250;
     tagDialogEl.style.setProperty('--cover-width', `${coverWidth}px`);
-    tagDialogEl.style.setProperty('--mobile-dialog-width', `${coverWidth * 1.75}px`);
+    tagDialogEl.style.setProperty('--mobile-dialog-width', `${coverWidth * 1.2}px`);
     tagDialogPositioned = false;
     tagDialogEl.showPopover();
     tagDialogOpen = true;
