@@ -6,8 +6,8 @@
    * is usable before hydration.
    */
   type NavItem = { link: string; label: string };
-  type Props = { items: NavItem[] };
-  let { items }: Props = $props();
+  type Props = { items: NavItem[]; currentPath: string };
+  let { items, currentPath }: Props = $props();
 
   let expanded = $state(false);
   let drawer: HTMLElement | undefined = $state();
@@ -80,11 +80,14 @@
   style={drawerStyle}
 >
   <ul class="bg-green-800 px-4 py-2">
-    {#each items as item (item.link)}
+    {@const isActive = currentPath === item.link || currentPath.startsWith(item.link)}
       <li>
         <a
           href={item.link}
-          class="flex text-green-300 hover:text-green-50 py-2"
+          aria-current={isActive ? 'page' : undefined}
+          class={`flex text-green-300 hover:text-green-50 py-2 ${
+            isActive ? 'text-green-50 font-semibold underline decoration-green-50 underline-offset-4' : ''
+          }`}
           onclick={close}
         >{item.label}</a>
       </li>
