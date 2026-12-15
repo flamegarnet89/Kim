@@ -18,6 +18,8 @@
     weight: number;
     /** ISO-8601 date string. */
     date: string;
+    /** ISO-8601 date used by the Date read filter. */
+    readDate: string;
     tags: string[];
     description: string;
     img: string;
@@ -30,6 +32,8 @@
     name: string;
     link: string;
     date: string;
+    /** ISO-8601 date used by the Date read filter. */
+    readDate: string;
     tags: string[];
     description: string;
     reviewPost: Post;
@@ -43,10 +47,18 @@
   let sortOrder = $state<'recent' | 'oldest'>('recent');
   let selectedYear = $state('');
   let yearDropdownOpen = $state(false);
+  let selectedReadYear = $state('');
+  let readYearDropdownOpen = $state(false);
   const currentYear = String(new Date().getFullYear());
 
   const availableYears = $derived(
     [...new Set(posts.map((post) => new Date(post.date).getFullYear()))]
+      .filter(Number.isFinite)
+      .sort((a, b) => b - a),
+  );
+
+  const availableReadYears = $derived(
+    [...new Set(posts.map((post) => new Date(post.readDate).getFullYear()))]
       .filter(Number.isFinite)
       .sort((a, b) => b - a),
   );
@@ -83,6 +95,13 @@
         if (
           selectedYear &&
           new Date(post.date).getFullYear() !== Number(selectedYear)
+        ) {
+          return false;
+        }
+
+        if (
+          selectedReadYear &&
+          new Date(post.readDate).getFullYear() !== Number(selectedReadYear)
         ) {
           return false;
         }
@@ -218,6 +237,7 @@
   </div>
 
   <div class="year-filter-group">
+    <span class="text-sm text-green-300">Posted</span>
     <button
       type="button"
       class="year-filter-all {selectedYear === '' ? 'is-active' : ''}"
@@ -267,6 +287,67 @@
               onclick={() => {
                 selectedYear = String(year);
                 yearDropdownOpen = false;
+              }}
+            >
+              {year}
+            </button>
+          {/each}
+        </div>
+      {/if}
+    </div>
+  </div>
+
+  <div class="year-filter-group" role="group" aria-label="Filter by date read">
+    <span class="text-sm text-green-300">Read</span>
+    <button
+      type="button"
+      class="year-filter-all {selectedReadYear === '' ? 'is-active' : ''}"
+      aria-pressed={selectedReadYear === ''}
+      onclick={() => {
+       selectedReadYear = '';
+        readYearDropdownOpen = false;
+      }}
+    >
+      All
+    </button>
+    <div class="year-dropdown">
+      <button
+        type="button"
+        class="year-dropdown-trigger {selectedReadYear ? 'is-active' : ''}"
+        aria-haspopup="listbox"
+        aria-expanded={readYearDropdownOpen}
+        onclick={() => {
+          if (!readYearDropdownOpen && !selectedReadYear) {
+            selectedReadYear = currentYear;
+          }
+          readYearDropdownOpen = !readYearDropdownOpen;
+        }}
+      >
+       {selectedReadYear || currentYear}
+        <svg
+          class="h-4 w-4"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="m6 9 6 6 6-6" />
+        </svg>
+      </button>
+      {#if readYearDropdownOpen}
+        <div class="year-dropdown-options" role="listbox" aria-label="Filter posts by date read">
+          {#each availableReadYears as year (year)}
+            <button
+              type="button"
+              role="option"
+              aria-selected={selectedReadYear === String(year)}
+              onclick={() => {
+                selectedReadYear = String(year);
+                readYearDropdownOpen = false;
               }}
             >
               {year}
