@@ -80,7 +80,8 @@
   style={drawerStyle}
 >
   <ul class="bg-green-800 px-4 py-2">
-    {@const isActive = currentPath === item.link || currentPath.startsWith(item.link)}
+    {#each items as item (item.link)}
+      {@const isActive = currentPath === item.link || currentPath.startsWith(item.link)}
       <li>
         <a
           href={item.link}
