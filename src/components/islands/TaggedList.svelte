@@ -45,11 +45,21 @@
   let searchTerm = $state('');
   let viewMode = $state<'cards' | 'list'>('list');
   let sortOrder = $state<'recent' | 'oldest'>('recent');
+  let sortBy = $state<'posted' | 'read'>('posted');
   let selectedYear = $state('');
   let yearDropdownOpen = $state(false);
   let selectedReadYear = $state('');
   let readYearDropdownOpen = $state(false);
   const currentYear = String(new Date().getFullYear());
+
+  function toggleDateSort(field: 'posted' | 'read') {
+    if (sortBy === field) {
+      sortOrder = sortOrder === 'recent' ? 'oldest' : 'recent';
+    } else {
+      sortBy = field;
+      sortOrder = 'recent';
+    }
+  }
 
   const availableYears = $derived(
     [...new Set(posts.map((post) => new Date(post.date).getFullYear()))]
@@ -129,11 +139,12 @@
         ].join(' ').toLowerCase();
         return words.every((word) => searchableText.includes(word));
       })
-      .sort((a, b) =>
-        sortOrder === 'recent'
-          ? b.date.localeCompare(a.date)
-          : a.date.localeCompare(b.date),
-      );
+      .sort((a, b) => {
+        const dateField = sortBy === 'read' ? 'readDate' : 'date';
+        return sortOrder === 'recent'
+          ? b[dateField].localeCompare(a[dateField])
+          : a[dateField].localeCompare(b[dateField]);
+      });
   });
 
   const visiblePostsByYear = $derived.by(() => {
@@ -271,9 +282,14 @@
       </div>
       <button
         type="button"
-        aria-pressed={sortOrder === 'oldest'}
+        aria-pressed={sortBy === 'read' && sortOrder === 'oldest'}
+        class="date-sort-toggle {sortBy === 'read' ? 'is-active' : ''}"
+        onclick={() => toggleDateSort('read')}
+      >
+        {sortBy === 'read' && sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓'}
+      </button>
         class="posted-sort-toggle"
-        onclick={() => (sortOrder = sortOrder === 'recent' ? 'oldest' : 'recent')}
+        onclick={() => toggleDateSort('posted')}
       >
         {sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓'}
       </button>
