@@ -87,7 +87,9 @@
           href={item.link}
           aria-current={isActive ? 'page' : undefined}
           class={`flex text-green-300 hover:text-green-50 py-2 ${
-            isActive ? 'text-green-50 font-semibold underline decoration-green-50 underline-offset-4' : ''
+            isActive
+              ? 'text-green-50 font-semibold underline decoration-green-50 underline-offset-4'
+              : 'opacity-80'
           }`}
           onclick={close}
         >{item.label}</a>
