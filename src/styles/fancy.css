@@ -115,6 +115,9 @@ svg.ico {
     color: #f3f4f6;
     font-size: 0.75rem;
     font-weight: 700;
+    @media (max-width: 639px) {
+      font-size: 0.875rem;
+    }
     line-height: 1.2;
     text-align: center;
 
