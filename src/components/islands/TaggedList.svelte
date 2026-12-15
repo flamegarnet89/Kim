@@ -211,15 +211,7 @@
   </div>
   <div class="year-filter-group posted-date-filter" role="group" aria-label="Sort and filter by date posted">
     <span class="text-sm text-green-300">Posted</span>
-    <div class="inline-flex overflow-hidden rounded-md">
-      <button
-        type="button"
-        aria-pressed={sortOrder === 'oldest'}
-        class="posted-sort-toggle"
-        onclick={() => (sortOrder = sortOrder === 'recent' ? 'oldest' : 'recent')}
-      >
-        {sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓'}
-      </button>
+    <div class="inline-flex overflow-hidden rounded-md">      
       <button
         type="button"
         class="year-filter-all {selectedYear === '' ? 'is-active' : ''}"
@@ -277,6 +269,14 @@
           </div>
         {/if}
       </div>
+      <button
+        type="button"
+        aria-pressed={sortOrder === 'oldest'}
+        class="posted-sort-toggle"
+        onclick={() => (sortOrder = sortOrder === 'recent' ? 'oldest' : 'recent')}
+      >
+        {sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓'}
+      </button>
     </div>
   </div>
 
