@@ -209,75 +209,74 @@
       Cards
     </button>    
   </div>
-  <div role="group" aria-label="Sort posts" class="inline-flex overflow-hidden rounded-md">
-    <button
-      type="button"
-      aria-pressed={sortOrder === 'oldest'}
-      class="px-4 py-2 bg-green-500 text-green-50"
-      onclick={() => (sortOrder = sortOrder === 'recent' ? 'oldest' : 'recent')}
-    >
-      {sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓'}
-    </button>
-  </div>
-
-  <div class="year-filter-group">
+  <div class="year-filter-group posted-date-filter" role="group" aria-label="Sort and filter by date posted">
     <span class="text-sm text-green-300">Posted</span>
-    <button
-      type="button"
-      class="year-filter-all {selectedYear === '' ? 'is-active' : ''}"
-      aria-pressed={selectedYear === ''}
-      onclick={() => {
-        selectedYear = '';
-        yearDropdownOpen = false;
-      }}
-    >
-      All
-    </button>    
-    <div class="year-dropdown">
+    <div class="inline-flex overflow-hidden rounded-md">
       <button
         type="button"
-        class="year-dropdown-trigger {selectedYear ? 'is-active' : ''}"
-        aria-haspopup="listbox"
-        aria-expanded={yearDropdownOpen}
-        onclick={() => {
-        if (!yearDropdownOpen && !selectedYear) {
-          selectedYear = currentYear;
-        }
-        yearDropdownOpen = !yearDropdownOpen;
-      }}
+        aria-pressed={sortOrder === 'oldest'}
+        class="posted-sort-toggle"
+        onclick={() => (sortOrder = sortOrder === 'recent' ? 'oldest' : 'recent')}
       >
-        {selectedYear || currentYear}
-        <svg
-          class="h-4 w-4"
-          xmlns="http://www.w3.org/2000/svg"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="m6 9 6 6 6-6" />
-        </svg>
+        {sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓'}
       </button>
-      {#if yearDropdownOpen}
-        <div class="year-dropdown-options" role="listbox" aria-label="Filter posts by year">
-          {#each availableYears as year (year)}
-            <button
-              type="button"
-              role="option"
-              aria-selected={selectedYear === String(year)}
-              onclick={() => {
-                selectedYear = String(year);
-                yearDropdownOpen = false;
-              }}
-            >
-              {year}
-            </button>
-          {/each}
-        </div>
-      {/if}
+      <button
+        type="button"
+        class="year-filter-all {selectedYear === '' ? 'is-active' : ''}"
+        aria-pressed={selectedYear === ''}
+        onclick={() => {
+          selectedYear = '';
+          yearDropdownOpen = false;
+        }}
+      >
+        All
+      </button>
+      <div class="year-dropdown">
+        <button
+          type="button"
+          class="year-dropdown-trigger {selectedYear ? 'is-active' : ''}"
+          aria-haspopup="listbox"
+          aria-expanded={yearDropdownOpen}
+          onclick={() => {
+            if (!yearDropdownOpen && !selectedYear) {
+              selectedYear = currentYear;
+            }
+            yearDropdownOpen = !yearDropdownOpen;
+          }}
+        >
+          {selectedYear || currentYear}
+          <svg
+            class="h-4 w-4"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+        {#if yearDropdownOpen}
+          <div class="year-dropdown-options" role="listbox" aria-label="Filter posts by year">
+            {#each availableYears as year (year)}
+              <button
+                type="button"
+                role="option"
+                aria-selected={selectedYear === String(year)}
+                onclick={() => {
+                  selectedYear = String(year);
+                  yearDropdownOpen = false;
+                }}
+              >
+                {year}
+              </button>
+            {/each}
+          </div>
+        {/if}
+      </div>
     </div>
   </div>
 
