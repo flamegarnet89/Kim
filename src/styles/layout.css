@@ -355,9 +355,12 @@ body {
 }
 .posted-sort-toggle {
   @apply py-2 px-4 text-lg sm:text-base cursor-pointer
-         rounded-l-md bg-green-500 text-green-50;
+         rounded-r-md bg-green-500 text-green-50;
 }
 .posted-date-filter .year-filter-all {
+   @apply rounded-l-md rounded-r-none;
+}
+.posted-date-filter .year-dropdown-trigger {
   @apply rounded-none;
 }
 .year-filter-all,
