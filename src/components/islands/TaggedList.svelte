@@ -282,22 +282,18 @@
       </div>
       <button
         type="button"
-        aria-pressed={sortBy === 'read' && sortOrder === 'oldest'}
-        class="date-sort-toggle {sortBy === 'read' ? 'is-active' : ''}"
-        onclick={() => toggleDateSort('read')}
-      >
-        {sortBy === 'read' && sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓'}
-      </button>
-        class="posted-sort-toggle"
+        aria-pressed={sortBy === 'posted'}
+        class="posted-sort-toggle {sortBy === 'posted' ? 'is-active' : ''}"
         onclick={() => toggleDateSort('posted')}
       >
-        {sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓'}
+        {sortBy === 'posted' && sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓'}
       </button>
     </div>
   </div>
 
   <div class="year-filter-group" role="group" aria-label="Filter by date read">
     <span class="text-sm text-green-300">Date Read :&nbsp;&nbsp;</span>
+    <div class="inline-flex overflow-hidden rounded-md">
     <button
       type="button"
       class="year-filter-all {selectedReadYear === '' ? 'is-active' : ''}"
@@ -354,6 +350,15 @@
           {/each}
         </div>
       {/if}
+    </div>
+    <button
+        type="button"
+        aria-pressed={sortBy === 'read'}
+        class="date-sort-toggle {sortBy === 'read' ? 'is-active' : ''}"
+        onclick={() => toggleDateSort('read')}
+      >
+        {sortBy === 'read' && sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓'}
+      </button>
     </div>
   </div>
 
