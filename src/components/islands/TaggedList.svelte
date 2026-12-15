@@ -210,7 +210,7 @@
     </button>    
   </div>
   <div class="year-filter-group posted-date-filter" role="group" aria-label="Sort and filter by date posted">
-    <span class="text-sm text-green-300">Posted</span>
+    <span class="text-sm text-green-300">Posted:&nbsp;&nbsp;&nbsp;</span>
     <div class="inline-flex overflow-hidden rounded-md">      
       <button
         type="button"
