@@ -353,6 +353,13 @@ body {
 .year-filter-group {
   @apply inline-flex items-center m-2;
 }
+.posted-sort-toggle {
+  @apply py-2 px-4 text-lg sm:text-base cursor-pointer
+         rounded-l-md bg-green-500 text-green-50;
+}
+.posted-date-filter .year-filter-all {
+  @apply rounded-none;
+}
 .year-filter-all,
 .year-dropdown-trigger {
   @apply py-2 px-4 text-lg sm:text-base cursor-pointer
