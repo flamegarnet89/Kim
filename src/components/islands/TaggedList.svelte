@@ -212,27 +212,11 @@
   <div role="group" aria-label="Sort posts" class="inline-flex overflow-hidden rounded-md">
     <button
       type="button"
-      aria-pressed={sortOrder === 'recent'}
-      class={`px-4 py-2 ${
-        sortOrder === 'recent'
-          ? 'bg-green-500 text-green-50'
-          : 'bg-green-700 text-green-400 hover:bg-green-500 hover:text-green-50'
-      }`}
-      onclick={() => (sortOrder = 'recent')}
-    >
-      Recent
-    </button>
-    <button
-      type="button"
       aria-pressed={sortOrder === 'oldest'}
-      class={`px-4 py-2 ${
-        sortOrder === 'oldest'
-          ? 'bg-green-500 text-green-50'
-          : 'bg-green-700 text-green-400 hover:bg-green-500 hover:text-green-50'
-      }`}
-      onclick={() => (sortOrder = 'oldest')}
+      class="px-4 py-2 bg-green-500 text-green-50"
+      onclick={() => (sortOrder = sortOrder === 'recent' ? 'oldest' : 'recent')}
     >
-      Oldest
+      {sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓'}
     </button>
   </div>
 
