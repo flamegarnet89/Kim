@@ -86,11 +86,13 @@
         <a
           href={item.link}
           aria-current={isActive ? 'page' : undefined}
-          class={`flex text-green-300 hover:text-green-50 py-2 ${
-            isActive
-              ? 'text-green-50 font-semibold underline decoration-green-50 underline-offset-4'
-              : 'opacity-70'
-          }`}
+          class={`flex text-green-300 hover:text-green-50
+            hover:font-semibold hover:underline
+            hover:decoration-green-50 hover:underline-offset-4 py-2 ${
+              isActive
+                ? 'text-green-50 font-semibold underline decoration-green-50 underline-offset-4'
+                : 'opacity-70 hover:opacity-85'
+            }`}
           onclick={close}
         >{item.label}</a>
       </li>
