@@ -353,15 +353,26 @@ body {
 .year-filter-group {
   @apply inline-flex items-center m-2;
 }
-.posted-sort-toggle {
+.posted-sort-toggle,
+.date-sort-toggle {
   @apply py-2 px-4 text-lg sm:text-base cursor-pointer
-         rounded-r-md bg-green-500 text-green-50;
+         bg-green-700 text-green-400 hover:bg-green-500 hover:text-green-50;
+}
+.posted-sort-toggle.is-active,
+.date-sort-toggle.is-active {
+  @apply bg-green-500 text-green-50;
 }
 .posted-date-filter .year-filter-all {
    @apply rounded-l-md rounded-r-none;
 }
 .posted-date-filter .year-dropdown-trigger {
   @apply rounded-none;
+}
+.year-filter-group[aria-label="Filter by date read"] .year-dropdown-trigger {
+  @apply rounded-none;
+}
+.year-filter-group[aria-label="Filter by date read"] .date-sort-toggle {
+  @apply rounded-r-md;
 }
 .year-filter-all,
 .year-dropdown-trigger {
