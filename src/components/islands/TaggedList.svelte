@@ -210,7 +210,7 @@
     </button>    
   </div>
   <div class="year-filter-group posted-date-filter" role="group" aria-label="Sort and filter by date posted">
-    <span class="text-sm text-green-300">Posted:&nbsp;&nbsp;</span>
+    <span class="text-sm text-green-300">Posted :&nbsp;&nbsp;</span>
     <div class="inline-flex overflow-hidden rounded-md">      
       <button
         type="button"
@@ -281,7 +281,7 @@
   </div>
 
   <div class="year-filter-group" role="group" aria-label="Filter by date read">
-    <span class="text-sm text-green-300">Read:&nbsp;&nbsp;</span>
+    <span class="text-sm text-green-300">Read :&nbsp;&nbsp;</span>
     <button
       type="button"
       class="year-filter-all {selectedReadYear === '' ? 'is-active' : ''}"
