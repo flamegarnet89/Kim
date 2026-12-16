@@ -62,6 +62,14 @@ const monthName = new Intl.DateTimeFormat('en-US', {
 })
   .format(readOnDate)
 const dateString = `${day}-${monthName}-${year}`;
+const postedDateString = new Intl.DateTimeFormat('en-US', {
+  day: '2-digit',
+  month: 'short',
+  year: 'numeric',
+  timeZone: 'UTC',
+}).format(entry.data.date)
+  .replace(',', '')
+  .replace(/(\d{2}) ([A-Za-z]{3}) (\d{4})/, '$1-$2-$3');
 
 const ogImage = `/og/${entry.id}.webp`;
 const ogDescription =
@@ -317,6 +325,9 @@ const reviewMarkdown =
         wrapperClass="mx-auto mt-4 mb-8 w-full max-w-[42rem]"
         ariaLabel={`${entry.data.series_name} book reviews above review details`}
       />
+      <p class="mt-2 mb-4 text-center text-green-200">
+        Posted : {postedDateString}
+      </p>
     </div>   
     <div class="max-w-2xl mx-auto">
       <div id="review-read-date" class="mt-8 text-left">
