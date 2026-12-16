@@ -5,9 +5,9 @@
  */
 
 /** Primary domain and base URL */
-export const SITE_DOMAIN = "https://kimley89.github.io/Kim";
+export const SITE_DOMAIN = "https://kimley89.github.io/PuregarnetsJournal";
 export const SITE_URL = SITE_DOMAIN + "/";
-export const SITE_BASE = "/Kim/";
+export const SITE_BASE = "/PuregarnetsJournal/";
 export const SITE_HOME_TITLE = "Puregarnet's Journal";
 
 export function withBase(path: string): string {
