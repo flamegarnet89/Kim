@@ -46,6 +46,7 @@
   let viewMode = $state<'cards' | 'list'>('list');
   let sortOrder = $state<'recent' | 'oldest'>('recent');
   let sortBy = $state<'posted' | 'read'>('posted');
+  let sortClicked = $state(false);
   let selectedYear = $state('');
   let yearDropdownOpen = $state(false);
   let selectedReadYear = $state('');
@@ -53,12 +54,18 @@
   const currentYear = String(new Date().getFullYear());
 
   function toggleDateSort(field: 'posted' | 'read') {
+    sortClicked = true;
     if (sortBy === field) {
       sortOrder = sortOrder === 'recent' ? 'oldest' : 'recent';
     } else {
       sortBy = field;
       sortOrder = 'recent';
     }
+  }
+
+  function sortLabel(field: 'posted' | 'read') {
+    if (sortBy !== field || !sortClicked) return 'Recent';
+    return sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓';
   }
 
   const availableYears = $derived(
@@ -286,7 +293,7 @@
         class="posted-sort-toggle {sortBy === 'posted' ? 'is-active' : ''}"
         onclick={() => toggleDateSort('posted')}
       >
-        {sortBy === 'posted' && sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓'}
+        {sortLabel('posted')}
       </button>
     </div>
   </div>
@@ -357,7 +364,7 @@
         class="date-sort-toggle {sortBy === 'read' ? 'is-active' : ''}"
         onclick={() => toggleDateSort('read')}
       >
-        {sortBy === 'read' && sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓'}
+        {sortLabel('read')}
       </button>
     </div>
   </div>
