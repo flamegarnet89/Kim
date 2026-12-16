@@ -55,22 +55,17 @@ const nextReview =
     ? seriesReviews[seriesIndex + 1]
     : undefined;
 const readOnDate = entry.data.read_on ?? entry.data.date;
-const [year, , day] = readOnDate.toISOString().slice(0, 10).split('-');
-const monthName = new Intl.DateTimeFormat('en-US', {
-  month: 'short',
-  timeZone: 'UTC',
-})
-  .format(readOnDate)
-const dateString = `${day}-${monthName}-${year}`;
-const postedDateString = new Intl.DateTimeFormat('en-US', {
-  day: '2-digit',
-  month: 'short',
-  year: 'numeric',
-  timeZone: 'UTC',
-}).format(entry.data.date)
-  .replace(',', '')
-  .replace(/(\d{2}) ([A-Za-z]{3}) (\d{4})/, '$1-$2-$3');
-
+const postedDate = entry.data.date;
+function formatReviewDate(date: Date) {
+  const [year, , day] = date.toISOString().slice(0, 10).split('-');
+  const monthName = new Intl.DateTimeFormat('en-US', {
+    month: 'short',
+    timeZone: 'UTC',
+  }).format(date);
+  return `${day}-${monthName}-${year}`;
+}
+const dateString = formatReviewDate(readOnDate);
+const postedDateString = formatReviewDate(entry.data.date);
 const ogImage = `/og/${entry.id}.webp`;
 const ogDescription =
   r === 'π'
