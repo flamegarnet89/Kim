@@ -64,7 +64,8 @@
   }
 
   function sortLabel(field: 'posted' | 'read') {
-    if (sortBy !== field || !sortClicked) return 'Recent';
+    if (sortBy !== field) return 'Recent';
+    if (field === 'read' && !sortClicked) return 'Recent';
     return sortOrder === 'oldest' ? 'Oldest ↑' : 'Recent ↓';
   }
 
